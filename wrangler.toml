@@ -1,10 +1,8 @@
-name = "bio-terminal-api-proxy"
+name = "the-life-browser"
 main = "worker/index.js"
-compatibility_date = "2026-12-01"
+compatibility_date = "2026-12-22"
 
-[vars]
-# Comma-separated list of production origins (replace before deploy)
-ALLOWED_ORIGINS = "https://YOUR-DOMAIN.example"
-
-# Set secret via:
-#   wrangler secret put XENO_CANTO_KEY
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
