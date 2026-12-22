@@ -1,0 +1,4282 @@
+[
+  {
+    "ott_id": 770315,
+    "latin": "Homo sapiens",
+    "common": "Human",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "omnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Euarchontoglires",
+        "superorder",
+        85
+      ],
+      [
+        "Primates",
+        "order",
+        66
+      ],
+      [
+        "Hominidae",
+        "family",
+        16
+      ],
+      [
+        "Homo sapiens",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 417950,
+    "latin": "Pan troglodytes",
+    "common": "Chimpanzee",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "arboreal",
+    "diet": "omnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Euarchontoglires",
+        "superorder",
+        85
+      ],
+      [
+        "Primates",
+        "order",
+        66
+      ],
+      [
+        "Hominidae",
+        "family",
+        16
+      ],
+      [
+        "Pan troglodytes",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 541927,
+    "latin": "Loxodonta africana",
+    "common": "African Savanna Elephant",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "herbivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Afrotheria",
+        "superorder",
+        95
+      ],
+      [
+        "Proboscidea",
+        "order",
+        55
+      ],
+      [
+        "Elephantidae",
+        "family",
+        7
+      ],
+      [
+        "Loxodonta africana",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 670549,
+    "latin": "Balaenoptera musculus",
+    "common": "Blue Whale",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "filter-feeder",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Artiodactyla",
+        "order",
+        62
+      ],
+      [
+        "Whippomorpha",
+        "clade",
+        55
+      ],
+      [
+        "Cetacea",
+        "infraorder",
+        36
+      ],
+      [
+        "Mysticeti",
+        "parvorder",
+        30
+      ],
+      [
+        "Balaenoptera musculus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 124215,
+    "latin": "Orcinus orca",
+    "common": "Orca",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Artiodactyla",
+        "order",
+        62
+      ],
+      [
+        "Whippomorpha",
+        "clade",
+        55
+      ],
+      [
+        "Cetacea",
+        "infraorder",
+        36
+      ],
+      [
+        "Odontoceti",
+        "parvorder",
+        32
+      ],
+      [
+        "Orcinus orca",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 1094647,
+    "latin": "Hippopotamus amphibius",
+    "common": "Hippopotamus",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "amphibious",
+    "diet": "herbivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Artiodactyla",
+        "order",
+        62
+      ],
+      [
+        "Whippomorpha",
+        "clade",
+        55
+      ],
+      [
+        "Hippopotamidae",
+        "family",
+        16
+      ],
+      [
+        "Hippopotamus amphibius",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 563151,
+    "latin": "Panthera leo",
+    "common": "Lion",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Carnivora",
+        "order",
+        54
+      ],
+      [
+        "Feliformia",
+        "suborder",
+        40
+      ],
+      [
+        "Felidae",
+        "family",
+        15
+      ],
+      [
+        "Panthera leo",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 247341,
+    "latin": "Canis lupus",
+    "common": "Gray Wolf",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Carnivora",
+        "order",
+        54
+      ],
+      [
+        "Caniformia",
+        "suborder",
+        42
+      ],
+      [
+        "Canidae",
+        "family",
+        12
+      ],
+      [
+        "Canis lupus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 1052154,
+    "latin": "Ursus maritimus",
+    "common": "Polar Bear",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "amphibious",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Carnivora",
+        "order",
+        54
+      ],
+      [
+        "Caniformia",
+        "suborder",
+        42
+      ],
+      [
+        "Ursidae",
+        "family",
+        20
+      ],
+      [
+        "Ursus maritimus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 1018625,
+    "latin": "Desmodus rotundus",
+    "common": "Common Vampire Bat",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "aerial",
+    "diet": "carnivore",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Chiroptera",
+        "order",
+        64
+      ],
+      [
+        "Phyllostomidae",
+        "family",
+        28
+      ],
+      [
+        "Desmodus rotundus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 983770,
+    "latin": "Bradypus tridactylus",
+    "common": "Pale-throated Sloth",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "arboreal",
+    "diet": "herbivore",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Xenarthra",
+        "superorder",
+        72
+      ],
+      [
+        "Pilosa",
+        "order",
+        58
+      ],
+      [
+        "Folivora",
+        "suborder",
+        38
+      ],
+      [
+        "Bradypus tridactylus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 639634,
+    "latin": "Osphranter rufus",
+    "common": "Red Kangaroo",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "herbivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Marsupialia",
+        "infraclass",
+        80
+      ],
+      [
+        "Diprotodontia",
+        "order",
+        50
+      ],
+      [
+        "Macropodidae",
+        "family",
+        20
+      ],
+      [
+        "Osphranter rufus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 752882,
+    "latin": "Ornithorhynchus anatinus",
+    "common": "Platypus",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "freshwater",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Monotremata",
+        "order",
+        166
+      ],
+      [
+        "Ornithorhynchidae",
+        "family",
+        25
+      ],
+      [
+        "Ornithorhynchus anatinus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 752010,
+    "latin": "Aptenodytes forsteri",
+    "common": "Emperor Penguin",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Theropoda",
+        "clade",
+        225
+      ],
+      [
+        "Aves",
+        "class",
+        85
+      ],
+      [
+        "Sphenisciformes",
+        "order",
+        62
+      ],
+      [
+        "Aptenodytes forsteri",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 372692,
+    "latin": "Haliaeetus leucocephalus",
+    "common": "Bald Eagle",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "aerial",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Theropoda",
+        "clade",
+        225
+      ],
+      [
+        "Aves",
+        "class",
+        85
+      ],
+      [
+        "Accipitriformes",
+        "order",
+        60
+      ],
+      [
+        "Haliaeetus leucocephalus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 796281,
+    "latin": "Struthio camelus",
+    "common": "Common Ostrich",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "omnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Theropoda",
+        "clade",
+        225
+      ],
+      [
+        "Aves",
+        "class",
+        85
+      ],
+      [
+        "Palaeognathae",
+        "infraclass",
+        110
+      ],
+      [
+        "Struthio camelus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 1072688,
+    "latin": "Crocodylus niloticus",
+    "common": "Nile Crocodile",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "freshwater",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Crocodylia",
+        "order",
+        85
+      ],
+      [
+        "Crocodylidae",
+        "family",
+        25
+      ],
+      [
+        "Crocodylus niloticus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 499402,
+    "latin": "Chelonia mydas",
+    "common": "Green Sea Turtle",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "herbivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archelosauria",
+        "clade",
+        260
+      ],
+      [
+        "Testudines",
+        "order",
+        220
+      ],
+      [
+        "Cheloniidae",
+        "family",
+        110
+      ],
+      [
+        "Chelonia mydas",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 1030633,
+    "latin": "Varanus komodoensis",
+    "common": "Komodo Dragon",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Lepidosauria",
+        "superorder",
+        245
+      ],
+      [
+        "Squamata",
+        "order",
+        190
+      ],
+      [
+        "Varanidae",
+        "family",
+        65
+      ],
+      [
+        "Varanus komodoensis",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 407368,
+    "latin": "Ambystoma mexicanum",
+    "common": "Axolotl",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "freshwater",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amphibia",
+        "class",
+        330
+      ],
+      [
+        "Urodela",
+        "order",
+        165
+      ],
+      [
+        "Ambystomatidae",
+        "family",
+        45
+      ],
+      [
+        "Ambystoma mexicanum",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 212767,
+    "latin": "Latimeria chalumnae",
+    "common": "Coelacanth",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 4,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Gnathostomata",
+        "infraphylum",
+        445
+      ],
+      [
+        "Osteichthyes",
+        "superclass",
+        425
+      ],
+      [
+        "Sarcopterygii",
+        "class",
+        415
+      ],
+      [
+        "Coelacanthiformes",
+        "order",
+        405
+      ],
+      [
+        "Latimeria chalumnae",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 280614,
+    "latin": "Hippocampus kuda",
+    "common": "Spotted Seahorse",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Gnathostomata",
+        "infraphylum",
+        445
+      ],
+      [
+        "Osteichthyes",
+        "superclass",
+        425
+      ],
+      [
+        "Actinopterygii",
+        "class",
+        400
+      ],
+      [
+        "Teleostei",
+        "infraclass",
+        250
+      ],
+      [
+        "Syngnathidae",
+        "family",
+        48
+      ],
+      [
+        "Hippocampus kuda",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 780523,
+    "latin": "Carcharodon carcharias",
+    "common": "Great White Shark",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Gnathostomata",
+        "infraphylum",
+        445
+      ],
+      [
+        "Chondrichthyes",
+        "class",
+        420
+      ],
+      [
+        "Elasmobranchii",
+        "subclass",
+        380
+      ],
+      [
+        "Lamniformes",
+        "order",
+        140
+      ],
+      [
+        "Lamnidae",
+        "family",
+        60
+      ],
+      [
+        "Carcharodon carcharias",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 472213,
+    "latin": "Octopus vulgaris",
+    "common": "Common Octopus",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Protostomia",
+        "clade",
+        610
+      ],
+      [
+        "Spiralia",
+        "clade",
+        580
+      ],
+      [
+        "Mollusca",
+        "phylum",
+        535
+      ],
+      [
+        "Cephalopoda",
+        "class",
+        500
+      ],
+      [
+        "Octopoda",
+        "order",
+        160
+      ],
+      [
+        "Octopus vulgaris",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 966542,
+    "latin": "Danaus plexippus",
+    "common": "Monarch Butterfly",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "aerial",
+    "diet": "herbivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Protostomia",
+        "clade",
+        610
+      ],
+      [
+        "Ecdysozoa",
+        "clade",
+        570
+      ],
+      [
+        "Arthropoda",
+        "phylum",
+        530
+      ],
+      [
+        "Pancrustacea",
+        "clade",
+        500
+      ],
+      [
+        "Insecta",
+        "class",
+        410
+      ],
+      [
+        "Lepidoptera",
+        "order",
+        200
+      ],
+      [
+        "Danaus plexippus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 230616,
+    "latin": "Limulus polyphemus",
+    "common": "Atlantic Horseshoe Crab",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "omnivore",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Protostomia",
+        "clade",
+        610
+      ],
+      [
+        "Ecdysozoa",
+        "clade",
+        570
+      ],
+      [
+        "Arthropoda",
+        "phylum",
+        530
+      ],
+      [
+        "Chelicerata",
+        "subphylum",
+        510
+      ],
+      [
+        "Xiphosura",
+        "order",
+        445
+      ],
+      [
+        "Limulus polyphemus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 1042155,
+    "latin": "Sequoia sempervirens",
+    "common": "Coast Redwood",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "autotroph",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Archaeplastida",
+        "clade",
+        1600
+      ],
+      [
+        "Viridiplantae",
+        "kingdom",
+        1000
+      ],
+      [
+        "Embryophyta",
+        "clade",
+        470
+      ],
+      [
+        "Tracheophyta",
+        "clade",
+        430
+      ],
+      [
+        "Spermatophyta",
+        "clade",
+        330
+      ],
+      [
+        "Pinophyta",
+        "division",
+        300
+      ],
+      [
+        "Cupressaceae",
+        "family",
+        190
+      ],
+      [
+        "Sequoia sempervirens",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": 185819,
+    "latin": "Ginkgo biloba",
+    "common": "Ginkgo",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "autotroph",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Archaeplastida",
+        "clade",
+        1600
+      ],
+      [
+        "Viridiplantae",
+        "kingdom",
+        1000
+      ],
+      [
+        "Embryophyta",
+        "clade",
+        470
+      ],
+      [
+        "Tracheophyta",
+        "clade",
+        430
+      ],
+      [
+        "Spermatophyta",
+        "clade",
+        330
+      ],
+      [
+        "Ginkgophyta",
+        "division",
+        270
+      ],
+      [
+        "Ginkgo biloba",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Tyrannosaurus rex",
+    "common": "Tyrannosaurus rex",
+    "extinct": true,
+    "era": "Late Cretaceous",
+    "habitat": "terrestrial",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Theropoda",
+        "clade",
+        225
+      ],
+      [
+        "Coelurosauria",
+        "clade",
+        170
+      ],
+      [
+        "Tyrannosauridae",
+        "family",
+        80
+      ],
+      [
+        "Tyrannosaurus rex",
+        "species",
+        66
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Velociraptor mongoliensis",
+    "common": "Velociraptor",
+    "extinct": true,
+    "era": "Late Cretaceous",
+    "habitat": "terrestrial",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Theropoda",
+        "clade",
+        225
+      ],
+      [
+        "Coelurosauria",
+        "clade",
+        170
+      ],
+      [
+        "Maniraptora",
+        "clade",
+        162
+      ],
+      [
+        "Dromaeosauridae",
+        "family",
+        130
+      ],
+      [
+        "Velociraptor mongoliensis",
+        "species",
+        71
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Archaeopteryx lithographica",
+    "common": "Archaeopteryx",
+    "extinct": true,
+    "era": "Late Jurassic",
+    "habitat": "aerial",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Theropoda",
+        "clade",
+        225
+      ],
+      [
+        "Coelurosauria",
+        "clade",
+        170
+      ],
+      [
+        "Maniraptora",
+        "clade",
+        162
+      ],
+      [
+        "Avialae",
+        "clade",
+        155
+      ],
+      [
+        "Archaeopteryx lithographica",
+        "species",
+        148
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Triceratops horridus",
+    "common": "Triceratops",
+    "extinct": true,
+    "era": "Late Cretaceous",
+    "habitat": "terrestrial",
+    "diet": "herbivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Ornithischia",
+        "clade",
+        210
+      ],
+      [
+        "Ceratopsidae",
+        "family",
+        80
+      ],
+      [
+        "Triceratops horridus",
+        "species",
+        66
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Stegosaurus stenops",
+    "common": "Stegosaurus",
+    "extinct": true,
+    "era": "Late Jurassic",
+    "habitat": "terrestrial",
+    "diet": "herbivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Ornithischia",
+        "clade",
+        210
+      ],
+      [
+        "Thyreophora",
+        "clade",
+        195
+      ],
+      [
+        "Stegosaurus stenops",
+        "species",
+        145
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Pteranodon longiceps",
+    "common": "Pteranodon",
+    "extinct": true,
+    "era": "Late Cretaceous",
+    "habitat": "aerial",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Avemetatarsalia",
+        "clade",
+        242
+      ],
+      [
+        "Pterosauria",
+        "order",
+        228
+      ],
+      [
+        "Pteranodon longiceps",
+        "species",
+        72
+      ]
+    ]
+  },
+  {
+    "ott_id": 416927,
+    "latin": "Mammuthus primigenius",
+    "common": "Woolly Mammoth",
+    "extinct": true,
+    "era": "Late Pleistocene",
+    "habitat": "terrestrial",
+    "diet": "herbivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Afrotheria",
+        "superorder",
+        95
+      ],
+      [
+        "Proboscidea",
+        "order",
+        55
+      ],
+      [
+        "Elephantidae",
+        "family",
+        7
+      ],
+      [
+        "Mammuthus primigenius",
+        "species",
+        0.004
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Smilodon fatalis",
+    "common": "Saber-toothed Cat",
+    "extinct": true,
+    "era": "Late Pleistocene",
+    "habitat": "terrestrial",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Laurasiatheria",
+        "superorder",
+        82
+      ],
+      [
+        "Carnivora",
+        "order",
+        54
+      ],
+      [
+        "Feliformia",
+        "suborder",
+        40
+      ],
+      [
+        "Felidae",
+        "family",
+        15
+      ],
+      [
+        "Smilodon fatalis",
+        "species",
+        0.01
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Megatherium americanum",
+    "common": "Giant Ground Sloth",
+    "extinct": true,
+    "era": "Late Pleistocene",
+    "habitat": "terrestrial",
+    "diet": "herbivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Mammalia",
+        "class",
+        180
+      ],
+      [
+        "Placentalia",
+        "infraclass",
+        100
+      ],
+      [
+        "Xenarthra",
+        "superorder",
+        72
+      ],
+      [
+        "Pilosa",
+        "order",
+        58
+      ],
+      [
+        "Folivora",
+        "suborder",
+        38
+      ],
+      [
+        "Megatherium americanum",
+        "species",
+        0.008
+      ]
+    ]
+  },
+  {
+    "ott_id": 576207,
+    "latin": "Raphus cucullatus",
+    "common": "Dodo",
+    "extinct": true,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "herbivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Sauropsida",
+        "clade",
+        310
+      ],
+      [
+        "Archosauria",
+        "clade",
+        250
+      ],
+      [
+        "Dinosauria",
+        "clade",
+        235
+      ],
+      [
+        "Theropoda",
+        "clade",
+        225
+      ],
+      [
+        "Aves",
+        "class",
+        85
+      ],
+      [
+        "Columbiformes",
+        "order",
+        50
+      ],
+      [
+        "Raphus cucullatus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Dunkleosteus terrelli",
+    "common": "Dunkleosteus",
+    "extinct": true,
+    "era": "Late Devonian",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Gnathostomata",
+        "infraphylum",
+        445
+      ],
+      [
+        "Placodermi",
+        "class",
+        430
+      ],
+      [
+        "Arthrodira",
+        "order",
+        415
+      ],
+      [
+        "Dunkleosteus terrelli",
+        "species",
+        358
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Otodus megalodon",
+    "common": "Megalodon",
+    "extinct": true,
+    "era": "Miocene–Pliocene",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Gnathostomata",
+        "infraphylum",
+        445
+      ],
+      [
+        "Chondrichthyes",
+        "class",
+        420
+      ],
+      [
+        "Elasmobranchii",
+        "subclass",
+        380
+      ],
+      [
+        "Lamniformes",
+        "order",
+        140
+      ],
+      [
+        "Otodontidae",
+        "family",
+        65
+      ],
+      [
+        "Otodus megalodon",
+        "species",
+        3.6
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Dimetrodon limbatus",
+    "common": "Dimetrodon",
+    "extinct": true,
+    "era": "Early Permian",
+    "habitat": "terrestrial",
+    "diet": "carnivore",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Chordata",
+        "phylum",
+        540
+      ],
+      [
+        "Vertebrata",
+        "subphylum",
+        510
+      ],
+      [
+        "Tetrapoda",
+        "superclass",
+        340
+      ],
+      [
+        "Amniota",
+        "clade",
+        320
+      ],
+      [
+        "Synapsida",
+        "clade",
+        315
+      ],
+      [
+        "Sphenacodontidae",
+        "family",
+        300
+      ],
+      [
+        "Dimetrodon limbatus",
+        "species",
+        272
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Anomalocaris canadensis",
+    "common": "Anomalocaris",
+    "extinct": true,
+    "era": "Cambrian",
+    "habitat": "marine",
+    "diet": "carnivore",
+    "rarity": 4,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Metazoa",
+        "kingdom",
+        750
+      ],
+      [
+        "Protostomia",
+        "clade",
+        610
+      ],
+      [
+        "Ecdysozoa",
+        "clade",
+        570
+      ],
+      [
+        "Panarthropoda",
+        "clade",
+        545
+      ],
+      [
+        "Radiodonta",
+        "order",
+        520
+      ],
+      [
+        "Anomalocaris canadensis",
+        "species",
+        508
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Quercus robur",
+    "common": "English Oak",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "autotroph",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Viridiplantae",
+        "kingdom",
+        1000
+      ],
+      [
+        "Embryophyta",
+        "clade",
+        470
+      ],
+      [
+        "Tracheophyta",
+        "phylum",
+        430
+      ],
+      [
+        "Spermatophyta",
+        "clade",
+        330
+      ],
+      [
+        "Angiospermae",
+        "clade",
+        140
+      ],
+      [
+        "Fagales",
+        "order",
+        95
+      ],
+      [
+        "Fagaceae",
+        "family",
+        80
+      ],
+      [
+        "Quercus",
+        "genus",
+        55
+      ],
+      [
+        "Quercus robur",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Dionaea muscipula",
+    "common": "Venus Flytrap",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "mixotroph",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Viridiplantae",
+        "kingdom",
+        1000
+      ],
+      [
+        "Embryophyta",
+        "clade",
+        470
+      ],
+      [
+        "Tracheophyta",
+        "phylum",
+        430
+      ],
+      [
+        "Spermatophyta",
+        "clade",
+        330
+      ],
+      [
+        "Angiospermae",
+        "clade",
+        140
+      ],
+      [
+        "Caryophyllales",
+        "order",
+        105
+      ],
+      [
+        "Droseraceae",
+        "family",
+        55
+      ],
+      [
+        "Dionaea muscipula",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Rafflesia arnoldii",
+    "common": "Corpse Lily",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "parasite",
+    "rarity": 4,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Viridiplantae",
+        "kingdom",
+        1000
+      ],
+      [
+        "Embryophyta",
+        "clade",
+        470
+      ],
+      [
+        "Tracheophyta",
+        "phylum",
+        430
+      ],
+      [
+        "Spermatophyta",
+        "clade",
+        330
+      ],
+      [
+        "Angiospermae",
+        "clade",
+        140
+      ],
+      [
+        "Malpighiales",
+        "order",
+        100
+      ],
+      [
+        "Rafflesiaceae",
+        "family",
+        46
+      ],
+      [
+        "Rafflesia arnoldii",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Amborella trichopoda",
+    "common": "Amborella",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "autotroph",
+    "rarity": 5,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Viridiplantae",
+        "kingdom",
+        1000
+      ],
+      [
+        "Embryophyta",
+        "clade",
+        470
+      ],
+      [
+        "Tracheophyta",
+        "phylum",
+        430
+      ],
+      [
+        "Spermatophyta",
+        "clade",
+        330
+      ],
+      [
+        "Angiospermae",
+        "clade",
+        140
+      ],
+      [
+        "Amborellales",
+        "order",
+        135
+      ],
+      [
+        "Amborella trichopoda",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Oryza sativa",
+    "common": "Asian Rice",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "autotroph",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Viridiplantae",
+        "kingdom",
+        1000
+      ],
+      [
+        "Embryophyta",
+        "clade",
+        470
+      ],
+      [
+        "Tracheophyta",
+        "phylum",
+        430
+      ],
+      [
+        "Spermatophyta",
+        "clade",
+        330
+      ],
+      [
+        "Angiospermae",
+        "clade",
+        140
+      ],
+      [
+        "Poales",
+        "order",
+        105
+      ],
+      [
+        "Poaceae",
+        "family",
+        70
+      ],
+      [
+        "Oryza sativa",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Amanita muscaria",
+    "common": "Fly Agaric",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "symbiont",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Opisthokonta",
+        "clade",
+        1300
+      ],
+      [
+        "Fungi",
+        "kingdom",
+        1000
+      ],
+      [
+        "Basidiomycota",
+        "phylum",
+        550
+      ],
+      [
+        "Agaricomycetes",
+        "class",
+        300
+      ],
+      [
+        "Agaricales",
+        "order",
+        160
+      ],
+      [
+        "Amanitaceae",
+        "family",
+        90
+      ],
+      [
+        "Amanita muscaria",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Saccharomyces cerevisiae",
+    "common": "Baker's Yeast",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "saprotroph",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Opisthokonta",
+        "clade",
+        1300
+      ],
+      [
+        "Fungi",
+        "kingdom",
+        1000
+      ],
+      [
+        "Ascomycota",
+        "phylum",
+        550
+      ],
+      [
+        "Saccharomycetes",
+        "class",
+        400
+      ],
+      [
+        "Saccharomycetales",
+        "order",
+        350
+      ],
+      [
+        "Saccharomyces cerevisiae",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Armillaria ostoyae",
+    "common": "Honey Fungus",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "saprotroph",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Opisthokonta",
+        "clade",
+        1300
+      ],
+      [
+        "Fungi",
+        "kingdom",
+        1000
+      ],
+      [
+        "Basidiomycota",
+        "phylum",
+        550
+      ],
+      [
+        "Agaricomycetes",
+        "class",
+        300
+      ],
+      [
+        "Agaricales",
+        "order",
+        160
+      ],
+      [
+        "Physalacriaceae",
+        "family",
+        80
+      ],
+      [
+        "Armillaria ostoyae",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Macrocystis pyrifera",
+    "common": "Giant Kelp",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "autotroph",
+    "rarity": 2,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Stramenopiles",
+        "clade",
+        1200
+      ],
+      [
+        "Phaeophyceae",
+        "class",
+        260
+      ],
+      [
+        "Laminariales",
+        "order",
+        65
+      ],
+      [
+        "Macrocystis pyrifera",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Physarum polycephalum",
+    "common": "Many-headed Slime Mold",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "detritivore",
+    "rarity": 3,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Asgardarchaeota",
+        "superphylum",
+        2500
+      ],
+      [
+        "Eukaryota",
+        "clade",
+        2100
+      ],
+      [
+        "Amoebozoa",
+        "clade",
+        1400
+      ],
+      [
+        "Myxogastria",
+        "class",
+        600
+      ],
+      [
+        "Physarales",
+        "order",
+        200
+      ],
+      [
+        "Physarum polycephalum",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Escherichia coli",
+    "common": "E. coli",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "terrestrial",
+    "diet": "heterotroph",
+    "rarity": 1,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Bacteria",
+        "domain",
+        3800
+      ],
+      [
+        "Pseudomonadota",
+        "phylum",
+        2500
+      ],
+      [
+        "Gammaproteobacteria",
+        "class",
+        1500
+      ],
+      [
+        "Enterobacterales",
+        "order",
+        500
+      ],
+      [
+        "Escherichia coli",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Prochlorococcus marinus",
+    "common": "Prochlorococcus",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "autotroph",
+    "rarity": 4,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Bacteria",
+        "domain",
+        3800
+      ],
+      [
+        "Cyanobacteria",
+        "phylum",
+        2700
+      ],
+      [
+        "Synechococcales",
+        "order",
+        1000
+      ],
+      [
+        "Prochlorococcus marinus",
+        "species",
+        0
+      ]
+    ]
+  },
+  {
+    "ott_id": null,
+    "latin": "Pyrolobus fumarii",
+    "common": "Fire Lobe Archaeon",
+    "extinct": false,
+    "era": "Holocene",
+    "habitat": "marine",
+    "diet": "chemotroph",
+    "rarity": 5,
+    "lineage": [
+      [
+        "Life",
+        "root",
+        4000
+      ],
+      [
+        "Archaea",
+        "domain",
+        3800
+      ],
+      [
+        "Thermoproteota",
+        "phylum",
+        3000
+      ],
+      [
+        "Thermoprotei",
+        "class",
+        2000
+      ],
+      [
+        "Desulfurococcales",
+        "order",
+        1000
+      ],
+      [
+        "Pyrolobus fumarii",
+        "species",
+        0
+      ]
+    ]
+  }
+]

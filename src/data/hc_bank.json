@@ -1,0 +1,420 @@
+[
+  {
+    "trait": "Powered Wings",
+    "answer": "convergence",
+    "a": {
+      "common": "Vampire Bat",
+      "latin": "Desmodus rotundus",
+      "clade": "Mammalia (Chiroptera)"
+    },
+    "b": {
+      "common": "Pteranodon",
+      "latin": "Pteranodon longiceps",
+      "clade": "Archosauria (Pterosauria)"
+    },
+    "out": {
+      "common": "Nile Crocodile",
+      "latin": "Crocodylus niloticus",
+      "clade": "Archosauria (Outgroup)"
+    },
+    "mrca": "Amniota (~320 Ma)",
+    "mrcaState": "Flightless",
+    "explain": "Both use skin membranes supported by elongated forelimb digits, but their last common ancestor (basal Amniota) was flightless—wings are convergent aerofoils built via deep homology upon the same pentadactyl tetrapod limb skeleton."
+  },
+  {
+    "trait": "Fusiform Body & Tail Fluke",
+    "answer": "convergence",
+    "a": {
+      "common": "Bottlenose Dolphin",
+      "latin": "Tursiops truncatus",
+      "clade": "Mammalia (Cetacea)"
+    },
+    "b": {
+      "common": "Ichthyosaurus",
+      "latin": "Ichthyosaurus communis",
+      "clade": "Diapsida (Ichthyosauria)"
+    },
+    "out": {
+      "common": "Hippopotamus",
+      "latin": "Hippopotamus amphibius",
+      "clade": "Artiodactyla (Sister)"
+    },
+    "mrca": "Amniota (~320 Ma)",
+    "mrcaState": "Terrestrial Quadruped",
+    "explain": "Hydrodynamic physics drove both whales and Mesozoic ichthyosaurs to evolve tear-drop bodies, dorsal fins, and tail flukes independently from terrestrial ancestors."
+  },
+  {
+    "trait": "Pennaceous Feathers",
+    "answer": "homology",
+    "a": {
+      "common": "Bald Eagle",
+      "latin": "Haliaeetus leucocephalus",
+      "clade": "Theropoda (Aves)"
+    },
+    "b": {
+      "common": "Velociraptor",
+      "latin": "Velociraptor mongoliensis",
+      "clade": "Theropoda (Dromaeosauridae)"
+    },
+    "out": {
+      "common": "Nile Crocodile",
+      "latin": "Crocodylus niloticus",
+      "clade": "Crocodylia (Outgroup)"
+    },
+    "mrca": "Pennaraptora (~165 Ma)",
+    "mrcaState": "Pennaceous Feathers (Inherited)",
+    "explain": "Quill knobs on Velociraptor ulnae and feathered fossils confirm pennaceous feathers diagnose Pennaraptora (nested inside Maniraptora), inherited by both dromaeosaurids and crown birds."
+  },
+  {
+    "trait": "Camera-Type Lens Eye",
+    "answer": "convergence",
+    "a": {
+      "common": "Human",
+      "latin": "Homo sapiens",
+      "clade": "Chordata (Vertebrata)"
+    },
+    "b": {
+      "common": "Common Octopus",
+      "latin": "Octopus vulgaris",
+      "clade": "Mollusca (Cephalopoda)"
+    },
+    "out": {
+      "common": "Monarch Butterfly",
+      "latin": "Danaus plexippus",
+      "clade": "Arthropoda (Compound Eye)"
+    },
+    "mrca": "Bilateria (~635 Ma)",
+    "mrcaState": "Simple Photoreceptor",
+    "explain": "Vertebrate and cephalopod camera eyes evolved independently—evidenced by wiring: vertebrate retinas are inverted (creating a blind spot), whereas octopus retinas are non-inverted."
+  },
+  {
+    "trait": "Biosonar Echolocation",
+    "answer": "convergence",
+    "a": {
+      "common": "Orca",
+      "latin": "Orcinus orca",
+      "clade": "Cetacea (Odontoceti)"
+    },
+    "b": {
+      "common": "Brandt's Bat",
+      "latin": "Myotis brandtii",
+      "clade": "Mammalia (Chiroptera)"
+    },
+    "out": {
+      "common": "Blue Whale",
+      "latin": "Balaenoptera musculus",
+      "clade": "Cetacea (Mysticeti)"
+    },
+    "mrca": "Laurasiatheria (~82 Ma)",
+    "mrcaState": "No Echolocation",
+    "explain": "Toothed whales (via nasal phonic lips & melon) and microbats (via larynx) evolved echolocation independently—even showing remarkable molecular convergence in the hearing protein Prestin."
+  },
+  {
+    "trait": "Hollow Pneumatic Bones",
+    "answer": "homology",
+    "a": {
+      "common": "Common Ostrich",
+      "latin": "Struthio camelus",
+      "clade": "Theropoda (Aves)"
+    },
+    "b": {
+      "common": "Tyrannosaurus rex",
+      "latin": "Tyrannosaurus rex",
+      "clade": "Theropoda (Tyrannosauridae)"
+    },
+    "out": {
+      "common": "Komodo Dragon",
+      "latin": "Varanus komodoensis",
+      "clade": "Squamata (Outgroup)"
+    },
+    "mrca": "Coelurosauria / Theropoda (~225 Ma)",
+    "mrcaState": "Pneumatic Skeleton",
+    "explain": "Air-sac invaded hollow bones evolved early in saurischian dinosaurs (and ornithodirans), making the pneumatic skeletons of T. rex and modern birds strictly homologous."
+  },
+  {
+    "trait": "Sabre-Toothed Upper Canines",
+    "answer": "convergence",
+    "a": {
+      "common": "Smilodon",
+      "latin": "Smilodon fatalis",
+      "clade": "Placentalia (Felidae)"
+    },
+    "b": {
+      "common": "Thylacosmilus",
+      "latin": "Thylacosmilus atrox",
+      "clade": "Metatheria (Sparassodonta)"
+    },
+    "out": {
+      "common": "Red Kangaroo",
+      "latin": "Osphranter rufus",
+      "clade": "Marsupialia (Outgroup)"
+    },
+    "mrca": "Theria (~160 Ma)",
+    "mrcaState": "Small Insectivore Dentition",
+    "explain": "Placental machairodont cats and South American marsupial-relative Thylacosmilus independently evolved hypertrophied stabbing canines separated by >150 Myr of divergence."
+  },
+  {
+    "trait": "Mammary Glands & Hair",
+    "answer": "homology",
+    "a": {
+      "common": "Platypus",
+      "latin": "Ornithorhynchus anatinus",
+      "clade": "Mammalia (Monotremata)"
+    },
+    "b": {
+      "common": "Blue Whale",
+      "latin": "Balaenoptera musculus",
+      "clade": "Mammalia (Cetacea)"
+    },
+    "out": {
+      "common": "Green Sea Turtle",
+      "latin": "Chelonia mydas",
+      "clade": "Sauropsida (Outgroup)"
+    },
+    "mrca": "Crown Mammalia (~180 Ma)",
+    "mrcaState": "Lactating & Furred",
+    "explain": "Both monotremes and cetaceans (which retain fetal vibrissae hairs and produce rich milk) inherited hair and lactation from the common ancestor of all crown mammals."
+  },
+  {
+    "trait": "Warm-Blooded Endothermy",
+    "answer": "convergence",
+    "a": {
+      "common": "Lion",
+      "latin": "Panthera leo",
+      "clade": "Synapsida (Mammalia)"
+    },
+    "b": {
+      "common": "Emperor Penguin",
+      "latin": "Aptenodytes forsteri",
+      "clade": "Sauropsida (Aves)"
+    },
+    "out": {
+      "common": "Komodo Dragon",
+      "latin": "Varanus komodoensis",
+      "clade": "Sauropsida (Ectotherm)"
+    },
+    "mrca": "Amniota (~320 Ma)",
+    "mrcaState": "Ectothermic",
+    "explain": "High-metabolism endothermy arose independently along the synapsid-to-mammal line and the archosaur-to-bird line after splitting from an ectothermic Carboniferous amniote."
+  },
+  {
+    "trait": "Muscular Gizzard & Nested Parental Care",
+    "answer": "homology",
+    "a": {
+      "common": "Nile Crocodile",
+      "latin": "Crocodylus niloticus",
+      "clade": "Archosauria (Crocodylia)"
+    },
+    "b": {
+      "common": "Bald Eagle",
+      "latin": "Haliaeetus leucocephalus",
+      "clade": "Archosauria (Aves)"
+    },
+    "out": {
+      "common": "Green Sea Turtle",
+      "latin": "Chelonia mydas",
+      "clade": "Testudines (Outgroup)"
+    },
+    "mrca": "Archosauria (~250 Ma)",
+    "mrcaState": "Muscular Gizzard & Parental Care",
+    "explain": "Both crocodilians and birds retain a muscular grinding gizzard (ventriculus) and nested parental care from their basal Archosauria ancestor. (Note: basal archosaurs also had an antorbital fenestra, but extant crocodilians have secondarily lost it!)"
+  },
+  {
+    "trait": "Pentadactyl Forelimb Blueprint",
+    "answer": "homology",
+    "a": {
+      "common": "Blue Whale (Flipper)",
+      "latin": "Balaenoptera musculus",
+      "clade": "Mammalia (Cetacea)"
+    },
+    "b": {
+      "common": "Vampire Bat (Wing)",
+      "latin": "Desmodus rotundus",
+      "clade": "Mammalia (Chiroptera)"
+    },
+    "out": {
+      "common": "Coelacanth",
+      "latin": "Latimeria chalumnae",
+      "clade": "Sarcopterygii (Fin)"
+    },
+    "mrca": "Tetrapoda (~370 Ma)",
+    "mrcaState": "5-Digit Limb Plan",
+    "explain": "Despite radically different functions (swimming vs. flying), both flipper and wing preserve the homologous humerus–radius/ulna–carpals–phalanges limb architecture of ancestral tetrapods."
+  },
+  {
+    "trait": "Bulk Filter-Feeding Apparatus",
+    "answer": "convergence",
+    "a": {
+      "common": "Blue Whale",
+      "latin": "Balaenoptera musculus",
+      "clade": "Mammalia (Mysticeti)"
+    },
+    "b": {
+      "common": "Whale Shark",
+      "latin": "Rhincodon typus",
+      "clade": "Chondrichthyes (Elasmobranchii)"
+    },
+    "out": {
+      "common": "Great White Shark",
+      "latin": "Carcharodon carcharias",
+      "clade": "Chondrichthyes (Apex Pred)"
+    },
+    "mrca": "Gnathostomata (~445 Ma)",
+    "mrcaState": "Macrophagous Predator",
+    "explain": "Baleen whales filter krill using keratinous palatal plates, whereas whale sharks filter plankton with modified cartilaginous gill raker pads—a textbook marine megafaunal convergence."
+  },
+  {
+    "trait": "Amniotic Egg",
+    "answer": "homology",
+    "a": {
+      "common": "Green Sea Turtle",
+      "latin": "Chelonia mydas",
+      "clade": "Sauropsida (Testudines)"
+    },
+    "b": {
+      "common": "Platypus",
+      "latin": "Ornithorhynchus anatinus",
+      "clade": "Synapsida (Monotremata)"
+    },
+    "out": {
+      "common": "Axolotl",
+      "latin": "Ambystoma mexicanum",
+      "clade": "Amphibia (Anamniote)"
+    },
+    "mrca": "Amniota (~320 Ma)",
+    "mrcaState": "Amniotic Egg",
+    "explain": "The amnion, chorion, and allantois membranes evolved once at the origin of Amniota—preserved as shelled eggs in both reptiles and egg-laying monotremes."
+  },
+  {
+    "trait": "Tubular Ant-Eating Snout & Sticky Tongue",
+    "answer": "convergence",
+    "a": {
+      "common": "Giant Anteater",
+      "latin": "Myrmecophaga tridactyla",
+      "clade": "Placentalia (Xenarthra)"
+    },
+    "b": {
+      "common": "Short-beaked Echidna",
+      "latin": "Tachyglossus aculeatus",
+      "clade": "Monotremata"
+    },
+    "out": {
+      "common": "Platypus",
+      "latin": "Ornithorhynchus anatinus",
+      "clade": "Monotremata (Sister)"
+    },
+    "mrca": "Crown Mammalia (~180 Ma)",
+    "mrcaState": "Generalized Insectivore",
+    "explain": "Myrmecophagy (ant/termite specialization) has evolved convergently at least five times across mammals, producing strikingly similar toothless snouts in xenarthrans, pangolins, and echidnas."
+  },
+  {
+    "trait": "Spiny Stem Succulence (CAM Water Storage)",
+    "answer": "convergence",
+    "a": {
+      "common": "Saguaro Cactus",
+      "latin": "Carnegiea gigantea",
+      "clade": "Caryophyllales (Cactaceae)"
+    },
+    "b": {
+      "common": "African Milk Barrel",
+      "latin": "Euphorbia horrida",
+      "clade": "Malpighiales (Euphorbiaceae)"
+    },
+    "out": {
+      "common": "English Oak",
+      "latin": "Quercus robur",
+      "clade": "Fagales (Woody Eudicot)"
+    },
+    "mrca": "Core Eudicots (~125 Ma)",
+    "mrcaState": "Leafy Non-Succulent",
+    "explain": "New World cacti and Old World desert euphorbs independently evolved leafless, ribbed, spiny water-storing stems in arid climates—easily separated by euphorb white latex and cyathia flowers."
+  },
+  {
+    "trait": "Pitfall Pitcher Traps (Botanical Carnivory)",
+    "answer": "convergence",
+    "a": {
+      "common": "Tropical Pitcher Plant",
+      "latin": "Nepenthes rajah",
+      "clade": "Caryophyllales (Nepenthaceae)"
+    },
+    "b": {
+      "common": "Purple Pitcher Plant",
+      "latin": "Sarracenia purpurea",
+      "clade": "Ericales (Sarraceniaceae)"
+    },
+    "out": {
+      "common": "Amborella",
+      "latin": "Amborella trichopoda",
+      "clade": "Basal Angiosperm (Outgroup)"
+    },
+    "mrca": "Core Eudicots (~120 Ma)",
+    "mrcaState": "Non-Carnivorous Leaf",
+    "explain": "Nitrogen-poor bog soils drove pitcher traps to evolve independently at least four times across flowering plants (Nepenthes, Sarracenia, Cephalotus, and Brocchinia)."
+  },
+  {
+    "trait": "Lignified Vascular Xylem & Phloem",
+    "answer": "homology",
+    "a": {
+      "common": "Coast Redwood",
+      "latin": "Sequoia sempervirens",
+      "clade": "Gymnospermae (Pinophyta)"
+    },
+    "b": {
+      "common": "English Oak",
+      "latin": "Quercus robur",
+      "clade": "Angiospermae (Fagales)"
+    },
+    "out": {
+      "common": "Common Liverwort",
+      "latin": "Marchantia polymorpha",
+      "clade": "Bryophyta (Non-Vascular)"
+    },
+    "mrca": "Tracheophyta (~430 Ma)",
+    "mrcaState": "Vascular Tracheids",
+    "explain": "Water-conducting lignified tracheids and sugar-transporting phloem evolved once at the origin of vascular plants (Tracheophyta) in the Silurian, inherited by both conifers and flowering plants."
+  },
+  {
+    "trait": "Single Posterior Flagellum (Motile Cells)",
+    "answer": "homology",
+    "a": {
+      "common": "Human (Sperm Cell)",
+      "latin": "Homo sapiens",
+      "clade": "Opisthokonta (Metazoa)"
+    },
+    "b": {
+      "common": "Chytrid Fungus (Zoospore)",
+      "latin": "Batrachochytrium dendrobatidis",
+      "clade": "Opisthokonta (Fungi)"
+    },
+    "out": {
+      "common": "Ginkgo (Multiflagellate Sperm)",
+      "latin": "Ginkgo biloba",
+      "clade": "Archaeplastida (Outgroup)"
+    },
+    "mrca": "Opisthokonta (~1,300 Ma)",
+    "mrcaState": "Single Posterior Flagellum",
+    "explain": "The defining structural synapomorphy of Opisthokonta ('posterior pole'): both animal sperm and basal chytrid fungal zoospores are propelled from behind by a single posterior flagellum."
+  },
+  {
+    "trait": "Luciferin–Luciferase Bioluminescence",
+    "answer": "convergence",
+    "a": {
+      "common": "Common Eastern Firefly",
+      "latin": "Photinus pyralis",
+      "clade": "Metazoa (Coleoptera)"
+    },
+    "b": {
+      "common": "Jack-o'-Lantern Mushroom",
+      "latin": "Omphalotus olearius",
+      "clade": "Fungi (Basidiomycota)"
+    },
+    "out": {
+      "common": "Baker's Yeast",
+      "latin": "Saccharomyces cerevisiae",
+      "clade": "Fungi (Non-Luminescent)"
+    },
+    "mrca": "Opisthokonta (~1,300 Ma)",
+    "mrcaState": "Non-Bioluminescent",
+    "explain": "Bioluminescence has evolved independently over 40 times across the Tree of Life using completely unrelated chemical substrates (D-luciferin in fireflies vs. 3-hydroxyhispidin in glowing mushrooms)."
+  }
+]

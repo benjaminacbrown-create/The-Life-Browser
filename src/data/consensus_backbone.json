@@ -1,0 +1,826 @@
+{
+  "life": {
+    "name": "Life",
+    "displayLabel": "Cellular Life (LUCA)",
+    "ott_id": 805080,
+    "rank": "root",
+    "parent": null,
+    "children": [
+      "Bacteria",
+      "Archaea"
+    ],
+    "note": "Two-Domain Tree of Life: Cellular organisms split into Bacteria and Archaea (which includes Eukaryota via Asgardarchaeota + α-proteobacterial mitochondrial endosymbiosis). Viruses are polyphyletic acellular realms outside LUCA."
+  },
+  "archaea": {
+    "name": "Archaea",
+    "ott_id": 996421,
+    "rank": "domain",
+    "parent": "life",
+    "children": [
+      "DPANN",
+      "Euryarchaeota",
+      "TACK",
+      "Asgardarchaeota"
+    ],
+    "note": "Under the Two-Domain (Eocyte / Asgard) phylogenomic consensus, Eukaryota is nested within Asgardarchaeota — making Archaea (excluding eukaryotes) a paraphyletic grade unless Eukaryota is included."
+  },
+  "asgardarchaeota": {
+    "name": "Asgardarchaeota",
+    "ott_id": null,
+    "rank": "superphylum",
+    "parent": "archaea",
+    "children": [
+      "Lokiarchaeia",
+      "Thorarchaeia",
+      "Odinarchaeia",
+      "Heimdallarchaeia",
+      "Eukaryota"
+    ],
+    "debate": "Phylogenomics places Eukaryota inside Asgardarchaeota as sister to Hodarchaeales within Heimdallarchaeia (Eme et al. 2023)."
+  },
+  "eukaryota": {
+    "name": "Eukaryota",
+    "ott_id": 304358,
+    "rank": "clade",
+    "parent": "asgardarchaeota",
+    "children": [
+      "Amorphea",
+      "Archaeplastida",
+      "SAR",
+      "Discoba",
+      "Cryptista",
+      "Haptista"
+    ],
+    "note": "Chimeric origin (~2.0 Ga): Asgardarchaean host cell + Alphaproteobacterial endosymbiont (mitochondria).",
+    "debate": "The exact root of Eukaryota (Opimoda/Amorphea vs. Diphoda vs. Discoba-early; Burki et al. 2020) remains actively researched."
+  },
+  "amorphea": {
+    "name": "Amorphea",
+    "ott_id": null,
+    "rank": "supergroup",
+    "parent": "eukaryota",
+    "children": [
+      "Amoebozoa",
+      "Obazoa"
+    ]
+  },
+  "obazoa": {
+    "name": "Obazoa",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "amorphea",
+    "children": [
+      "Breviatea",
+      "Apusomonadida",
+      "Opisthokonta"
+    ]
+  },
+  "opisthokonta": {
+    "name": "Opisthokonta",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "obazoa",
+    "children": [
+      "Holomycota",
+      "Holozoa"
+    ],
+    "note": "Unites Fungi (Holomycota) and Animals (Holozoa) as sister clades to the exclusion of Plants."
+  },
+  "holomycota": {
+    "name": "Holomycota",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "opisthokonta",
+    "children": [
+      "Fungi",
+      "Nuclearia"
+    ]
+  },
+  "holozoa": {
+    "name": "Holozoa",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "opisthokonta",
+    "children": [
+      "Ichthyosporea",
+      "Filasterea",
+      "Choanoflagellata",
+      "Metazoa"
+    ],
+    "note": "Choanoflagellata is the closest living unicellular sister clade to all multicellular animals (Metazoa)."
+  },
+  "archaeplastida": {
+    "name": "Archaeplastida",
+    "ott_id": null,
+    "rank": "supergroup",
+    "parent": "eukaryota",
+    "children": [
+      "Glaucophyta",
+      "Rhodophyta",
+      "Viridiplantae"
+    ],
+    "note": "Defined by primary plastid (chloroplast) endosymbiosis with a cyanobacterium (~1.6 Ga)."
+  },
+  "viridiplantae": {
+    "name": "Viridiplantae",
+    "ott_id": null,
+    "rank": "kingdom",
+    "parent": "archaeplastida",
+    "children": [
+      "Chlorophyta",
+      "Streptophyta"
+    ]
+  },
+  "streptophyta": {
+    "name": "Streptophyta",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "viridiplantae",
+    "children": [
+      "Charophyceae",
+      "Coleochaetophyceae",
+      "Zygnematophyceae",
+      "Embryophyta"
+    ],
+    "note": "Zygnematophyceae (conjugating green algae) is the closest living algal sister clade to land plants (Embryophyta); traditional 'Charophyta' is paraphyletic."
+  },
+  "embryophyta": {
+    "name": "Embryophyta",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "streptophyta",
+    "children": [
+      "Bryophyta",
+      "Marchantiophyta",
+      "Anthocerotophyta",
+      "Tracheophyta"
+    ],
+    "note": "Phylogenomics supports monophyletic Bryophyta s.l. (mosses, liverworts, hornworts) as sister to vascular plants (Tracheophyta)."
+  },
+  "tracheophyta": {
+    "name": "Tracheophyta",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "embryophyta",
+    "children": [
+      "Lycopodiopsida",
+      "Euphyllophyta"
+    ]
+  },
+  "euphyllophyta": {
+    "name": "Euphyllophyta",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "tracheophyta",
+    "children": [
+      "Polypodiopsida",
+      "Spermatophyta"
+    ]
+  },
+  "spermatophyta": {
+    "name": "Spermatophyta",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "euphyllophyta",
+    "children": [
+      "Acrogymnospermae",
+      "Angiospermae"
+    ]
+  },
+  "metazoa": {
+    "name": "Metazoa",
+    "ott_id": 691846,
+    "rank": "kingdom",
+    "parent": "holozoa",
+    "children": [
+      "Ctenophora",
+      "Porifera",
+      "ParaHoxozoa"
+    ],
+    "debate": "Ctenophora-sister vs. Porifera-sister: Chromosome-scale macrosynteny (Schultz et al. 2023) strongly supports Ctenophora as sister to all other animals, though site-heterogeneous protein models still debate Porifera-sister."
+  },
+  "parahoxozoa": {
+    "name": "ParaHoxozoa",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "metazoa",
+    "children": [
+      "Placozoa",
+      "Cnidaria",
+      "Bilateria"
+    ]
+  },
+  "bilateria": {
+    "name": "Bilateria",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "parahoxozoa",
+    "children": [
+      "Xenacoelomorpha",
+      "Protostomia",
+      "Deuterostomia"
+    ],
+    "debate": "Xenacoelomorpha placement (Nephrozoa vs. Xenambulacraria) and Deuterostomia monophyly vs. paraphyly remain active phylogenomic debates."
+  },
+  "protostomia": {
+    "name": "Protostomia",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "bilateria",
+    "children": [
+      "Spiralia",
+      "Ecdysozoa"
+    ]
+  },
+  "deuterostomia": {
+    "name": "Deuterostomia",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "bilateria",
+    "children": [
+      "Ambulacraria",
+      "Chordata"
+    ]
+  },
+  "ambulacraria": {
+    "name": "Ambulacraria",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "deuterostomia",
+    "children": [
+      "Echinodermata",
+      "Hemichordata"
+    ]
+  },
+  "chordata": {
+    "name": "Chordata",
+    "ott_id": 125642,
+    "rank": "phylum",
+    "parent": "deuterostomia",
+    "children": [
+      "Cephalochordata",
+      "Olfactores"
+    ]
+  },
+  "olfactores": {
+    "name": "Olfactores",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "chordata",
+    "children": [
+      "Tunicata",
+      "Vertebrata"
+    ],
+    "note": "Tunicates (Urochordata) are the closest living invertebrate sister clade to Vertebrata—closer than lancelets (Cephalochordata)."
+  },
+  "vertebrata": {
+    "name": "Vertebrata",
+    "ott_id": null,
+    "rank": "subphylum",
+    "parent": "olfactores",
+    "children": [
+      "Cyclostomata",
+      "Gnathostomata"
+    ],
+    "note": "Hagfishes and lampreys form a monophyletic jawless clade (Cyclostomata), sister to jawed vertebrates (Gnathostomata)."
+  },
+  "gnathostomata": {
+    "name": "Gnathostomata",
+    "ott_id": null,
+    "rank": "infraphylum",
+    "parent": "vertebrata",
+    "children": [
+      "Chondrichthyes",
+      "Osteichthyes",
+      {
+        "name": "Placodermi",
+        "extinct": true
+      }
+    ],
+    "note": "Extant jawed vertebrates split into Chondrichthyes and Osteichthyes (which strictly includes Tetrapoda); extinct Placodermi forms a stem-gnathostome grade."
+  },
+  "osteichthyes": {
+    "name": "Osteichthyes",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "gnathostomata",
+    "children": [
+      "Actinopterygii",
+      "Sarcopterygii"
+    ],
+    "note": "Bony vertebrates (Euteleostomi) strictly include all tetrapods inside Sarcopterygii; 'fishes' is a paraphyletic grade."
+  },
+  "sarcopterygii": {
+    "name": "Sarcopterygii",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "osteichthyes",
+    "children": [
+      "Actinistia",
+      "Rhipidistia"
+    ],
+    "note": "Lungfishes (Dipnoi) and Tetrapods form monophyletic Rhipidistia, more closely related to each other than either is to Coelacanths (Actinistia)."
+  },
+  "rhipidistia": {
+    "name": "Rhipidistia",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "sarcopterygii",
+    "children": [
+      "Dipnoi",
+      "Tetrapoda"
+    ]
+  },
+  "tetrapoda": {
+    "name": "Tetrapoda",
+    "ott_id": null,
+    "rank": "superclass",
+    "parent": "rhipidistia",
+    "children": [
+      "Amphibia",
+      "Amniota"
+    ]
+  },
+  "amniota": {
+    "name": "Amniota",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "tetrapoda",
+    "children": [
+      "Synapsida",
+      "Sauropsida"
+    ],
+    "note": "Crown Amniota splits strictly into Synapsida (stem-mammals + Mammalia) and Sauropsida (Reptilia sensu stricto, including Aves)."
+  },
+  "synapsida": {
+    "name": "Synapsida",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "amniota",
+    "children": [
+      {
+        "name": "Caseasauria",
+        "extinct": true
+      },
+      {
+        "name": "Sphenacodontia",
+        "extinct": true
+      },
+      "Therapsida"
+    ],
+    "note": "Synapsids are NOT 'mammal-like reptiles'; they are an independent primary branch of Amniota sister to Sauropsida."
+  },
+  "therapsida": {
+    "name": "Therapsida",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "synapsida",
+    "children": [
+      {
+        "name": "Dinocephalia",
+        "extinct": true
+      },
+      {
+        "name": "Anomodontia",
+        "extinct": true
+      },
+      {
+        "name": "Gorgonopsia",
+        "extinct": true
+      },
+      "Cynodontia"
+    ]
+  },
+  "cynodontia": {
+    "name": "Cynodontia",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "therapsida",
+    "children": [
+      "Mammalia"
+    ]
+  },
+  "mammalia": {
+    "name": "Mammalia",
+    "ott_id": 244265,
+    "rank": "class",
+    "parent": "cynodontia",
+    "children": [
+      "Monotremata",
+      "Theria"
+    ]
+  },
+  "theria": {
+    "name": "Theria",
+    "ott_id": null,
+    "rank": "subclass",
+    "parent": "mammalia",
+    "children": [
+      "Marsupialia",
+      "Placentalia"
+    ]
+  },
+  "placentalia": {
+    "name": "Placentalia",
+    "ott_id": null,
+    "rank": "infraclass",
+    "parent": "theria",
+    "children": [
+      "Atlantogenata",
+      "Boreoeutheria"
+    ],
+    "debate": "Basal Placentalia root (Atlantogenata vs. Exafroplacentalia vs. Epitheria) represents a rapid Late Cretaceous radiation with short internal branches."
+  },
+  "atlantogenata": {
+    "name": "Atlantogenata",
+    "ott_id": null,
+    "rank": "magnorder",
+    "parent": "placentalia",
+    "children": [
+      "Afrotheria",
+      "Xenarthra"
+    ]
+  },
+  "boreoeutheria": {
+    "name": "Boreoeutheria",
+    "ott_id": null,
+    "rank": "magnorder",
+    "parent": "placentalia",
+    "children": [
+      "Euarchontoglires",
+      "Laurasiatheria"
+    ]
+  },
+  "euarchontoglires": {
+    "name": "Euarchontoglires",
+    "ott_id": null,
+    "rank": "superorder",
+    "parent": "boreoeutheria",
+    "children": [
+      "Glires",
+      "Euarchonta"
+    ]
+  },
+  "euarchonta": {
+    "name": "Euarchonta",
+    "ott_id": null,
+    "rank": "grandorder",
+    "parent": "euarchontoglires",
+    "children": [
+      "Scandentia",
+      "Primatomorpha"
+    ]
+  },
+  "primatomorpha": {
+    "name": "Primatomorpha",
+    "ott_id": null,
+    "rank": "mirorder",
+    "parent": "euarchonta",
+    "children": [
+      "Dermoptera",
+      "Primates"
+    ]
+  },
+  "laurasiatheria": {
+    "name": "Laurasiatheria",
+    "ott_id": null,
+    "rank": "superorder",
+    "parent": "boreoeutheria",
+    "children": [
+      "Eulipotyphla",
+      "Chiroptera",
+      "Artiodactyla",
+      "Perissodactyla",
+      "Ferae"
+    ],
+    "note": "Whales & dolphins (Cetacea) are strictly nested inside Artiodactyla (Whippomorpha), NOT an independent order. Ferae unites Carnivora + Pholidota."
+  },
+  "ferae": {
+    "name": "Ferae",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "laurasiatheria",
+    "children": [
+      "Carnivora",
+      "Pholidota"
+    ]
+  },
+  "artiodactyla": {
+    "name": "Artiodactyla",
+    "ott_id": null,
+    "rank": "order",
+    "parent": "laurasiatheria",
+    "children": [
+      "Tylopoda",
+      "Suina",
+      "Ruminantia",
+      "Whippomorpha"
+    ],
+    "note": "Strictly monophyletic Artiodactyla (Cetartiodactyla) includes Cetacea inside Whippomorpha as sister to Hippopotamidae."
+  },
+  "whippomorpha": {
+    "name": "Whippomorpha",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "artiodactyla",
+    "children": [
+      "Hippopotamidae",
+      "Cetacea"
+    ]
+  },
+  "sauropsida": {
+    "name": "Sauropsida",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "amniota",
+    "children": [
+      "Lepidosauria",
+      "Archelosauria"
+    ],
+    "note": "Strictly monophyletic Reptilia (Sauropsida) includes Aves (birds) inside Archosauria → Dinosauria → Theropoda. Traditional 'Reptilia' excluding birds is paraphyletic."
+  },
+  "lepidosauria": {
+    "name": "Lepidosauria",
+    "ott_id": null,
+    "rank": "superorder",
+    "parent": "sauropsida",
+    "children": [
+      "Rhynchocephalia",
+      "Squamata"
+    ]
+  },
+  "archelosauria": {
+    "name": "Archelosauria",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "sauropsida",
+    "children": [
+      "Testudines",
+      "Archosauria"
+    ],
+    "note": "Genomic phylogenies decisively place Turtles (Testudines) as diapsid sister to Archosauria, overturning the traditional 'anapsid' hypothesis."
+  },
+  "archosauria": {
+    "name": "Archosauria",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "archelosauria",
+    "children": [
+      "Pseudosuchia",
+      "Avemetatarsalia"
+    ]
+  },
+  "pseudosuchia": {
+    "name": "Pseudosuchia",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "archosauria",
+    "children": [
+      "Crocodylia"
+    ]
+  },
+  "avemetatarsalia": {
+    "name": "Avemetatarsalia",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "archosauria",
+    "children": [
+      {
+        "name": "Pterosauria",
+        "extinct": true
+      },
+      "Dinosauria"
+    ]
+  },
+  "dinosauria": {
+    "name": "Dinosauria",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "avemetatarsalia",
+    "children": [
+      {
+        "name": "Ornithischia",
+        "extinct": true
+      },
+      {
+        "name": "Sauropodomorpha",
+        "extinct": true
+      },
+      "Theropoda"
+    ],
+    "debate": "Saurischia (Theropoda + Sauropodomorpha) vs. Ornithoscelida (Theropoda + Ornithischia; Baron et al. 2017) remains actively debated; crown birds (Aves) are living theropod dinosaurs."
+  },
+  "theropoda": {
+    "name": "Theropoda",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "dinosauria",
+    "children": [
+      {
+        "name": "Ceratosauria",
+        "extinct": true
+      },
+      {
+        "name": "Allosauroidea",
+        "extinct": true
+      },
+      "Coelurosauria"
+    ]
+  },
+  "coelurosauria": {
+    "name": "Coelurosauria",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "theropoda",
+    "children": [
+      {
+        "name": "Tyrannosauroidea",
+        "extinct": true
+      },
+      {
+        "name": "Ornithomimosauria",
+        "extinct": true
+      },
+      "Maniraptora"
+    ]
+  },
+  "maniraptora": {
+    "name": "Maniraptora",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "coelurosauria",
+    "children": [
+      {
+        "name": "Alvarezsauroidea",
+        "extinct": true
+      },
+      {
+        "name": "Therizinosauria",
+        "extinct": true
+      },
+      {
+        "name": "Oviraptorosauria",
+        "extinct": true
+      },
+      "Paraves"
+    ]
+  },
+  "paraves": {
+    "name": "Paraves",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "maniraptora",
+    "children": [
+      {
+        "name": "Dromaeosauridae",
+        "extinct": true
+      },
+      {
+        "name": "Troodontidae",
+        "extinct": true
+      },
+      "Avialae"
+    ]
+  },
+  "avialae": {
+    "name": "Avialae",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "paraves",
+    "children": [
+      {
+        "name": "Archaeopteryx",
+        "extinct": true
+      },
+      "Aves"
+    ]
+  },
+  "aves": {
+    "name": "Aves",
+    "ott_id": 81461,
+    "rank": "class",
+    "parent": "avialae",
+    "children": [
+      "Palaeognathae",
+      "Neognathae"
+    ],
+    "note": "Crown birds (Neornithes / Aves) are the sole surviving clade of Dinosauria (Theropoda → Maniraptora → Paraves → Avialae)."
+  },
+  "bacteria": {
+    "name": "Bacteria",
+    "ott_id": 844192,
+    "rank": "domain",
+    "parent": "life",
+    "children": [
+      "Terrabacteria",
+      "Gracilicutes"
+    ],
+    "note": "Major bacterial superclades: Terrabacteria includes Cyanobacteria (origin of chloroplasts); Gracilicutes includes Pseudomonadota / Alphaproteobacteria (origin of mitochondria)."
+  },
+  "terrabacteria": {
+    "name": "Terrabacteria",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "bacteria",
+    "children": [
+      "Cyanobacteria",
+      "Actinomycetota",
+      "Bacillota",
+      "Chloroflexota"
+    ]
+  },
+  "gracilicutes": {
+    "name": "Gracilicutes",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "bacteria",
+    "children": [
+      "Pseudomonadota",
+      "Bacteroidota",
+      "Spirochaetota",
+      "Planctomycetota"
+    ]
+  },
+  "dpann": {
+    "name": "DPANN",
+    "ott_id": null,
+    "rank": "superphylum",
+    "parent": "archaea",
+    "children": [
+      "Nanoarchaeota",
+      "Micrarchaeota",
+      "Diapherotrites"
+    ],
+    "note": "Ultra-small symbiotic archaea with streamlined genomes."
+  },
+  "tack": {
+    "name": "TACK",
+    "ott_id": null,
+    "rank": "superphylum",
+    "parent": "archaea",
+    "children": [
+      "Thermoproteota",
+      "Nitrososphaerota",
+      "Korarchaeota"
+    ],
+    "note": "Sister superphylum to Asgardarchaeota (and Eukaryota), spanning hyperthermophiles and marine ammonia-oxidizers."
+  },
+  "sar": {
+    "name": "SAR",
+    "ott_id": null,
+    "rank": "supergroup",
+    "parent": "eukaryota",
+    "children": [
+      "Stramenopiles",
+      "Alveolata",
+      "Rhizaria"
+    ],
+    "note": "Hyperdiverse eukaryotic supergroup uniting kelps/diatoms (Stramenopiles), dinoflagellates/ciliates (Alveolata), and foraminifera/radiolarians (Rhizaria)."
+  },
+  "fungi": {
+    "name": "Fungi",
+    "ott_id": 352914,
+    "rank": "kingdom",
+    "parent": "holomycota",
+    "children": [
+      "Chytridiomycota",
+      "Mucoromycota",
+      "Dikarya"
+    ],
+    "note": "Chitin-walled absorptive heterotrophs; Dikarya (Ascomycota + Basidiomycota) contains ~98% of described fungal species."
+  },
+  "dikarya": {
+    "name": "Dikarya",
+    "ott_id": null,
+    "rank": "subkingdom",
+    "parent": "fungi",
+    "children": [
+      "Ascomycota",
+      "Basidiomycota"
+    ]
+  },
+  "angiospermae": {
+    "name": "Angiospermae",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "spermatophyta",
+    "children": [
+      "Amborellales",
+      "Nymphaeales",
+      "Austrobaileyales",
+      "Mesangiospermae"
+    ],
+    "note": "Flowering plants (~300,000+ species); Amborella trichopoda is the living sister lineage to all other angiosperms."
+  },
+  "mesangiospermae": {
+    "name": "Mesangiospermae",
+    "ott_id": null,
+    "rank": "clade",
+    "parent": "angiospermae",
+    "children": [
+      "Magnoliids",
+      "Monocotyledonae",
+      "Eudicotyledonae"
+    ]
+  }
+}

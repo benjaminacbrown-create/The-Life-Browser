@@ -1,0 +1,507 @@
+[
+  {
+    "id": "cetacea",
+    "title": "Land → Sea: Cetacean Evolution",
+    "subtitle": "From 8 kg Eocene chevrotain-like artiodactyls to the largest animals in Earth history (+18,750× mass jump).",
+    "pfTaxa": [
+      "Hippopotamus amphibius",
+      "Balaenoptera musculus",
+      "Orcinus orca"
+    ],
+    "stages": [
+      {
+        "name": "Indohyus (sister clade)",
+        "ageMa": 48,
+        "massKg": 8,
+        "adaptPct": 18,
+        "stemProxy": true,
+        "hab": "Semi-aquatic riverine",
+        "loc": "Kashmir (Tethys margin)",
+        "notes": "Raoellid sister-clade artiodactyl (morphological proxy for basal stem-cetaceans, ghost lineage >50 Ma) with thickened, bone-ballasted involucrum in the middle ear."
+      },
+      {
+        "name": "Pakicetus",
+        "ageMa": 49,
+        "massKg": 25,
+        "adaptPct": 28,
+        "hab": "Wading fluvial predator",
+        "loc": "Pakistan (Kuldana Fm)",
+        "notes": "Earliest known stem-cetacean; wolf-sized terrestrial runner with cetacean involucrum ear anatomy and piscivorous dentition."
+      },
+      {
+        "name": "Ambulocetus",
+        "ageMa": 47,
+        "massKg": 180,
+        "adaptPct": 48,
+        "hab": "Amphibious ambush swimmer",
+        "loc": "Pakistan (Kuldana Fm)",
+        "notes": "Crocodile-like 'walking whale' with enlarged hind feet for pelvic paddling and stable oxygen isotopes indicating both fresh and marine waters."
+      },
+      {
+        "name": "Rodhocetus",
+        "ageMa": 46,
+        "massKg": 450,
+        "adaptPct": 68,
+        "hab": "Coastal marine swimmer",
+        "loc": "Pakistan (Domanda Fm)",
+        "notes": "Reduced pelvis detaching from sacrum, flexible spine for dorsoventral undulation, and shortened neck vertebrae."
+      },
+      {
+        "name": "Dorudon",
+        "ageMa": 38,
+        "massKg": 2200,
+        "adaptPct": 90,
+        "hab": "Fully pelagic marine",
+        "loc": "Wadi Al-Hitan, Egypt",
+        "notes": "Fully aquatic basilosaurid with tail flukes, flippers, tiny vestigial hind legs, and nostrils shifted halfway up the snout."
+      },
+      {
+        "name": "Basilosaurus",
+        "ageMa": 36,
+        "massKg": 14000,
+        "adaptPct": 94,
+        "hab": "Pelagic apex megafauna",
+        "loc": "Egypt & Gulf Coast USA",
+        "notes": "16-meter serpentine Eocene apex predator; first cetacean to break into true marine megafaunal gigantism."
+      },
+      {
+        "name": "Balaenoptera musculus",
+        "ageMa": 0,
+        "massKg": 150000,
+        "adaptPct": 100,
+        "hab": "Pelagic baleen giant",
+        "loc": "Global Oceans",
+        "notes": "Crown mysticete—baleen bulk filter-feeding combined with aquatic buoyancy unlocked the highest body mass in animal history."
+      }
+    ]
+  },
+  {
+    "id": "tetrapoda",
+    "title": "Water → Land: Tetrapod Conquest",
+    "subtitle": "Devonian sarcopterygian fishes evolving weight-bearing limbs, necks, and terrestrial locomotion over ~35 Myr.",
+    "pfTaxa": [
+      "Latimeria chalumnae",
+      "Ambystoma mexicanum",
+      "Homo sapiens"
+    ],
+    "stages": [
+      {
+        "name": "Eusthenopteron",
+        "ageMa": 385,
+        "massKg": 12,
+        "adaptPct": 15,
+        "hab": "Pelagic lobe-finned fish",
+        "loc": "Miguasha, Canada",
+        "notes": "Tristichopterid fish already possessing the homologous humerus, radius, and ulna bone pattern inside paired pectoral fins."
+      },
+      {
+        "name": "Panderichthys",
+        "ageMa": 380,
+        "massKg": 20,
+        "adaptPct": 34,
+        "hab": "Shallow benthic lurker",
+        "loc": "Latvia & Russia",
+        "notes": "Dorsoventrally flattened skull with dorsal eyes, loss of dorsal/anal fins, and enlarged spiracular chambers for gulping air. (Note: debated Middle Devonian Polish trackways date to ~395 Ma.)"
+      },
+      {
+        "name": "Tiktaalik",
+        "ageMa": 375,
+        "massKg": 35,
+        "adaptPct": 58,
+        "hab": "Mudflat 'fishapod'",
+        "loc": "Ellesmere Island, Arctic Canada",
+        "notes": "First functional neck freeing the head from the pectoral girdle, plus weight-bearing wrist joints capable of propping up in shallows."
+      },
+      {
+        "name": "Acanthostega",
+        "ageMa": 365,
+        "massKg": 6,
+        "adaptPct": 74,
+        "hab": "Aquatic 8-toed tetrapod",
+        "loc": "East Greenland",
+        "notes": "True digits (polydactylous 8-fingered hands) evolved while still fully aquatic with internal fish-like gills."
+      },
+      {
+        "name": "Ichthyostega",
+        "ageMa": 362,
+        "massKg": 25,
+        "adaptPct": 86,
+        "hab": "Crutching amphibious tetrapod",
+        "loc": "East Greenland",
+        "notes": "Overlapping rib cage to support lungs against gravity and reinforced shoulder/pelvic girdles for mudflat crutching."
+      },
+      {
+        "name": "Pederpes",
+        "ageMa": 348,
+        "massKg": 15,
+        "adaptPct": 98,
+        "hab": "Early terrestrial walker",
+        "loc": "Dumbarton, Scotland",
+        "notes": "Early Carboniferous tetrapod from Romer's Gap showing forward-facing feet adapted for true terrestrial walking."
+      }
+    ]
+  },
+  {
+    "id": "ichthyosaurs",
+    "title": "Land → Sea: Mesozoic Ichthyosaurs",
+    "subtitle": "Explosive post-Permian marine invasion achieving thunniform body plans and 30-tonne gigantism in <30 Myr.",
+    "pfTaxa": [
+      "Varanus komodoensis",
+      "Chelonia mydas",
+      "Orcinus orca"
+    ],
+    "stages": [
+      {
+        "name": "Cartorhynchus",
+        "ageMa": 248,
+        "massKg": 2,
+        "adaptPct": 25,
+        "hab": "Amphibious suction feeder",
+        "loc": "Anhui, China",
+        "notes": "Basal Early Triassic ichthyosauriform with flexible wrists and shortened snout, bridging terrestrial diapsids and sea dragons."
+      },
+      {
+        "name": "Chaohusaurus",
+        "ageMa": 248,
+        "massKg": 15,
+        "adaptPct": 45,
+        "hab": "Anguilliform coastal swimmer",
+        "loc": "Anhui, China",
+        "notes": "Lizard-like marine swimmer preserving live birth (viviparity) fossils—essential for severing reproductive ties to land."
+      },
+      {
+        "name": "Mixosaurus",
+        "ageMa": 242,
+        "massKg": 40,
+        "adaptPct": 68,
+        "hab": "Nearshore pursuit swimmer",
+        "loc": "Monte San Giorgio, Europe",
+        "notes": "Develops dorsal fin, deeper tail bend, and enlarged eyes for mid-water hunting."
+      },
+      {
+        "name": "Shonisaurus",
+        "ageMa": 215,
+        "massKg": 30000,
+        "adaptPct": 88,
+        "stemProxy": true,
+        "track": "Shastasauridae",
+        "hab": "Pelagic Triassic side-branch",
+        "loc": "Nevada, USA",
+        "notes": "Independent giant Triassic shastasaurid radiation (>15 m) — NOT an ancestor of smaller Jurassic parvipelvians like Ichthyosaurus."
+      },
+      {
+        "name": "Ichthyosaurus",
+        "ageMa": 195,
+        "massKg": 150,
+        "adaptPct": 95,
+        "hab": "Fast pelagic cruiser",
+        "loc": "Lyme Regis, UK",
+        "notes": "Tear-drop fusiform profile, crescent tail fluke, and paddle limbs tightly convergent with modern dolphins."
+      },
+      {
+        "name": "Ophthalmosaurus",
+        "ageMa": 160,
+        "massKg": 950,
+        "adaptPct": 100,
+        "hab": "Deep-diving pelagic hunter",
+        "loc": "Oxford Clay, UK",
+        "notes": "Massive sclerotic-ring eyes (>20 cm) adapted for deep, low-light Mesozoic ocean diving."
+      }
+    ]
+  },
+  {
+    "id": "aves",
+    "title": "Land → Air: Dinosaurs to Birds",
+    "subtitle": "Sustained 50 Myr theropod miniaturization paired with pennaceous feathers, wing-assisted incline running, and powered flight.",
+    "pfTaxa": [
+      "Tyrannosaurus rex",
+      "Velociraptor mongoliensis",
+      "Haliaeetus leucocephalus"
+    ],
+    "stages": [
+      {
+        "name": "Coelophysis",
+        "ageMa": 210,
+        "massKg": 25,
+        "adaptPct": 10,
+        "hab": "Cursorial bipedal theropod",
+        "loc": "Ghost Ranch, USA",
+        "notes": "Hollow pneumatic bones, furcula (wishbone), and bipedal posture established early in Triassic theropods."
+      },
+      {
+        "name": "Sinosauropteryx",
+        "ageMa": 125,
+        "massKg": 2.5,
+        "adaptPct": 26,
+        "stemProxy": true,
+        "hab": "Feathered ground runner (stem proxy)",
+        "loc": "Jehol Biota, China",
+        "notes": "Late-surviving compsognathid retaining basal stage-I filamentous protofeathers with melanosomes—illustrating ancestral coelurosaurian insulation that preceded flight."
+      },
+      {
+        "name": "Velociraptor",
+        "ageMa": 75,
+        "massKg": 15,
+        "adaptPct": 45,
+        "stemProxy": true,
+        "hab": "Feathered cursorial predator (stem proxy)",
+        "loc": "Gobi Desert, Mongolia",
+        "notes": "Late-surviving dromaeosaurid (paravian sister-clade, not an ancestor of birds) preserving ulnar quill knobs and semilunate carpal wrist joints."
+      },
+      {
+        "name": "Anchiornis",
+        "ageMa": 160,
+        "massKg": 0.25,
+        "adaptPct": 68,
+        "hab": "Four-winged paravian (flight debated)",
+        "loc": "Liaoning, China",
+        "notes": "Small ~250 g pennaraptoran with extensive fore- and hindlimb feathers; arboreal-down gliding vs. cursorial-up WAIR flight origins remain debated."
+      },
+      {
+        "name": "Archaeopteryx",
+        "ageMa": 150,
+        "massKg": 0.9,
+        "adaptPct": 80,
+        "hab": "Transitional flapping flier",
+        "loc": "Solnhofen, Germany",
+        "notes": "Asymmetrical flight feathers and wings paired with bony tail, clawed digits, and dinosaurian teeth."
+      },
+      {
+        "name": "Confuciusornis",
+        "ageMa": 125,
+        "massKg": 0.5,
+        "adaptPct": 92,
+        "hab": "Early beaked forest flier",
+        "loc": "Jehol Biota, China",
+        "notes": "First known toothless beak and shortened pygostyle tail stump for agile aerial maneuverability."
+      },
+      {
+        "name": "Haliaeetus leucocephalus",
+        "ageMa": 0,
+        "massKg": 5.5,
+        "adaptPct": 100,
+        "hab": "Soaring crown avian",
+        "loc": "North America",
+        "notes": "Modern neornithine flight apparatus: deep keeled sternum, fused carpometacarpus, and unidirectional avian lung airflow."
+      }
+    ]
+  },
+  {
+    "id": "pinnipeds",
+    "title": "Land → Sea: Pinniped Evolution",
+    "subtitle": "Arctoid carnivorans transitioning from Arctic freshwater otters into 3-tonne deep-diving elephant seals.",
+    "pfTaxa": [
+      "Ursus maritimus",
+      "Canis lupus",
+      "Orcinus orca"
+    ],
+    "stages": [
+      {
+        "name": "Puijila",
+        "ageMa": 23,
+        "massKg": 10,
+        "adaptPct": 24,
+        "stemProxy": true,
+        "hab": "Basal morphological proxy (23 Ma)",
+        "loc": "Devon Island, Arctic Canada",
+        "notes": "Late-surviving otter-like semimorphological proxy (23 Ma) — older marine Enaliarctos (24 Ma) shows flippers had already evolved earlier."
+      },
+      {
+        "name": "Enaliarctos",
+        "ageMa": 24,
+        "massKg": 75,
+        "adaptPct": 58,
+        "hab": "Coastal marine flipper-swimmer",
+        "loc": "Oregon & California, USA",
+        "notes": "Earliest marine pinniped with full fore- and hind-flippers but still retaining terrestrial shearing carnassial teeth."
+      },
+      {
+        "name": "Allodesmus",
+        "ageMa": 15,
+        "massKg": 400,
+        "adaptPct": 80,
+        "hab": "Pelagic Miocene diver",
+        "loc": "California & Japan",
+        "notes": "Extinct desmatophocid pinniped with huge orbits and extreme sexual dimorphism convergent with elephant seals."
+      },
+      {
+        "name": "Odobenus rosmarus",
+        "ageMa": 0,
+        "massKg": 1200,
+        "adaptPct": 92,
+        "hab": "Benthic Arctic suction-feeder",
+        "loc": "Arctic Seas",
+        "notes": "Crown odobenid with elongated canine tusks and specialized vaulted palate for benthic bivalve suction."
+      },
+      {
+        "name": "Mirounga leonina",
+        "ageMa": 0,
+        "massKg": 3000,
+        "adaptPct": 100,
+        "hab": "Abyssal pelagic diver (>2,000 m)",
+        "loc": "Southern Ocean",
+        "notes": "Largest extant pinniped—extreme myoglobin oxygen stores enable 2-hour dives to bathypelagic depths."
+      }
+    ]
+  },
+  {
+    "id": "scaling",
+    "title": "Extreme Scaling: Proboscidea vs. Xenarthra",
+    "subtitle": "Foster's Island Rule & Cope's Rule across two independent mammalian radiations (plotted as separate clade tracks).",
+    "pfTaxa": [
+      "Loxodonta africana",
+      "Mammuthus primigenius",
+      "Bradypus tridactylus"
+    ],
+    "stages": [
+      {
+        "name": "Moeritherium",
+        "ageMa": 36,
+        "massKg": 230,
+        "adaptPct": 22,
+        "track": "Proboscidea",
+        "hab": "Eocene swamp proboscidean",
+        "loc": "Fayum, Egypt",
+        "notes": "Tapir-sized ancestral proboscidean before the Neogene megafaunal body-size explosion."
+      },
+      {
+        "name": "Deinotherium",
+        "ageMa": 10,
+        "massKg": 12000,
+        "adaptPct": 75,
+        "track": "Proboscidea",
+        "hab": "Miocene browser giant",
+        "loc": "Africa & Eurasia",
+        "notes": "Downward-curving lower tusks and towering 4 m shoulder height illustrating Cope's Rule gigantism."
+      },
+      {
+        "name": "Palaeoloxodon namadicus",
+        "ageMa": 0.2,
+        "massKg": 22000,
+        "adaptPct": 100,
+        "track": "Proboscidea",
+        "hab": "Peak continental megafauna",
+        "loc": "Indian Subcontinent",
+        "notes": "Contender for the largest land mammal ever—5 m tall straight-tusked elephant."
+      },
+      {
+        "name": "Palaeoloxodon falconeri",
+        "ageMa": 0.4,
+        "massKg": 100,
+        "adaptPct": 96,
+        "track": "Proboscidea",
+        "stemProxy": true,
+        "hab": "Pleistocene insular dwarf",
+        "loc": "Sicily & Malta",
+        "notes": "Descended from giant straight-tusked elephants yet shrank 99.5% in mass (<1 m tall) on predator-free Mediterranean islands."
+      },
+      {
+        "name": "Hapalops",
+        "ageMa": 17,
+        "massKg": 40,
+        "adaptPct": 35,
+        "track": "Xenarthra",
+        "hab": "Miocene scansorial sloth",
+        "loc": "Santa Cruz Fm, Argentina",
+        "notes": "Small agile Miocene stem-folivoran predating the Plio-Pleistocene giant ground sloth radiation."
+      },
+      {
+        "name": "Megatherium",
+        "ageMa": 0.02,
+        "massKg": 4000,
+        "adaptPct": 88,
+        "track": "Xenarthra",
+        "hab": "Giant terrestrial ground sloth",
+        "loc": "South America Pampas",
+        "notes": "Elephant-sized xenarthran nearly 1,000× heavier than surviving arboreal sloths like Bradypus."
+      },
+      {
+        "name": "Bradypus tridactylus",
+        "ageMa": 0,
+        "massKg": 4.5,
+        "adaptPct": 40,
+        "track": "Xenarthra",
+        "hab": "Low-metabolism canopy sloth",
+        "loc": "Amazonia",
+        "notes": "Surviving arboreal xenarthran—low-energy canopy specialist following Pleistocene megafaunal extinction."
+      }
+    ]
+  },
+  {
+    "id": "plants",
+    "title": "Water → Land: Plant Terrestrialization",
+    "subtitle": "Ordovician green algae conquering continents via cuticles, stomata, lignin vasculature, seeds, and flowers.",
+    "pfTaxa": [
+      "Ginkgo biloba",
+      "Sequoia sempervirens",
+      "Amborella trichopoda"
+    ],
+    "stages": [
+      {
+        "name": "Chara",
+        "ageMa": 475,
+        "massKg": 0.05,
+        "adaptPct": 10,
+        "stemProxy": true,
+        "hab": "Freshwater charophyte alga",
+        "loc": "Global freshwater (extant proxy)",
+        "notes": "Charophyte green algae share phragmoplast cell division and sporopollenin precursors with land plants."
+      },
+      {
+        "name": "Cooksonia",
+        "ageMa": 428,
+        "massKg": 0.01,
+        "adaptPct": 30,
+        "hab": "Early vascular land stem",
+        "loc": "Wales & Ireland (Silurian)",
+        "notes": "Earliest known vascular plant (tracheophyte) with dichotomous leafless stems, stomata, and terminal sporangia."
+      },
+      {
+        "name": "Rhynia",
+        "ageMa": 407,
+        "massKg": 0.04,
+        "adaptPct": 45,
+        "hab": "Geothermal wetland pioneer",
+        "loc": "Rhynie Chert, Scotland",
+        "notes": "Preserved at cellular resolution with arbuscular mycorrhizal fungal symbioses essential for nutrient uptake on bare rock."
+      },
+      {
+        "name": "Archaeopteris",
+        "ageMa": 375,
+        "massKg": 15000,
+        "adaptPct": 72,
+        "hab": "First global canopy forests",
+        "loc": "Devonian Old Red Continent",
+        "notes": "Progymnosperm combining conifer-like lignified wood with fern-like spores—triggering deep soils and Devonian CO₂ drawdown."
+      },
+      {
+        "name": "Ginkgo biloba",
+        "ageMa": 270,
+        "massKg": 8000,
+        "adaptPct": 84,
+        "hab": "Gymnosperm seed tree",
+        "loc": "Permian → Present (East Asia)",
+        "notes": "Seed habit freed reproduction from surface water; motile flagellated sperm inside pollen tubes retain an ancient botanical trait."
+      },
+      {
+        "name": "Amborella trichopoda",
+        "ageMa": 130,
+        "massKg": 45,
+        "adaptPct": 93,
+        "stemProxy": true,
+        "hab": "Basal understory angiosperm",
+        "loc": "New Caledonia (living sister)",
+        "notes": "Sister taxon to all ~300,000 living flowering plants; lacks xylem vessels, bridging gymnosperms and crown angiosperms."
+      },
+      {
+        "name": "Sequoia sempervirens",
+        "ageMa": 0,
+        "massKg": 1000000,
+        "adaptPct": 100,
+        "hab": "Temperate rainforest giant",
+        "loc": "Pacific Coast, North America",
+        "notes": "Over 100 m tall and 1,000+ tonnes—demonstrating the vertical hydraulic limits of lignified tracheid water transport."
+      }
+    ]
+  }
+]

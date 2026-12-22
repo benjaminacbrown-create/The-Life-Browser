@@ -1,0 +1,860 @@
+{
+  "label": "Life",
+  "ageMa": 4000,
+  "children": [
+    {
+      "label": "Archaeplastida",
+      "ageMa": 1600,
+      "children": [
+        {
+          "label": "Spermatophyta",
+          "ageMa": 330,
+          "children": [
+            {
+              "label": "Acrogymnospermae",
+              "ageMa": 300,
+              "children": [
+                {
+                  "tip": "Ginkgo biloba",
+                  "ageMa": 0
+                },
+                {
+                  "tip": "Sequoia sempervirens",
+                  "ageMa": 0
+                }
+              ]
+            },
+            {
+              "label": "Angiospermae",
+              "ageMa": 140,
+              "children": [
+                {
+                  "tip": "Amborella trichopoda",
+                  "ageMa": 0
+                },
+                {
+                  "label": "Eudicotyledonae",
+                  "ageMa": 120,
+                  "children": [
+                    {
+                      "tip": "Arabidopsis thaliana",
+                      "ageMa": 0
+                    },
+                    {
+                      "tip": "Quercus robur",
+                      "ageMa": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Chordata",
+      "ageMa": 540,
+      "children": [
+        {
+          "tip": "Dunkleosteus terrelli",
+          "ageMa": 358
+        },
+        {
+          "label": "Chondrichthyes",
+          "ageMa": 420,
+          "children": [
+            {
+              "label": "Lamniformes",
+              "ageMa": 60,
+              "children": [
+                {
+                  "tip": "Carcharodon carcharias",
+                  "ageMa": 0
+                },
+                {
+                  "tip": "Otodus megalodon",
+                  "ageMa": 3.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Osteichthyes",
+          "ageMa": 425,
+          "children": [
+            {
+              "tip": "Latimeria chalumnae",
+              "ageMa": 0
+            },
+            {
+              "label": "Tetrapoda",
+              "ageMa": 340,
+              "children": [
+                {
+                  "tip": "Ambystoma mexicanum",
+                  "ageMa": 0
+                },
+                {
+                  "label": "Amniota",
+                  "ageMa": 320,
+                  "children": [
+                    {
+                      "label": "Sauropsida",
+                      "ageMa": 310,
+                      "children": [
+                        {
+                          "tip": "Varanus komodoensis",
+                          "ageMa": 0
+                        },
+                        {
+                          "label": "Archelosauria",
+                          "ageMa": 260,
+                          "children": [
+                            {
+                              "tip": "Chelonia mydas",
+                              "ageMa": 0
+                            },
+                            {
+                              "label": "Archosauria",
+                              "ageMa": 250,
+                              "children": [
+                                {
+                                  "tip": "Crocodylus niloticus",
+                                  "ageMa": 0
+                                },
+                                {
+                                  "label": "Dinosauria",
+                                  "ageMa": 235,
+                                  "children": [
+                                    {
+                                      "label": "Sauropodomorpha",
+                                      "ageMa": 228,
+                                      "children": [
+                                        {
+                                          "tip": "Thecodontosaurus antiquus",
+                                          "ageMa": 205
+                                        },
+                                        {
+                                          "label": "Plateosauria",
+                                          "ageMa": 215,
+                                          "children": [
+                                            {
+                                              "tip": "Plateosaurus engelhardti",
+                                              "ageMa": 208
+                                            },
+                                            {
+                                              "label": "Eusauropoda",
+                                              "ageMa": 185,
+                                              "children": [
+                                                {
+                                                  "label": "Diplodocoidea",
+                                                  "ageMa": 165,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Diplodocus carnegii",
+                                                      "ageMa": 150
+                                                    },
+                                                    {
+                                                      "tip": "Apatosaurus ajax",
+                                                      "ageMa": 151
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "label": "Macronaria",
+                                                  "ageMa": 165,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Camarasaurus lentus",
+                                                      "ageMa": 147
+                                                    },
+                                                    {
+                                                      "label": "Titanosauriformes",
+                                                      "ageMa": 158,
+                                                      "children": [
+                                                        {
+                                                          "tip": "Brachiosaurus altithorax",
+                                                          "ageMa": 153
+                                                        },
+                                                        {
+                                                          "tip": "Europasaurus holgeri",
+                                                          "ageMa": 154
+                                                        },
+                                                        {
+                                                          "label": "Titanosauria",
+                                                          "ageMa": 120,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Dreadnoughtus schrani",
+                                                              "ageMa": 77
+                                                            },
+                                                            {
+                                                              "tip": "Patagotitan mayorum",
+                                                              "ageMa": 100
+                                                            },
+                                                            {
+                                                              "tip": "Argentinosaurus huinculensis",
+                                                              "ageMa": 93
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "label": "Theropoda",
+                                      "ageMa": 225,
+                                      "children": [
+                                        {
+                                          "tip": "Carnotaurus sastrei",
+                                          "ageMa": 69
+                                        },
+                                        {
+                                          "label": "Tetanurae",
+                                          "ageMa": 200,
+                                          "children": [
+                                            {
+                                              "label": "Spinosaurus+Allosauroidea",
+                                              "ageMa": 175,
+                                              "children": [
+                                                {
+                                                  "tip": "Spinosaurus aegyptiacus",
+                                                  "ageMa": 93
+                                                },
+                                                {
+                                                  "label": "Allosauroidea",
+                                                  "ageMa": 160,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Allosaurus fragilis",
+                                                      "ageMa": 145
+                                                    },
+                                                    {
+                                                      "tip": "Giganotosaurus carolinii",
+                                                      "ageMa": 96
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "label": "Coelurosauria",
+                                              "ageMa": 170,
+                                              "children": [
+                                                {
+                                                  "tip": "Tyrannosaurus rex",
+                                                  "ageMa": 66
+                                                },
+                                                {
+                                                  "tip": "Compsognathus longipes",
+                                                  "ageMa": 150
+                                                },
+                                                {
+                                                  "label": "Pennaraptora",
+                                                  "ageMa": 162,
+                                                  "children": [
+                                                    {
+                                                      "label": "Dromaeosauridae",
+                                                      "ageMa": 140,
+                                                      "children": [
+                                                        {
+                                                          "tip": "Microraptor zhaoianus",
+                                                          "ageMa": 120
+                                                        },
+                                                        {
+                                                          "label": "Eudromaeosauria",
+                                                          "ageMa": 128,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Utahraptor ostrommaysi",
+                                                              "ageMa": 125
+                                                            },
+                                                            {
+                                                              "tip": "Deinonychus antirrhopus",
+                                                              "ageMa": 110
+                                                            },
+                                                            {
+                                                              "tip": "Velociraptor mongoliensis",
+                                                              "ageMa": 71
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "label": "Aves",
+                                                      "ageMa": 85,
+                                                      "children": [
+                                                        {
+                                                          "tip": "Struthio camelus",
+                                                          "ageMa": 0
+                                                        },
+                                                        {
+                                                          "label": "Neognathae",
+                                                          "ageMa": 72,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Aptenodytes forsteri",
+                                                              "ageMa": 0
+                                                            },
+                                                            {
+                                                              "tip": "Haliaeetus leucocephalus",
+                                                              "ageMa": 0
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Mammalia",
+                      "ageMa": 180,
+                      "children": [
+                        {
+                          "tip": "Ornithorhynchus anatinus",
+                          "ageMa": 0
+                        },
+                        {
+                          "label": "Placentalia",
+                          "ageMa": 100,
+                          "children": [
+                            {
+                              "label": "Atlantogenata",
+                              "ageMa": 95,
+                              "children": [
+                                {
+                                  "label": "Proboscidea",
+                                  "ageMa": 7,
+                                  "children": [
+                                    {
+                                      "tip": "Loxodonta africana",
+                                      "ageMa": 0
+                                    },
+                                    {
+                                      "tip": "Mammuthus primigenius",
+                                      "ageMa": 0.004
+                                    }
+                                  ]
+                                },
+                                {
+                                  "label": "Folivora",
+                                  "ageMa": 30,
+                                  "children": [
+                                    {
+                                      "tip": "Bradypus tridactylus",
+                                      "ageMa": 0
+                                    },
+                                    {
+                                      "tip": "Megatherium americanum",
+                                      "ageMa": 0.008
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "label": "Boreoeutheria",
+                              "ageMa": 92,
+                              "children": [
+                                {
+                                  "label": "Euarchontoglires",
+                                  "ageMa": 85,
+                                  "children": [
+                                    {
+                                      "label": "Rodentia",
+                                      "ageMa": 62,
+                                      "children": [
+                                        {
+                                          "tip": "Sciurus vulgaris",
+                                          "ageMa": 0
+                                        },
+                                        {
+                                          "label": "Hystricomorpha",
+                                          "ageMa": 52,
+                                          "children": [
+                                            {
+                                              "tip": "Heterocephalus glaber",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "tip": "Hydrochoerus hydrochaeris",
+                                              "ageMa": 0
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "label": "Castor+Muridae",
+                                          "ageMa": 58,
+                                          "children": [
+                                            {
+                                              "tip": "Castor fiber",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "label": "Muridae",
+                                              "ageMa": 12,
+                                              "children": [
+                                                {
+                                                  "tip": "Mus musculus",
+                                                  "ageMa": 0
+                                                },
+                                                {
+                                                  "tip": "Rattus norvegicus",
+                                                  "ageMa": 0
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "label": "Primates",
+                                      "ageMa": 66,
+                                      "children": [
+                                        {
+                                          "label": "Strepsirrhini",
+                                          "ageMa": 38,
+                                          "children": [
+                                            {
+                                              "tip": "Microcebus murinus",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "tip": "Lemur catta",
+                                              "ageMa": 0
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "label": "Haplorhini",
+                                          "ageMa": 43,
+                                          "children": [
+                                            {
+                                              "tip": "Callithrix jacchus",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "label": "Catarrhini",
+                                              "ageMa": 29,
+                                              "children": [
+                                                {
+                                                  "label": "Cercopithecidae",
+                                                  "ageMa": 11,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Macaca mulatta",
+                                                      "ageMa": 0
+                                                    },
+                                                    {
+                                                      "tip": "Papio anubis",
+                                                      "ageMa": 0
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "label": "Hominidae",
+                                                  "ageMa": 16,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Pongo pygmaeus",
+                                                      "ageMa": 0
+                                                    },
+                                                    {
+                                                      "label": "Homininae",
+                                                      "ageMa": 9,
+                                                      "children": [
+                                                        {
+                                                          "tip": "Gorilla gorilla",
+                                                          "ageMa": 0
+                                                        },
+                                                        {
+                                                          "label": "Pan+Homo",
+                                                          "ageMa": 6.5,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Pan troglodytes",
+                                                              "ageMa": 0
+                                                            },
+                                                            {
+                                                              "tip": "Homo sapiens",
+                                                              "ageMa": 0
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "label": "Laurasiatheria",
+                                  "ageMa": 82,
+                                  "children": [
+                                    {
+                                      "label": "Chiroptera",
+                                      "ageMa": 64,
+                                      "children": [
+                                        {
+                                          "label": "Yinpterochiroptera",
+                                          "ageMa": 52,
+                                          "children": [
+                                            {
+                                              "tip": "Craseonycteris thonglongyai",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "label": "Pteropodidae",
+                                              "ageMa": 22,
+                                              "children": [
+                                                {
+                                                  "tip": "Rousettus aegyptiacus",
+                                                  "ageMa": 0
+                                                },
+                                                {
+                                                  "tip": "Pteropus vampyrus",
+                                                  "ageMa": 0
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "label": "Yangochiroptera",
+                                          "ageMa": 50,
+                                          "children": [
+                                            {
+                                              "tip": "Myotis brandtii",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "tip": "Desmodus rotundus",
+                                              "ageMa": 0
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "label": "Carnivora",
+                                      "ageMa": 54,
+                                      "children": [
+                                        {
+                                          "label": "Feliformia",
+                                          "ageMa": 40,
+                                          "children": [
+                                            {
+                                              "tip": "Suricata suricatta",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "label": "Felidae",
+                                              "ageMa": 15,
+                                              "children": [
+                                                {
+                                                  "tip": "Smilodon fatalis",
+                                                  "ageMa": 0.01
+                                                },
+                                                {
+                                                  "tip": "Panthera leo",
+                                                  "ageMa": 0
+                                                },
+                                                {
+                                                  "tip": "Acinonyx jubatus",
+                                                  "ageMa": 0
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "label": "Caniformia",
+                                          "ageMa": 42,
+                                          "children": [
+                                            {
+                                              "label": "Canidae",
+                                              "ageMa": 12,
+                                              "children": [
+                                                {
+                                                  "tip": "Vulpes vulpes",
+                                                  "ageMa": 0
+                                                },
+                                                {
+                                                  "tip": "Canis lupus",
+                                                  "ageMa": 0
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "label": "Arctoidea",
+                                              "ageMa": 38,
+                                              "children": [
+                                                {
+                                                  "tip": "Mustela nivalis",
+                                                  "ageMa": 0
+                                                },
+                                                {
+                                                  "label": "Ursidae+Pinnipedia",
+                                                  "ageMa": 35,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Ursus maritimus",
+                                                      "ageMa": 0
+                                                    },
+                                                    {
+                                                      "label": "Pinnipedia",
+                                                      "ageMa": 27,
+                                                      "children": [
+                                                        {
+                                                          "tip": "Odobenus rosmarus",
+                                                          "ageMa": 0
+                                                        },
+                                                        {
+                                                          "tip": "Mirounga leonina",
+                                                          "ageMa": 0
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "label": "Artiodactyla",
+                                      "ageMa": 62,
+                                      "children": [
+                                        {
+                                          "tip": "Camelus dromedarius",
+                                          "ageMa": 0
+                                        },
+                                        {
+                                          "label": "Artiofabula",
+                                          "ageMa": 58,
+                                          "children": [
+                                            {
+                                              "tip": "Sus scrofa",
+                                              "ageMa": 0
+                                            },
+                                            {
+                                              "label": "Cetruminantia",
+                                              "ageMa": 56,
+                                              "children": [
+                                                {
+                                                  "label": "Ruminantia",
+                                                  "ageMa": 45,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Tragulus kanchil",
+                                                      "ageMa": 0
+                                                    },
+                                                    {
+                                                      "label": "Pecora",
+                                                      "ageMa": 26,
+                                                      "children": [
+                                                        {
+                                                          "tip": "Giraffa camelopardalis",
+                                                          "ageMa": 0
+                                                        },
+                                                        {
+                                                          "label": "Antilocapridae+Bovidae",
+                                                          "ageMa": 22,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Madoqua kirkii",
+                                                              "ageMa": 0
+                                                            },
+                                                            {
+                                                              "tip": "Bison bison",
+                                                              "ageMa": 0
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "label": "Cervidae",
+                                                          "ageMa": 12,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Capreolus capreolus",
+                                                              "ageMa": 0
+                                                            },
+                                                            {
+                                                              "tip": "Alces alces",
+                                                              "ageMa": 0
+                                                            },
+                                                            {
+                                                              "tip": "Cervus elaphus",
+                                                              "ageMa": 0
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "label": "Whippomorpha",
+                                                  "ageMa": 55,
+                                                  "children": [
+                                                    {
+                                                      "tip": "Hippopotamus amphibius",
+                                                      "ageMa": 0
+                                                    },
+                                                    {
+                                                      "label": "Cetacea",
+                                                      "ageMa": 36,
+                                                      "children": [
+                                                        {
+                                                          "label": "Mysticeti",
+                                                          "ageMa": 30,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Balaena mysticetus",
+                                                              "ageMa": 0
+                                                            },
+                                                            {
+                                                              "label": "Balaenopteridae",
+                                                              "ageMa": 16,
+                                                              "children": [
+                                                                {
+                                                                  "tip": "Megaptera novaeangliae",
+                                                                  "ageMa": 0
+                                                                },
+                                                                {
+                                                                  "tip": "Balaenoptera acutorostrata",
+                                                                  "ageMa": 0
+                                                                },
+                                                                {
+                                                                  "tip": "Balaenoptera musculus",
+                                                                  "ageMa": 0
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "label": "Odontoceti",
+                                                          "ageMa": 32,
+                                                          "children": [
+                                                            {
+                                                              "tip": "Physeter macrocephalus",
+                                                              "ageMa": 0
+                                                            },
+                                                            {
+                                                              "label": "Delphinida",
+                                                              "ageMa": 23,
+                                                              "children": [
+                                                                {
+                                                                  "label": "Delphinidae",
+                                                                  "ageMa": 10,
+                                                                  "children": [
+                                                                    {
+                                                                      "tip": "Orcinus orca",
+                                                                      "ageMa": 0
+                                                                    },
+                                                                    {
+                                                                      "tip": "Tursiops truncatus",
+                                                                      "ageMa": 0
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "label": "Monodontidae+Phocoenidae",
+                                                                  "ageMa": 15,
+                                                                  "children": [
+                                                                    {
+                                                                      "label": "Monodontidae",
+                                                                      "ageMa": 7,
+                                                                      "children": [
+                                                                        {
+                                                                          "tip": "Delphinapterus leucas",
+                                                                          "ageMa": 0
+                                                                        },
+                                                                        {
+                                                                          "tip": "Monodon monoceros",
+                                                                          "ageMa": 0
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "label": "Phocoenidae",
+                                                                      "ageMa": 5,
+                                                                      "children": [
+                                                                        {
+                                                                          "tip": "Phocoena sinus",
+                                                                          "ageMa": 0
+                                                                        },
+                                                                        {
+                                                                          "tip": "Phocoena phocoena",
+                                                                          "ageMa": 0
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

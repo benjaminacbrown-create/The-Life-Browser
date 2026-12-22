@@ -1,0 +1,426 @@
+[
+  {
+    "id": "ediacara",
+    "name": "Ediacara Hills",
+    "ageMa": 555,
+    "period": "Ediacaran",
+    "modernLoc": "Flinders Ranges, Australia",
+    "pLat": 14,
+    "pLng": 120,
+    "lat": -30.8,
+    "lng": 138.1,
+    "env": "Shallow wave-swept marine shelf",
+    "pres": "Microbial mat sole casts in quartzite",
+    "summary": "The benchmark assemblage of soft-bodied Ediacaran organisms predating mineralized skeletons.",
+    "taxa": [
+      [
+        "Dickinsonia",
+        "Quilted mat-grazer"
+      ],
+      [
+        "Spriggina",
+        "Segmented bilaterian-like frond"
+      ],
+      [
+        "Charnia",
+        "Deep-water rangeomorph frond"
+      ],
+      [
+        "Kimberella",
+        "Early mollusc-like grazer"
+      ],
+      [
+        "Tribrachidium",
+        "Triradial enigmatic disc"
+      ]
+    ]
+  },
+  {
+    "id": "chengjiang",
+    "name": "Chengjiang Biota",
+    "ageMa": 518,
+    "period": "Cambrian Stage 3",
+    "modernLoc": "Yunnan, China",
+    "pLat": 10,
+    "pLng": 72,
+    "lat": 24.7,
+    "lng": 102.9,
+    "env": "Subtropical deltaic marine mudflats",
+    "pres": "Pyritized soft tissues in Maotianshan Shale",
+    "summary": "Captures the earliest surge of the Cambrian Explosion, including the oldest known jawless vertebrates.",
+    "taxa": [
+      [
+        "Myllokunmingia",
+        "Earliest known vertebrate"
+      ],
+      [
+        "Haikouichthys",
+        "Early craniate chordate"
+      ],
+      [
+        "Anomalocaris",
+        "Apex radiodont predator"
+      ],
+      [
+        "Hallucigenia",
+        "Spiny lobopodian"
+      ],
+      [
+        "Naraoia",
+        "Soft-bodied trilobitomorph"
+      ]
+    ]
+  },
+  {
+    "id": "burgess",
+    "name": "Burgess Shale",
+    "ageMa": 508,
+    "period": "Cambrian (Wuliuan)",
+    "modernLoc": "Yoho NP, Canada",
+    "pLat": 4,
+    "pLng": -96,
+    "lat": 51.4,
+    "lng": -116.5,
+    "env": "Base of submarine Cathedral Escarpment",
+    "pres": "Carbonaceous compression films",
+    "summary": "Iconic mid-Cambrian window preserving eyes, guts, and appendages of early stem-arthropods and chordates.",
+    "taxa": [
+      [
+        "Anomalocaris",
+        "Giant radiodont apex predator"
+      ],
+      [
+        "Opabinia",
+        "Five-eyed proboscis stem-arthropod"
+      ],
+      [
+        "Hallucigenia",
+        "Armoured lobopodian"
+      ],
+      [
+        "Pikaia",
+        "Early lancelet-like chordate"
+      ],
+      [
+        "Wiwaxia",
+        "Scale-armoured lophotrochozoan"
+      ]
+    ]
+  },
+  {
+    "id": "rhynie",
+    "name": "Rhynie Chert",
+    "ageMa": 407,
+    "period": "Early Devonian",
+    "modernLoc": "Aberdeenshire, Scotland",
+    "pLat": -22,
+    "pLng": -12,
+    "lat": 57.3,
+    "lng": -2.8,
+    "env": "Silica-rich terrestrial hot springs",
+    "pres": "3D cellular permineralization in sinter",
+    "summary": "World's earliest preserved terrestrial ecosystem—freezing vascular plants, fungi, and early arachnids at cellular resolution.",
+    "taxa": [
+      [
+        "Rhynia",
+        "Early leafless vascular plant"
+      ],
+      [
+        "Aglaophyton",
+        "Mycorrhizal early land plant"
+      ],
+      [
+        "Palaeocharinus",
+        "Trigonotarbid arachnid"
+      ],
+      [
+        "Lepidocaris",
+        "Early freshwater crustacean"
+      ]
+    ]
+  },
+  {
+    "id": "cleveland",
+    "name": "Cleveland Shale",
+    "ageMa": 358,
+    "period": "Late Devonian",
+    "modernLoc": "Ohio, USA",
+    "pLat": -26,
+    "pLng": -46,
+    "lat": 41.4,
+    "lng": -81.8,
+    "env": "Anoxic epicontinental Appalachian sea",
+    "pres": "Concretions preserving cartilage & armour",
+    "summary": "Late Devonian pelagic marine assemblage famous for apex armoured placoderms and early fast-swimming sharks.",
+    "taxa": [
+      [
+        "Dunkleosteus",
+        "Apex arthrodire placoderm"
+      ],
+      [
+        "Cladoselache",
+        "Early pelagic chondrichthyan"
+      ],
+      [
+        "Titanichthys",
+        "Filter-feeding giant placoderm"
+      ],
+      [
+        "Stethacanthus",
+        "Anvil-finned shark relative"
+      ]
+    ]
+  },
+  {
+    "id": "mazon",
+    "name": "Mazon Creek",
+    "ageMa": 307,
+    "period": "Carboniferous (Moscovian)",
+    "modernLoc": "Illinois, USA",
+    "pLat": -2,
+    "pLng": -30,
+    "lat": 41.3,
+    "lng": -88.3,
+    "env": "Equatorial coal-swamp river delta",
+    "pres": "Siderite ironstone nodules",
+    "summary": "Preserves both lush coal-forest swamp fauna and estuarine marine mysteries from peak atmospheric O₂.",
+    "taxa": [
+      [
+        "Tullimonstrum",
+        "Enigmatic Tully Monster"
+      ],
+      [
+        "Arthropleura",
+        "Giant millipede relative"
+      ],
+      [
+        "Bandringa",
+        "Freshwater/estuarine shark"
+      ],
+      [
+        "Acanthodes",
+        "Spiny stem-osteichthyan"
+      ],
+      [
+        "Neuropteris",
+        "Seed-fern foliage"
+      ]
+    ]
+  },
+  {
+    "id": "karoo",
+    "name": "Karoo Basin (Beaufort)",
+    "ageMa": 255,
+    "period": "Late Permian",
+    "modernLoc": "Eastern/Western Cape, South Africa",
+    "pLat": -56,
+    "pLng": 14,
+    "lat": -32.2,
+    "lng": 22.6,
+    "env": "Semi-arid floodplain & braided rivers",
+    "pres": "Articulated mudstone vertebrate beds",
+    "summary": "The premier terrestrial record of synapsid dominance and the End-Permian mass extinction turnover.",
+    "taxa": [
+      [
+        "Gorgonops",
+        "Sabre-toothed apex therapsid"
+      ],
+      [
+        "Lystrosaurus",
+        "P-T disaster-taxon dicynodont"
+      ],
+      [
+        "Diictodon",
+        "Burrowing dicynodont"
+      ],
+      [
+        "Moschops",
+        "Thick-skulled dinocephalian"
+      ],
+      [
+        "Pareiasaurus",
+        "Armoured parareptile"
+      ]
+    ]
+  },
+  {
+    "id": "solnhofen",
+    "name": "Solnhofen Limestone",
+    "ageMa": 150,
+    "period": "Late Jurassic (Tithonian)",
+    "modernLoc": "Bavaria, Germany",
+    "pLat": 30,
+    "pLng": 22,
+    "lat": 48.9,
+    "lng": 11.0,
+    "env": "Hypersaline tropical coral-reef lagoons",
+    "pres": "Ultra-fine lithographic micrite limestone",
+    "summary": "Calm, anoxic lagoon floors preserved delicate feathers, pterosaur wing membranes, and marine crustaceans.",
+    "taxa": [
+      [
+        "Archaeopteryx",
+        "Transitional feathered avialan"
+      ],
+      [
+        "Compsognathus",
+        "Small cursorial theropod"
+      ],
+      [
+        "Rhamphorhynchus",
+        "Long-tailed pterosaur"
+      ],
+      [
+        "Pterodactylus",
+        "Short-tailed pterosaur"
+      ],
+      [
+        "Mesolimulus",
+        "Jurassic horseshoe crab"
+      ]
+    ]
+  },
+  {
+    "id": "jehol",
+    "name": "Jehol Biota (Yixian)",
+    "ageMa": 125,
+    "period": "Early Cretaceous",
+    "modernLoc": "Liaoning, China",
+    "pLat": 42,
+    "pLng": 118,
+    "lat": 41.5,
+    "lng": 121.2,
+    "env": "Volcanic freshwater lakes & forests",
+    "pres": "Fine lacustrine tuffaceous shale",
+    "summary": "Volcanic ash falls entombed feathered dinosaurs, early birds, flowering plants, and dinosaur-eating mammals.",
+    "taxa": [
+      [
+        "Microraptor",
+        "Four-winged dromaeosaurid"
+      ],
+      [
+        "Sinosauropteryx",
+        "Banded-tail feathered theropod"
+      ],
+      [
+        "Confuciusornis",
+        "Early beaked bird"
+      ],
+      [
+        "Repenomamus",
+        "Predatory Cretaceous mammal"
+      ],
+      [
+        "Psittacosaurus",
+        "Early horned ceratopsian"
+      ]
+    ]
+  },
+  {
+    "id": "hellcreek",
+    "name": "Hell Creek Formation",
+    "ageMa": 66,
+    "period": "Late Cretaceous (Maastrichtian)",
+    "modernLoc": "Montana & Dakotas, USA",
+    "pLat": 52,
+    "pLng": -78,
+    "lat": 47.6,
+    "lng": -106.8,
+    "env": "Subtropical coastal river floodplains",
+    "pres": "Fluvial sandstone & K-Pg iridium clay",
+    "summary": "Documents the final two million years of the non-avian dinosaurs directly up to the Chicxulub impact boundary.",
+    "taxa": [
+      [
+        "Tyrannosaurus",
+        "Apex tyrannosaurid theropod"
+      ],
+      [
+        "Triceratops",
+        "Three-horned ceratopsid"
+      ],
+      [
+        "Ankylosaurus",
+        "Club-tailed armoured dinosaur"
+      ],
+      [
+        "Edmontosaurus",
+        "Duck-billed hadrosaurid"
+      ],
+      [
+        "Azhdarchidae",
+        "Fragmentary giant azhdarchid (classic Quetzalcoatlus is Javelina Fm, TX)"
+      ]
+    ]
+  },
+  {
+    "id": "messel",
+    "name": "Messel Pit",
+    "ageMa": 47,
+    "period": "Eocene (Lutetian)",
+    "modernLoc": "Hesse, Germany",
+    "pLat": 43,
+    "pLng": 8,
+    "lat": 49.9,
+    "lng": 8.75,
+    "env": "Deep subtropical maar crater lake",
+    "pres": "Oil shale with fur, gut contents & iridescent beetles",
+    "summary": "Eocene hothouse snapshot preserving early primates, dawn horses, and the earliest echolocating bats.",
+    "taxa": [
+      [
+        "Darwinius",
+        "Adapiform stem-primate"
+      ],
+      [
+        "Eurohippus",
+        "Four-toed dawn horse"
+      ],
+      [
+        "Palaeochiropteryx",
+        "Early echolocating bat"
+      ],
+      [
+        "Gastornis",
+        "Giant flightless bird"
+      ],
+      [
+        "Kopidodon",
+        "Arboreal pantolestid mammal"
+      ]
+    ]
+  },
+  {
+    "id": "labrea",
+    "name": "Rancho La Brea",
+    "ageMa": 0,
+    "period": "Late Pleistocene (40–11 ka)",
+    "modernLoc": "Los Angeles, USA",
+    "pLat": 34,
+    "pLng": -118.3,
+    "lat": 34.06,
+    "lng": -118.35,
+    "env": "Coastal sagebrush & asphalt seeps",
+    "pres": "Asphalt-impregnated bone beds",
+    "summary": "Natural predator traps preserving millions of Ice Age megafauna bones right before the end-Pleistocene extinction.",
+    "taxa": [
+      [
+        "Smilodon",
+        "Sabre-toothed felid"
+      ],
+      [
+        "Aenocyon",
+        "Dire wolf"
+      ],
+      [
+        "Mammuthus",
+        "Columbian mammoth"
+      ],
+      [
+        "Paramylodon",
+        "Harlan's ground sloth"
+      ],
+      [
+        "Teratornis",
+        "Giant condor-like scavenger"
+      ]
+    ]
+  }
+]

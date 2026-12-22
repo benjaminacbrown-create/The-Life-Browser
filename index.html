@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-Genetic Terminal // Open Tree of Life OS</title>
+    <meta name="description" content="Interactive phylogenetics, paleobiology, macroevolutionary allometry (OLS/RMA/PIC), 3D Paleo-Globe, and bio-acoustics platform built on Open Tree of Life, GBIF, PBDB, and GPlates.">
+    <meta name="theme-color" content="#030806">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2710%27 fill=%27%23030806%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2710%27 fill=%27%23ffb703%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2722%27 fill=%27none%27 stroke=%27%2306d6a0%27 stroke-width=%273%27 stroke-dasharray=%276 4%27/%3E%3C/svg%3E">
+    <meta property="og:title" content="Bio-Genetic Terminal // Open Tree of Life OS">
+    <meta property="og:description" content="Explore the Tree of Life, fossil paleocoordinates, Felsenstein independent contrasts, and comparative anatomy directly in your browser.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://api.opentreeoflife.org" crossorigin>
+    <link rel="preconnect" href="https://api.gbif.org" crossorigin>
+    <link rel="preconnect" href="https://paleobiodb.org" crossorigin>
+    <link rel="preconnect" href="https://gws.gplates.org" crossorigin>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js" crossorigin="anonymous" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js" crossorigin="anonymous" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js" crossorigin="anonymous" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/PLYLoader.js" crossorigin="anonymous" defer></script>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+    <div class="hud-corner hud-tl"></div>
+    <div class="hud-corner hud-tr"></div>
+    <div class="hud-corner hud-bl"></div>
+    <div class="hud-corner hud-br"></div>
+
+    <nav id="menu-bar" aria-label="Primary Terminal Navigation">
+        <button type="button" class="menu-item active" id="menu-browser">Browser</button>
+        <button type="button" class="menu-item" id="menu-pathfinder">Pathfinder</button>
+        <button type="button" class="menu-item" id="menu-globe">Paleo-Globe</button>
+        <button type="button" class="menu-item" id="menu-labs">Bio-Labs</button>
+        <button type="button" class="menu-item" id="menu-database">Database</button>
+        <button type="button" class="menu-item game-mode" id="menu-game">Evolution.le</button>
+
+        <div id="sys-toggles">
+            <button class="sys-chip" id="toggle-name-mode" title="Toggle Common / Latin display (Shortcut: C)">
+                <span>NAMES [C]</span>
+                <span class="sys-chip-val" id="name-mode-val">LATIN</span>
+            </button>
+            <button class="sys-chip" id="toggle-extinct-mode" title="Cycle Extinct Taxa Filter (Shortcut: E)">
+                <span>TAXA [E]</span>
+                <span class="sys-chip-val" id="extinct-mode-val">ALL</span>
+            </button>
+            <div class="sys-chip-row">
+                <button class="sys-chip" id="toggle-crt-btn" title="Toggle CRT scanlines">
+                    <span>CRT:</span>
+                    <span class="sys-chip-val" id="crt-mode-val">ON</span>
+                </button>
+                <button class="sys-chip" id="toggle-sfx-btn" title="Toggle Web Audio Bio-Sonification (Shortcut: M)">
+                    <span>SFX:</span>
+                    <span class="sys-chip-val" id="sfx-mode-val">OFF</span>
+                </button>
+            </div>
+            <button class="sys-chip" id="toggle-theme-btn" title="Switch Bio-Phosphor Terminal / Natural History Archive theme (Shortcut: T)">
+                <span>THEME [T]</span>
+                <span class="sys-chip-val" id="theme-mode-val">PHOSPHOR</span>
+            </button>
+            <div class="sys-chip-row">
+                <button class="sys-chip" id="copy-link-btn" title="Copy shareable deep-link URL to current view">
+                    <span id="copy-link-val">LINK ↗</span>
+                </button>
+                <button class="sys-chip" id="open-diag-btn" title="System Diagnostics & Cache Manager">
+                    <span>SYS ⚙</span>
+                </button>
+                <button class="sys-chip" id="toggle-keys-btn" title="Keyboard Shortcuts (?)">
+                    <span>[?]</span>
+                </button>
+            </div>
+            <button class="sys-chip" id="open-licences-btn" title="Data Provenance, Licences & Privacy Notice">
+                <span>DATA &amp; LICENCES</span>
+                <span class="sys-chip-val">v1.0</span>
+            </button>
+        </div>
+    </nav>
+
+    <div id="ui-container">
+        <div id="view-browser" style="display: flex; flex-direction: column; height: 100%; min-height: 0;">
+            <div id="search-container">
+                <div class="autosuggest-wrap">
+                    <input type="text" id="species-search" placeholder="INPUT COMMON / LATIN NAME [/]" autocomplete="off">
+                </div>
+                <button id="search-btn" type="button" aria-label="Search species">SCAN</button>
+                <button id="random-deepcut-btn" type="button" aria-label="Jump to random deep cut specimen" title="Jump to a Random Deep Cut specimen">🎲</button>
+            </div>
+            <div class="deepcut-bar" id="deepcut-bar">
+                <span style="font-size:0.52rem; color:var(--bio-muted); font-weight:bold; letter-spacing:0.06em;">DEEP CUT:</span>
+                <button type="button" class="deepcut-cat active" data-dc="all">ALL</button>
+                <button type="button" class="deepcut-cat" data-dc="megafauna">† MEGAFAUNA</button>
+                <button type="button" class="deepcut-cat" data-dc="living_fossil">LIVING FOSSILS</button>
+                <button type="button" class="deepcut-cat" data-dc="endangered">ENDANGERED</button>
+                <button type="button" class="deepcut-cat" data-dc="deepsea">DEEP SEA</button>
+            </div>
+
+            <div id="info-panel">
+                <div id="info-panel-layout">
+                    <div id="info-main-col">
+                        <h2 id="species-title">SYSTEM BOOTING...</h2>
+                        <p id="scientific-name"></p>
+                        <div id="phylo-status-bar"></div>
+                        <img id="species-image" src="" alt="Specimen Scan" />
+                        <p id="species-summary">Initializing telemetry arrays from Open Tree of Life, GBIF, iNaturalist & PBDB...</p>
+                        <div class="btn-action-row">
+                            <button id="toggle-details-btn" class="action-btn">EXPAND DETAILS ▶</button>
+                            <button id="save-log-btn" class="action-btn" style="border-color:var(--bio-amber); color:var(--bio-amber);">SAVE TO LOG</button>
+                        </div>
+                        <button id="open-specimen-3d-btn" class="specimen-launch-btn" title="Open Full-Screen 3D Specimen Chamber (Shortcut: V)">
+                            <span>◈ 3D SPECIMEN CHAMBER [V]</span>
+                            <span class="specimen-count-pill" id="specimen-count-pill">SCANNING</span>
+                        </button>
+                        <button id="open-vs-modal-btn" type="button" class="vs-launch-btn" title="Compare current taxon head-to-head against any other species (MRCA, stratigraphic overlap & trait ratios)">
+                            <span>⚖ COMPARE VS ANOTHER SPECIES</span>
+                        </button>
+                        <div id="bio-acoustics-card">
+                            <div class="ba-hdr">
+                                <span class="ba-title"><span>♪ BIO-ACOUSTICS</span><span class="ba-status-pill" id="ba-status-pill">SCANNING</span></span>
+                                <div style="display:flex; gap:4px; align-items:center;">
+                                    <button type="button" class="ba-btn" id="ba-scan-btn" title="Scan Wikimedia Commons, iNaturalist & Xeno-canto for calls">SCAN</button>
+                                    <button type="button" class="ba-btn" id="ba-scale-btn" title="Toggle Linear vs Log-kHz frequency axis (Log expands whale/elephant low frequencies)">LIN</button>
+                                    <button type="button" class="ba-btn" id="ba-band-btn" title="Cycle frequency band: BIO (50 Hz–11 kHz) / SUB (10–500 Hz infrasound) / FULL (50 Hz–Nyquist)">BIO</button>
+                                    <button type="button" class="ba-btn" id="ba-speed-btn" title="Playback rate (0.5x for bats / 2x for whales)">1×</button>
+                                    <button type="button" class="ba-btn" id="ba-upload-btn" title="Drop or load local .mp3/.wav/.ogg for FFT spectrogram">FILE ↑</button>
+                                    <input type="file" id="ba-file-input" accept="audio/*" style="display:none;">
+                                </div>
+                            </div>
+                            <div class="ba-canvas-wrap" id="ba-canvas-wrap" style="display:none;">
+                                <canvas id="ba-spec-canvas"></canvas>
+                                <span class="ba-peak-badge" id="ba-peak-badge">FFT READY</span>
+                            </div>
+                            <div class="ba-controls" id="ba-controls" style="display:none;">
+                                <button type="button" class="ba-btn" id="ba-play-btn" aria-label="Play or pause wildlife vocalization">▶ PLAY</button>
+                                <input type="range" id="ba-scrub" class="ba-scrub" min="0" max="100" value="0" step="0.5">
+                                <button type="button" class="ba-btn" id="ba-prev-btn" title="Previous recording">◀</button>
+                                <span id="ba-track-idx" style="font-size:0.56rem; color:var(--bio-amber); font-weight:bold;">1/1</span>
+                                <button type="button" class="ba-btn" id="ba-next-btn" title="Next recording">▶</button>
+                            </div>
+                            <div class="ba-meta" id="ba-meta">Scanning Wikimedia Commons, iNaturalist & Xeno-canto for vocalizations...</div>
+                        </div>
+                    </div>
+
+                    <div id="info-details-col">
+                        <div class="details-tabs" id="details-tabs">
+                            <button type="button" class="details-tab-btn active" data-dtab="overview">TELEMETRY & OVERVIEW</button>
+                            <button type="button" class="details-tab-btn" data-dtab="allometry">SCALING & ALLOMETRY</button>
+                        </div>
+
+                        <div id="dtab-overview" class="details-tab-pane active">
+                        <div id="geo-timeline-section">
+                            <div class="fact-section-title" style="color: var(--bio-green); border-bottom-color: rgba(6, 214, 160, 0.25);">
+                                CHRONO-ARCHIVE // ICS GEOLOGIC TIME SCALE (EON → AGE)
+                            </div>
+                            <div class="geo-timeline-card">
+                                <div class="geo-header">
+                                    <span class="geo-range-title">
+                                        RANGE: <span id="geo-range-text" style="color:#fff;">QUERYING PBDB...</span>
+                                        <span id="geo-source-badge" class="geo-source-badge">ICS</span>
+                                    </span>
+                                </div>
+                                <div class="geo-toolbar">
+                                    <button class="geo-jump-btn" data-jump="eon" title="4,600 – 0 Ma">EON</button>
+                                    <button class="geo-jump-btn" data-jump="era" title="Phanerozoic (545 – 0 Ma)">ERA</button>
+                                    <button class="geo-jump-btn" data-jump="period" title="Period resolution">PERIOD</button>
+                                    <button class="geo-jump-btn" data-jump="epoch" title="Epoch resolution">EPOCH</button>
+                                    <button class="geo-jump-btn" data-jump="age" title="Stage / Age resolution">AGE</button>
+                                    <button class="geo-jump-btn spindle-btn" id="geo-spindle-btn" title="Overlay PBDB clade diversity spindle diagram (Genera / Species / Off)">SPINDLE: GENERA</button>
+                                    <button class="geo-jump-btn" id="geo-spindle-norm-btn" title="Cycle spindle curve: RAW richness → Heuristic /√occ → Exact Hurlbert (1971) rarefaction E[S₁₅] / E[S₄₀] from PBDB occurrence samples (up to 2,000 occs)">NORM: RAW</button>
+                                    <button class="geo-jump-btn fit-btn" id="geo-fit-btn" disabled title="Zoom to taxon stratigraphic range">FIT</button>
+                                </div>
+                                <div class="geo-canvas-wrap" id="geo-canvas-wrap">
+                                    <canvas id="geo-canvas"></canvas>
+                                </div>
+                                <div class="geo-readout" id="geo-readout">
+                                    <div class="geo-readout-top">
+                                        <span class="geo-readout-ma" id="geo-hover-ma">HOVER TIMELINE FOR EXACT Ma</span>
+                                        <span class="geo-readout-ext" id="geo-hover-ext"></span>
+                                    </div>
+                                    <div class="geo-readout-hier" id="geo-hover-hier">WHEEL: CURSOR-ANCHORED ZOOM (4.6 Ga → 20 ka) // DRAG: PAN</div>
+                                    <div class="geo-readout-spindle" id="geo-hover-spindle" style="display:none;"></div>
+                                </div>
+                                <div class="geo-legend">
+                                    <div class="geo-legend-items">
+                                        <span><span class="geo-swatch" style="background:rgba(255,183,3,0.6); border:1px solid #ffb703;"></span>RANGE</span>
+                                        <span><span class="geo-swatch" style="background:rgba(6,214,160,0.55); border:1px solid #06d6a0;"></span>SPINDLE</span>
+                                        <span><span class="geo-swatch" style="background:#ff4d4d;"></span>BIG FIVE</span>
+                                    </div>
+                                    <span id="geo-span-label">SPAN: 4600 Ma</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fact-section-title">GEO-SPATIAL ARRAY // MODERN & PALEO RECONSTRUCTION</div>
+                        <div id="geo-map-block">
+                            <div id="gbif-map-container">
+                                <div id="map-loading-text">AWAITING COORDINATES...</div>
+                                <img id="gbif-basemap" src="https://tile.gbif.org/3857/omt/0/0/0@1x.png?style=gbif-dark" alt="Basemap" />
+                                <img id="gbif-map" src="" alt="Global Occurrence Map" />
+                                <canvas id="pbdb-fossil-canvas"></canvas>
+                                <div id="gbif-map-overlay"></div>
+                                <span id="map-paleo-model">GPLATES</span>
+                                <button id="map-mode-badge" type="button" title="Cycle Modern / Paleogeographic / Fossil Layers"></button>
+                                <div id="map-fossil-tooltip"></div>
+                            </div>
+                            <div id="paleo-controls-bar">
+                                <span style="color:var(--bio-amber); font-weight:bold; letter-spacing:0.06em;">EPOCH:</span>
+                                <button class="paleo-mini-btn" id="paleo-step-older" type="button" title="10 Ma older">◀</button>
+                                <input type="range" id="paleo-ma-slider" min="0" max="540" step="1" value="66">
+                                <button class="paleo-mini-btn" id="paleo-step-newer" type="button" title="10 Ma younger">▶</button>
+                                <span id="paleo-ma-readout">66 Ma</span>
+                                <button class="paleo-mini-btn" id="paleo-mid-btn" type="button" title="Snap to taxon midpoint Ma">MID</button>
+                            </div>
+                        </div>
+
+                        <div id="phenology-section">
+                            <div class="fact-section-title" style="color: var(--bio-green); border-bottom-color: rgba(6, 214, 160, 0.25);">
+                                GBIF TEMPORAL & PHENOLOGICAL TELEMETRY
+                            </div>
+                            <div class="pheno-card">
+                                <div class="pheno-hemi-row" id="pheno-hemi-row">
+                                    <span style="font-size:0.53rem; color:var(--bio-muted); font-weight:bold; letter-spacing:0.06em; margin-right:2px;">HEMISPHERE:</span>
+                                    <button type="button" class="pheno-hemi-btn active" data-hemi="all">GLOBAL</button>
+                                    <button type="button" class="pheno-hemi-btn" data-hemi="north" title="Filter GBIF records to decimalLatitude 0..90 (Boreal seasons)">N. HEM</button>
+                                    <button type="button" class="pheno-hemi-btn" data-hemi="south" title="Filter GBIF records to decimalLatitude -90..0 (Austral seasons)">S. HEM</button>
+                                    <span id="pheno-hemi-note" style="margin-left:auto; font-size:0.52rem; color:var(--bio-amber);">GLOBAL POOLS N+S</span>
+                                </div>
+                                <div class="pheno-grid">
+                                    <div class="pheno-chart-box">
+                                        <div class="pheno-chart-hdr">
+                                            <span>SEASONALITY (MONTH)</span>
+                                            <strong id="pheno-month-hover">PEAK: --</strong>
+                                        </div>
+                                        <div class="pheno-canvas-wrap" id="pheno-month-wrap">
+                                            <canvas id="pheno-month-canvas"></canvas>
+                                        </div>
+                                    </div>
+                                    <div class="pheno-chart-box">
+                                        <div class="pheno-chart-hdr">
+                                            <span>ANNUAL TREND</span>
+                                            <strong id="pheno-year-hover">--</strong>
+                                        </div>
+                                        <div class="pheno-canvas-wrap" id="pheno-year-wrap">
+                                            <canvas id="pheno-year-canvas"></canvas>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="pheno-summary">
+                                    <span id="pheno-total-txt">OCCURRENCES: --</span>
+                                    <span id="pheno-pattern-pill" class="pheno-pill">--</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fact-section-title">LINNAEAN CLASSIFICATION (GBIF BACKBONE)</div>
+                        <div class="fact-card" id="card-taxonomy">
+                            <div class="fact-row"><span class="fact-label">KINGDOM:</span><span id="fact-kingdom" class="fact-val">--</span></div>
+                            <div class="fact-row"><span class="fact-label">PHYLUM:</span><span id="fact-phylum" class="fact-val">--</span></div>
+                            <div class="fact-row"><span class="fact-label">CLASS:</span><span id="fact-class" class="fact-val">--</span></div>
+                            <div class="fact-row"><span class="fact-label">ORDER:</span><span id="fact-order" class="fact-val">--</span></div>
+                            <div class="fact-row"><span class="fact-label">FAMILY:</span><span id="fact-family" class="fact-val">--</span></div>
+                            <div class="fact-row"><span class="fact-label">GENUS:</span><span id="fact-genus" class="fact-val">--</span></div>
+                            <div class="fact-row"><span class="fact-label">SPECIES:</span><span id="fact-species" class="fact-val">--</span></div>
+                            <div id="tax-paraphyly-note" class="tax-paraphyly-note"></div>
+                        </div>
+
+                        <div class="fact-section-title">NOMENCLATURE</div>
+                        <div class="fact-card" id="card-nomenclature">
+                            <div id="tax-custom-rows"></div>
+                            <div class="fact-row"><span class="fact-label">AUTHOR:</span><span id="fact-authorship" class="fact-val">--</span></div>
+                        </div>
+
+                        <div class="fact-section-title">MORPHOLOGY & GENOMICS</div>
+                        <div class="fact-card" id="card-morphology">
+                            <div id="morph-custom-rows"><div style="color:var(--bio-muted); font-size:0.65rem;">NO TRAIT DATA MAPPED</div></div>
+                        </div>
+
+                        <div class="fact-section-title">ECOLOGY & BEHAVIOR</div>
+                        <div class="fact-card" id="card-ecology">
+                            <div id="eco-custom-rows"><div style="color:var(--bio-muted); font-size:0.65rem;">NO ECOLOGICAL DATA MAPPED</div></div>
+                        </div>
+
+                        <div class="fact-section-title">CONSERVATION & EXTINCTION STATUS</div>
+                        <div class="fact-card">
+                            <div class="fact-row"><span class="fact-label">STATUS:</span><span id="fact-iucn" class="iucn-badge">PENDING</span></div>
+                            <div id="conserv-custom-rows"></div>
+                        </div>
+
+                        <div class="fact-section-title">EXTENDED SUMMARY</div>
+                        <div class="fact-card" style="max-height: 140px; overflow-y: auto; padding-right: 8px;">
+                            <div id="wiki-extended-text" style="font-size: 0.7rem; line-height: 1.4; color: var(--bio-text); white-space: pre-wrap;">AWAITING DATA...</div>
+                        </div>
+
+                        <div class="fact-card">
+                            <div class="fact-row"><span class="fact-label">WIKIDATA ID:</span><span id="fact-qid" class="fact-val">PENDING</span></div>
+                            <div class="fact-row"><span class="fact-label">GBIF KEY:</span><span id="fact-gbif" class="fact-val">--</span></div>
+                            <div class="fact-row"><span class="fact-label">OTT ID:</span><span id="fact-ott" class="fact-val">--</span></div>
+                            <div id="id-pbdb-row" class="fact-row" style="display:none;"><span class="fact-label">PBDB NO:</span><span id="fact-pbdb" class="fact-val">--</span></div>
+                            <div id="id-ncbi-row" class="fact-row" style="display:none;"><span class="fact-label">NCBI ID:</span><span id="fact-ncbi" class="fact-val">--</span></div>
+                            <div id="id-eol-row" class="fact-row" style="display:none;"><span class="fact-label">EOL ID:</span><span id="fact-eol" class="fact-val">--</span></div>
+                            <div id="id-iucn-row" class="fact-row" style="display:none;"><span class="fact-label">IUCN ID:</span><span id="fact-iucn-id" class="fact-val">--</span></div>
+                            <div id="commons-cat-row" class="fact-row" style="display:none;"><span class="fact-label">COMMONS CAT:</span><span id="fact-commons" class="fact-val">--</span></div>
+                            <a id="fact-wiki-link" href="#" target="_blank" rel="noopener noreferrer" class="external-link-btn">OPEN WIKIPEDIA ARTICLE ↗</a>
+                        </div>
+                        </div><!-- /#dtab-overview -->
+
+                        <div id="dtab-allometry" class="details-tab-pane">
+                            <div class="fact-section-title" style="color: var(--bio-green); border-bottom-color: rgba(6, 214, 160, 0.25);">
+                                MACROEVOLUTIONARY SCALING // LOG₁₀–LOG₁₀ ALLOMETRY INSPECTOR
+                            </div>
+                            <div class="allom-card">
+                                <div class="allom-toolbar" id="allom-presets">
+                                    <button type="button" class="allom-btn active" data-preset="mass_len" title="Body Mass vs Length (Isometry slope b = 0.333)">MASS vs LENGTH</button>
+                                    <button type="button" class="allom-btn" data-preset="mass_life" title="Body Mass vs Lifespan (Metabolic slope b = 0.25)">MASS vs LIFESPAN</button>
+                                    <button type="button" class="allom-btn" data-preset="mass_genome" title="Body Mass vs Genome Size (C-value scaling)">MASS vs GENOME</button>
+                                    <button type="button" class="allom-btn amber active" id="allom-cohort-btn" style="margin-left:auto;" title="Switch comparison cohort">COHORT: BOTH</button>
+                                </div>
+                                <div class="allom-compare-bar" id="allom-compare-bar">
+                                    <span style="font-size:0.55rem; color:var(--bio-amber); font-weight:bold; letter-spacing:0.08em; margin-right:2px;">COMPARE:</span>
+                                    <button type="button" class="allom-btn active" data-cmp="single">SINGLE</button>
+                                    <button type="button" class="allom-btn" data-cmp="marine_terr" title="Aquatic vs Terrestrial vertebrates (buoyancy & gigantism shift)">MARINE vs LAND</button>
+                                    <button type="button" class="allom-btn" data-cmp="cetacea_artio" title="Cetacea vs terrestrial Artiodactyla (paraphyletic grade; true living sister is Hippopotamidae)">CETACEA vs ARTIO*</button>
+                                    <button type="button" class="allom-btn" data-cmp="extinct_extant" title="Extinct fossil megafauna vs Extant vertebrates">† EXTINCT vs EXTANT</button>
+                                    <button type="button" class="allom-btn" data-cmp="dino_clades" title="Theropoda vs Sauropodomorpha scaling">THEROPODA vs SAUROPODA</button>
+                                    <button type="button" class="allom-btn" data-cmp="custom" title="Compare any two custom clades">CUSTOM A vs B</button>
+                                    <div class="allom-custom-row" id="allom-custom-row">
+                                        <input type="text" id="allom-clade-a" class="allom-clade-input" placeholder="Clade A (e.g. Cetacea, Carnivora)" value="Carnivora">
+                                        <span style="font-size:0.6rem; color:var(--bio-muted); font-weight:bold;">vs</span>
+                                        <input type="text" id="allom-clade-b" class="allom-clade-input clade-b" placeholder="Clade B (e.g. Primates, Rodentia)" value="Primates">
+                                        <button type="button" class="allom-btn active" id="allom-custom-go">PLOT</button>
+                                    </div>
+                                </div>
+                                <div class="allom-axis-row">
+                                    <span>X:</span>
+                                    <select id="allom-x-select" class="allom-select">
+                                        <option value="massKg" selected>Adult Mass (kg)</option>
+                                        <option value="lengthM">Body Length (m)</option>
+                                        <option value="heightM">Height / Canopy (m)</option>
+                                        <option value="lifespanYr">Max Lifespan (yr)</option>
+                                        <option value="genomeMbp">Genome Size (Mbp)</option>
+                                    </select>
+                                    <span>Y:</span>
+                                    <select id="allom-y-select" class="allom-select">
+                                        <option value="massKg">Adult Mass (kg)</option>
+                                        <option value="lengthM" selected>Body Length (m)</option>
+                                        <option value="heightM">Height / Canopy (m)</option>
+                                        <option value="lifespanYr">Max Lifespan (yr)</option>
+                                        <option value="genomeMbp">Genome Size (Mbp)</option>
+                                    </select>
+                                    <button type="button" class="allom-btn" id="allom-reg-btn" title="Cycle regression: OLS → RMA/SMA → Felsenstein (1985) Phylogenetically Independent Contrasts (PIC)">FIT: OLS</button>
+                                    <button type="button" class="allom-btn" id="allom-stat-btn" title="Aggregate Wikidata claims by adult Median (recommended) or Max (record-biased)">WD: MED</button>
+                                    <button type="button" class="allom-btn active" id="allom-ref-btn" style="margin-left:auto;" title="Toggle theoretical scaling reference line">THEORY: ON</button>
+                                </div>
+
+                                <div class="allom-canvas-wrap" id="allom-canvas-wrap">
+                                    <canvas id="allom-canvas"></canvas>
+                                </div>
+
+                                <div class="allom-stats-grid">
+                                    <div class="allom-stat-box">
+                                        <div class="allom-stat-lbl" id="allom-slope-lbl">OLS SLOPE (b ± 95% CI)</div>
+                                        <div class="allom-stat-val" id="allom-slope-val">--</div>
+                                    </div>
+                                    <div class="allom-stat-box">
+                                        <div class="allom-stat-lbl" id="allom-r2-lbl">FIT (R² / n)</div>
+                                        <div class="allom-stat-val" id="allom-r2-val">--</div>
+                                    </div>
+                                    <div class="allom-stat-box">
+                                        <div class="allom-stat-lbl" id="allom-stat3-lbl">FOCUS RESIDUAL</div>
+                                        <div class="allom-stat-val" id="allom-resid-val">--</div>
+                                    </div>
+                                </div>
+                                <div class="allom-grade-banner" id="allom-grade-banner"></div>
+                                <div class="allom-method-note" id="allom-method-note">OLS/RMA uses Student's <em>t</em><sub>0.975, n−2</sub> 95% CIs &amp; ANCOVA <em>F</em>-tests. Switch <strong>FIT: PIC</strong> for Felsenstein (1985) independent contrasts (curated dated topology, conservative Pagel 1992 polytomy df). Genome P6506 may mix 1C/2C ploidy.</div>
+
+                                <div class="allom-readout" id="allom-readout">
+                                    Hover any plotted organism to inspect traits & allometric residual. Click a point to navigate in 3D.
+                                </div>
+
+                                <div class="allom-legend">
+                                    <div id="allom-legend-items">
+                                        <span><span class="allom-dot" style="background:#ffb703;"></span>FOCUS</span>
+                                        <span style="margin-left:8px;"><span class="allom-dot" style="background:#06d6a0;"></span>CLADE RELATIVES</span>
+                                        <span style="margin-left:8px;"><span class="allom-dot" style="background:#c77dff;"></span>† EXTINCT</span>
+                                        <span style="margin-left:8px;"><span class="allom-dot" style="background:#38bdf8;"></span>BENCHMARK</span>
+                                    </div>
+                                    <div style="display:flex; align-items:center; gap:5px; flex-wrap:wrap;">
+                                        <span id="allom-status-txt">READY</span>
+                                        <button type="button" class="allom-btn" id="allom-import-csv" title="Drop or load custom .csv (name,massKg,lengthM,lifespanYr,group) onto chart">CSV ↑</button>
+                                        <button type="button" class="allom-btn" id="allom-clear-csv" style="display:none; border-color:rgba(255,42,133,0.65); color:#ff70ad;" title="Remove loaded custom CSV overlay points">CLEAR CSV</button>
+                                        <input type="file" id="allom-csv-file" accept=".csv,text/csv" style="display:none;">
+                                        <button type="button" class="allom-btn" id="allom-export-csv" title="Download plotted allometry points/contrasts & residuals as CSV">CSV ↓</button>
+                                        <button type="button" class="allom-btn" id="allom-export-readme" title="Download reproducible Methods & Provenance README (.md) with BibTeX">README ↓</button>
+                                    </div>
+                                </div>
+
+                                <div class="allom-list" id="allom-list"></div>
+                            </div>
+                        </div><!-- /#dtab-allometry -->
+                    </div>
+                </div>
+            </div>
+
+            <div id="spin-controls" class="spin-controls" style="display: none;"></div>
+        </div>
+
+        <div id="view-pathfinder" style="display: none; flex-direction: column;">
+            <div class="fact-section-title" style="font-size:1rem; margin-bottom:10px;">PATHFINDER // 2–4 SPECIES CLADOGRAM</div>
+            <p style="font-size:0.72rem; color:var(--bio-muted); margin:0 0 14px 0; line-height:1.4;">Compare 2 to 4 taxa simultaneously to construct an interactive evolutionary cladogram and calculate shared MRCA divergence context.</p>
+            <div id="pf-inputs-list"></div>
+            <div class="pf-actions-row">
+                <button class="action-btn" id="btn-pf-add" type="button">+ ADD SPECIES (2/4)</button>
+                <button class="action-btn" id="btn-pf-clear" type="button" style="flex:0 0 auto; border-color:var(--bio-muted); color:var(--bio-muted);">RESET</button>
+            </div>
+            <button class="modal-btn-primary" id="btn-calc-mrca">BUILD CLADOGRAM</button>
+            <div id="pf-status" style="margin-top: 12px; font-size: 0.72rem; color: var(--bio-amber); text-transform: uppercase; text-align: center;"></div>
+        </div>
+
+        <div id="view-globe" style="display: none; flex-direction: column;">
+            <div class="fact-section-title" style="font-size:0.9rem; margin-bottom:2px; color:var(--bio-green); border-bottom-color:rgba(6,214,160,0.3);">
+                PALEO-GLOBE // DEEP-TIME EARTH (1,000 → 0 Ma)
+            </div>
+
+            <div class="globe-age-hero">
+                <span class="globe-age-big" id="globe-age-val">66 Ma</span>
+                <span class="globe-model-tag" id="globe-model-tag">GPLATES // AUTO</span>
+            </div>
+
+            <div class="globe-context-card">
+                <div class="globe-hier-line" id="globe-ics-hier">Phanerozoic › Mesozoic › Cretaceous › Upper Cret. › Maastrichtian</div>
+                <div class="globe-ctx-grid">
+                    <div class="globe-ctx-cell">
+                        <div class="globe-ctx-lbl">TECTONICS</div>
+                        <div class="globe-ctx-val" id="globe-tectonics-val">Drifting Continents</div>
+                    </div>
+                    <div class="globe-ctx-cell">
+                        <div class="globe-ctx-lbl">CLIMATE REGIME</div>
+                        <div class="globe-ctx-val" id="globe-climate-val">Greenhouse</div>
+                    </div>
+                </div>
+                <div class="globe-bio-note" id="globe-bio-note">Loading paleogeographic telemetry...</div>
+                <div class="globe-ext-alert" id="globe-ext-alert"></div>
+            </div>
+
+            <div class="fact-section-title" style="margin-top:2px;">KEY EPOCH PRESETS</div>
+            <div class="globe-preset-grid" id="globe-presets">
+                <button type="button" class="globe-preset-btn" data-ma="1000"><span class="gp-ma">1000 Ma</span><span class="gp-name">Rodinia Supercontinent</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="650"><span class="gp-ma">650 Ma</span><span class="gp-name">Snowball Earth</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="520"><span class="gp-ma">520 Ma</span><span class="gp-name">Cambrian Explosion</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="375"><span class="gp-ma">375 Ma</span><span class="gp-name">Devonian Reef Seas</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="252"><span class="gp-ma">252 Ma</span><span class="gp-name">Peak Pangaea / P-T</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="150"><span class="gp-ma">150 Ma</span><span class="gp-name">Late Jurassic Breakup</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="90"><span class="gp-ma">90 Ma</span><span class="gp-name">Cretaceous Hothouse</span></button>
+                <button type="button" class="globe-preset-btn active" data-ma="66"><span class="gp-ma">66 Ma</span><span class="gp-name">K-Pg Extinction</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="50"><span class="gp-ma">50 Ma</span><span class="gp-name">Eocene Thermal Max</span></button>
+                <button type="button" class="globe-preset-btn" data-ma="0"><span class="gp-ma">0 Ma</span><span class="gp-name">Present Day Earth</span></button>
+            </div>
+
+            <div class="fact-section-title" style="margin-top:2px;">EPOCH FAUNA & LAGERSTÄTTEN</div>
+            <div class="globe-epoch-box">
+                <div style="display:flex; gap:5px;">
+                    <button type="button" class="globe-opt-btn" id="globe-epoch-fauna-btn" style="flex:1;" title="Query PBDB for top genera alive at the current Ma">EXPLORE EPOCH FAUNA: OFF</button>
+                    <button type="button" class="globe-opt-btn on" id="globe-lag-toggle-btn" style="flex:0 0 auto;" title="Toggle 3D Lagerstätten fossil site beacons">SITES: ON</button>
+                </div>
+                <div id="globe-epoch-status" style="font-size:0.59rem; color:var(--bio-muted); line-height:1.35;">Toggle Epoch Fauna to sample live PBDB fossil genera at the current time slice, or click any cyan Lagerstätte beacon on the globe.</div>
+                <div class="globe-fauna-chips" id="globe-fauna-chips"></div>
+                <div style="font-size:0.55rem; color:#7dd3fc; font-weight:bold; letter-spacing:0.08em; margin-top:2px;">FAMOUS LAGERSTÄTTEN (CLICK TO VISIT):</div>
+                <div class="globe-lag-strip" id="globe-lag-strip"></div>
+            </div>
+
+            <div class="fact-section-title" style="margin-top:2px;">PBDB 3D FOSSIL LOCALITY OVERLAY</div>
+            <div class="globe-fossil-box">
+                <div class="globe-fossil-row">
+                    <div class="autosuggest-wrap">
+                        <input type="text" id="globe-fossil-input" class="globe-fossil-input" placeholder="Plot clade fossils (e.g. Tyrannosaurus, Trilobita)..." autocomplete="off">
+                    </div>
+                    <button type="button" class="globe-step-btn" id="globe-fossil-clear" title="Clear fossil pins" style="border-color:rgba(255,77,77,0.45); color:var(--bio-red);">✕</button>
+                </div>
+                <div style="display:flex; gap:5px;">
+                    <button type="button" class="globe-opt-btn" id="globe-use-browser-btn" style="flex:1;">PLOT CURRENT TAXON</button>
+                    <button type="button" class="globe-opt-btn" id="globe-csv-btn" style="flex:0 0 auto;" title="Drop or upload custom locality CSV (name,lat,lng,ageMa)">CSV ↑</button>
+                    <input type="file" id="globe-csv-file" accept=".csv,text/csv" style="display:none;">
+                    <button type="button" class="globe-opt-btn" id="globe-snap-mid-btn" style="flex:0 0 auto;" disabled>SNAP MID</button>
+                </div>
+                <div class="globe-fossil-status" id="globe-fossil-status">No fossil overlay active. Search a clade to pin PBDB paleocoordinates onto the rotating 3D Earth.</div>
+            </div>
+
+            <div class="fact-section-title" style="margin-top:2px;">RENDER & PLATE MODEL</div>
+            <div class="globe-toggle-grid">
+                <button type="button" class="globe-opt-btn on" id="globe-opt-theme">STYLE: PHOSPHOR</button>
+                <button type="button" class="globe-opt-btn on" id="globe-opt-spin">AUTO-SPIN: ON</button>
+                <button type="button" class="globe-opt-btn on" id="globe-opt-grid">GRATICULE: ON</button>
+                <button type="button" class="globe-opt-btn on" id="globe-opt-ice">ICE CAPS: ON</button>
+                <button type="button" class="globe-opt-btn" id="globe-opt-model" style="grid-column: span 2;">MODEL: AUTO (PALEOMAP / MERDITH)</button>
+            </div>
+        </div>
+
+        <div id="view-labs" style="display: none; flex-direction: column;">
+            <div class="fact-section-title" style="font-size:0.9rem; margin-bottom:2px; color:var(--bio-green); border-bottom-color:rgba(6,214,160,0.3);">
+                BIO-LABS // SIMULATIONS & MACROEVOLUTION
+            </div>
+            <div class="labs-subtabs">
+                <button type="button" class="labs-subtab active" id="lab-tab-ode">1. ODE SANDBOX</button>
+                <button type="button" class="labs-subtab" id="lab-tab-transitions">2. TRANSITIONS</button>
+            </div>
+
+            <!-- SIDEBAR: ODE SANDBOX CONTROLS -->
+            <div class="lab-pane active" id="lab-side-ode">
+                <div class="fact-section-title" style="margin-top:2px;">ECOLOGICAL SYSTEM MODEL</div>
+                <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:4px;" id="ode-model-btns">
+                    <button type="button" class="globe-opt-btn on" data-model="predprey">PRED–PREY</button>
+                    <button type="button" class="globe-opt-btn" data-model="compete">COMPETITION</button>
+                    <button type="button" class="globe-opt-btn" data-model="invasive">3-SP INVASIVE</button>
+                </div>
+
+                <div class="fact-section-title" style="margin-top:2px;">METABOLIC-SCALED PRESETS</div>
+                <div class="ode-preset-grid" id="ode-presets">
+                    <button type="button" class="ode-preset-btn active" data-ode-preset="wolf_elk"><strong>Wolf vs. Red Deer</strong><span>Apex Pred–Prey cycles</span></button>
+                    <button type="button" class="ode-preset-btn" data-ode-preset="lynx_hare"><strong>Lynx vs. Hare</strong><span>Classic 10-yr oscillation</span></button>
+                    <button type="button" class="ode-preset-btn" data-ode-preset="orca_porpoise"><strong>Orca vs. Porpoise</strong><span>Marine trophic cascade</span></button>
+                    <button type="button" class="ode-preset-btn" data-ode-preset="trex_trike"><strong>† T. rex vs. Triceratops</strong><span>Maastrichtian megafauna</span></button>
+                    <button type="button" class="ode-preset-btn" data-ode-preset="squirrels"><strong>Red vs. Grey Squirrel</strong><span>Competitive exclusion</span></button>
+                    <button type="button" class="ode-preset-btn" data-ode-preset="lion_hyena_zebra"><strong>Zebra + Wildebeest + Lion</strong><span>3-Species savannah</span></button>
+                </div>
+
+                <div class="fact-section-title" style="margin-top:2px;">SPECIES SLOTS (AUTO-SCALED r ∝ M⁻⁰·²⁵, K ∝ M⁻⁰·⁷⁵)</div>
+                <div class="ode-species-card">
+                    <div class="ode-sp-hdr">
+                        <span style="color:var(--bio-green);" id="ode-sp1-role">SPECIES 1 // PREY (N₁)</span>
+                        <button type="button" class="globe-step-btn" id="ode-use-cur-1" style="padding:2px 6px; font-size:0.54rem;" title="Seed from current Browser taxon">USE CURRENT</button>
+                    </div>
+                    <div class="ode-sp-row">
+                        <div class="autosuggest-wrap"><input type="text" id="ode-sp1-input" class="ode-input" value="Cervus elaphus" autocomplete="off"></div>
+                    </div>
+                    <div class="ode-param-strip" id="ode-sp1-params"></div>
+                </div>
+
+                <div class="ode-species-card sp-b">
+                    <div class="ode-sp-hdr">
+                        <span style="color:#f472b6;" id="ode-sp2-role">SPECIES 2 // PREDATOR (P)</span>
+                        <button type="button" class="globe-step-btn" id="ode-use-cur-2" style="padding:2px 6px; font-size:0.54rem;" title="Seed from current Browser taxon">USE CURRENT</button>
+                    </div>
+                    <div class="ode-sp-row">
+                        <div class="autosuggest-wrap"><input type="text" id="ode-sp2-input" class="ode-input" value="Canis lupus" autocomplete="off"></div>
+                    </div>
+                    <div class="ode-param-strip" id="ode-sp2-params"></div>
+                </div>
+
+                <div class="ode-species-card sp-c" id="ode-sp3-card" style="display:none;">
+                    <div class="ode-sp-hdr">
+                        <span style="color:var(--bio-amber);" id="ode-sp3-role">SPECIES 3 // INVADER (I)</span>
+                        <button type="button" class="globe-step-btn" id="ode-use-cur-3" style="padding:2px 6px; font-size:0.54rem;" title="Seed from current Browser taxon">USE CURRENT</button>
+                    </div>
+                    <div class="ode-sp-row">
+                        <div class="autosuggest-wrap"><input type="text" id="ode-sp3-input" class="ode-input" value="Vulpes vulpes" autocomplete="off"></div>
+                    </div>
+                    <div class="ode-param-strip" id="ode-sp3-params"></div>
+                </div>
+
+                <div class="fact-section-title" style="margin-top:2px;">PERTURBATION & SOLVER CONTROLS</div>
+                <div class="ode-slider-box">
+                    <div class="ode-slider-row">
+                        <label for="ode-hab-loss">HABITAT LOSS</label>
+                        <input type="range" id="ode-hab-loss" min="0" max="85" step="1" value="0">
+                        <span class="ode-slider-val" id="ode-hab-val">0%</span>
+                    </div>
+                    <div class="ode-slider-row">
+                        <label for="ode-temp-shift">TEMP SHIFT ΔT</label>
+                        <input type="range" id="ode-temp-shift" min="-4" max="6" step="0.5" value="0">
+                        <span class="ode-slider-val" id="ode-temp-val">0.0°C</span>
+                    </div>
+                    <div class="ode-slider-row">
+                        <label for="ode-couple-slider" id="ode-couple-lbl">ATTACK RATE (a)</label>
+                        <input type="range" id="ode-couple-slider" min="0.2" max="2.5" step="0.05" value="1.0">
+                        <span class="ode-slider-val" id="ode-couple-val">1.00×</span>
+                    </div>
+                    <div class="ode-slider-row">
+                        <label for="ode-horizon-slider">HORIZON (YR)</label>
+                        <input type="range" id="ode-horizon-slider" min="25" max="200" step="5" value="80">
+                        <span class="ode-slider-val" id="ode-horizon-val">80 yr</span>
+                    </div>
+                    <div style="display:flex; gap:5px; margin-top:2px;">
+                        <button type="button" class="globe-opt-btn" id="ode-phys-btn" style="flex:1;" title="Cycle thermoregulatory physiology: AUTO (taxon-aware P/A & Q₁₀) / ENDOTHERM (P/A=0.025) / ECTOTHERM (P/A=0.14)">PHYS: AUTO</button>
+                    </div>
+                    <div style="display:flex; gap:5px; margin-top:2px;">
+                        <button type="button" class="globe-opt-btn" id="ode-shock-btn" style="flex:1;" title="Inject sudden perturbation shock at t = T/3">PULSE SHOCK: OFF</button>
+                        <button type="button" class="globe-opt-btn" id="ode-reset-btn" style="flex:0 0 auto;">RESET</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIDEBAR: TRAIT TRANSITIONS SELECTOR -->
+            <div class="lab-pane" id="lab-side-transitions">
+                <div class="fact-section-title" style="margin-top:2px;">MACROEVOLUTIONARY LEAPS</div>
+                <div class="tr-list" id="tr-selector-list"></div>
+                <div class="fact-section-title" style="margin-top:4px;">TRAJECTORY METRIC</div>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:5px;" id="tr-metric-btns">
+                    <button type="button" class="globe-opt-btn on" data-tr-metric="mass">LOG₁₀ MASS (kg)</button>
+                    <button type="button" class="globe-opt-btn" data-tr-metric="adapt" title="Illustrative ordinal index (not an empirical morphospace coordinate)">ORDINAL ADAPT. INDEX</button>
+                </div>
+                <div style="font-size:0.6rem; color:var(--bio-muted); line-height:1.4; margin-top:2px;">
+                    Click any fossil node on the trajectory chart or timeline strip to inspect anatomical innovations, jump into the 3D Browser, or reconstruct its continental epoch on the 3D Paleo-Globe.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="center-labs-stage">
+        <!-- MAIN WORKSPACE: ODE SANDBOX -->
+        <div class="lab-pane active" id="lab-main-ode">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <div>
+                    <h2 style="color:var(--bio-green); margin:0; font-size:1.1rem; letter-spacing:0.1em;" id="ode-stage-title">POPULATION DYNAMICS SANDBOX // RK4 ODE SOLVER</h2>
+                    <div style="font-size:0.62rem; color:var(--bio-muted); margin-top:2px;" id="ode-stage-sub">Metabolic Theory of Ecology: r ∝ M⁻⁰·²⁵ · Damuth Carrying Capacity: K ∝ M⁻⁰·⁷⁵ · Click phase plane to test initial conditions</div>
+                </div>
+                <div style="display:flex; align-items:center; gap:6px;">
+                    <span class="pf-asr-badge" id="ode-regime-badge">CALIBRATING...</span>
+                    <button type="button" class="globe-step-btn" id="ode-export-csv" title="Download RK4 time-series trajectories as CSV for R/Python">CSV ↓</button>
+                    <button type="button" class="globe-step-btn" id="ode-export-readme" title="Download ODE Model Parameters, Assumptions & Provenance README (.md)">README ↓</button>
+                </div>
+            </div>
+
+            <div class="ode-diag-bar">
+                <div class="ode-diag-cell"><div class="ode-diag-lbl" id="ode-d1-lbl">FINAL N₁</div><div class="ode-diag-val" id="ode-d1-val">--</div></div>
+                <div class="ode-diag-cell"><div class="ode-diag-lbl" id="ode-d2-lbl">FINAL N₂</div><div class="ode-diag-val" id="ode-d2-val" style="color:#f472b6;">--</div></div>
+                <div class="ode-diag-cell"><div class="ode-diag-lbl">STABILITY / CYCLE</div><div class="ode-diag-val" id="ode-d3-val" style="color:var(--bio-green);">--</div></div>
+                <div class="ode-diag-cell"><div class="ode-diag-lbl">EXTINCTION RISK</div><div class="ode-diag-val" id="ode-d4-val">--</div></div>
+            </div>
+
+            <div class="ode-charts-grid">
+                <div class="ode-chart-panel">
+                    <div class="ode-chart-hdr">
+                        <span>POPULATION TRAJECTORIES N(t)</span>
+                        <span id="ode-ts-hover" style="color:var(--bio-text); font-weight:normal;">HOVER FOR EXACT YEAR</span>
+                    </div>
+                    <div class="ode-canvas-wrap" id="ode-ts-wrap"><canvas id="ode-ts-canvas"></canvas></div>
+                </div>
+                <div class="ode-chart-panel">
+                    <div class="ode-chart-hdr">
+                        <span>PHASE PLANE & NULLCLINES</span>
+                        <span style="color:var(--bio-muted); font-weight:normal;">CLICK TO SET (N₁₀, N₂₀)</span>
+                    </div>
+                    <div class="ode-canvas-wrap" id="ode-pp-wrap"><canvas id="ode-pp-canvas"></canvas></div>
+                </div>
+            </div>
+
+            <div class="ode-eq-card" id="ode-eq-card"></div>
+        </div>
+
+        <!-- MAIN WORKSPACE: TRAIT TRANSITION EXPLORER -->
+        <div class="lab-pane" id="lab-main-transitions">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <div>
+                    <h2 style="color:var(--bio-amber); margin:0; font-size:1.1rem; letter-spacing:0.1em;" id="tr-title">TERRESTRIAL → AQUATIC // CETACEAN TRANSITION</h2>
+                    <div style="font-size:0.64rem; color:var(--bio-text); margin-top:2px;" id="tr-subtitle">From 8 kg Eocene chevrotain-like artiodactyls to the largest animals in Earth history.</div>
+                </div>
+                <button type="button" class="globe-play-btn" id="tr-open-pf-btn" title="Compare key crown/outgroup taxa in Pathfinder Chronogram">COMPARE IN PATHFINDER ↗</button>
+            </div>
+
+            <div class="tr-canvas-wrap" id="tr-canvas-wrap">
+                <canvas id="tr-traj-canvas"></canvas>
+            </div>
+
+            <div style="font-size:0.58rem; font-weight:bold; color:var(--bio-green); letter-spacing:0.1em; text-transform:uppercase;">STEM → CROWN FOSSIL SEQUENCE (CLICK ANY STAGE)</div>
+            <div class="tr-stage-strip" id="tr-stage-strip"></div>
+
+            <div class="tr-dossier" id="tr-dossier">
+                <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+                    <div>
+                        <h3 style="margin:0; font-size:1.0rem; color:#fff; font-style:italic;" id="tr-dos-name">--</h3>
+                        <div style="font-size:0.64rem; color:var(--bio-amber); font-weight:bold; margin-top:2px;" id="tr-dos-age">--</div>
+                    </div>
+                    <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                        <button type="button" class="action-btn" id="tr-jump-browser-btn" style="flex:0 0 auto; padding:6px 10px;">INSPECT IN 3D BROWSER →</button>
+                        <button type="button" class="action-btn" id="tr-jump-globe-btn" style="flex:0 0 auto; padding:6px 10px; border-color:var(--bio-amber); color:var(--bio-amber);">PLOT ON 3D PALEO-GLOBE 🌍</button>
+                    </div>
+                </div>
+                <div class="tr-dos-grid">
+                    <div class="tr-dos-cell"><div class="tr-dos-lbl">BODY MASS</div><div class="tr-dos-val" id="tr-dos-mass">--</div></div>
+                    <div class="tr-dos-cell"><div class="tr-dos-lbl">HABITAT / LOCOMOTION</div><div class="tr-dos-val" id="tr-dos-hab">--</div></div>
+                    <div class="tr-dos-cell"><div class="tr-dos-lbl">ORDINAL INDEX (PEDAGOGICAL)</div><div class="tr-dos-val" id="tr-dos-adapt" style="color:var(--bio-green);">--</div></div>
+                    <div class="tr-dos-cell"><div class="tr-dos-lbl">FOSSIL LOCALITY</div><div class="tr-dos-val" id="tr-dos-loc">--</div></div>
+                </div>
+                <div style="font-size:0.68rem; color:var(--bio-text); line-height:1.5;" id="tr-dos-notes"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="center-pathfinder-tree">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+            <h2 style="color: var(--bio-amber); margin: 0; font-size: 1.15rem; letter-spacing: 0.1em;" id="pf-view-heading">INTERACTIVE DIVERGENCE CLADOGRAM</h2>
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <button type="button" class="pf-mode-pill active" id="pf-mode-cladogram" title="Equal-step topological cladogram">CLADOGRAM</button>
+                <button type="button" class="pf-mode-pill" id="pf-mode-chronogram" title="Time-calibrated chronogram scaled in Ma over ICS Geologic Time Scale">CHRONOGRAM (Ma)</button>
+                <button type="button" class="pf-trait-btn" id="pf-export-nwk" title="Export cladogram/chronogram in Newick (.nwk) format for R ape / ggtree / FigTree">NWK ↓</button>
+                <button type="button" class="pf-trait-btn" id="pf-export-svg" title="Download publication-ready vector SVG">SVG ↓</button>
+                <button type="button" class="pf-trait-btn" id="pf-export-readme" title="Download Methods, Taxon Provenance & Fitch ASR README (.md)">README ↓</button>
+                <button type="button" class="pf-trait-btn" id="pf-copy-bibtex" title="Copy BibTeX citations for OToL, GBIF, PBDB, GPlates & methods">BIBTEX</button>
+            </div>
+        </div>
+        <div id="pf-mrca-context"></div>
+        <div id="pf-asr-bar">
+            <div class="pf-asr-row">
+                <div class="pf-asr-pills" id="pf-trait-pills">
+                    <span style="font-size:0.6rem; color:var(--bio-muted); font-weight:bold; letter-spacing:0.08em; margin-right:2px;">FITCH ASR:</span>
+                    <button type="button" class="pf-trait-btn active" data-trait="none">TAXONOMY</button>
+                    <button type="button" class="pf-trait-btn" data-trait="habitat">HABITAT</button>
+                    <button type="button" class="pf-trait-btn" data-trait="diet">DIET</button>
+                    <button type="button" class="pf-trait-btn" data-trait="flight">FLIGHT</button>
+                    <button type="button" class="pf-trait-btn" data-trait="extinction">EXTINCTION</button>
+                    <button type="button" class="pf-mode-pill" id="pf-asr-opt-btn" style="margin-left:4px; font-size:0.56rem;" title="Cycle Fitch Parsimony optimization: Custom Heuristic (DELTRAN + Biological Priors) / Standard ACCTRAN / Standard Pure Fitch">HEUR: DELTRAN+PRIORS</button>
+                </div>
+                <div class="pf-asr-stats" id="pf-asr-stats"></div>
+            </div>
+            <div class="pf-asr-legend" id="pf-asr-legend" style="display:none;"></div>
+            <div class="pf-leaf-traits" id="pf-leaf-traits" style="display:none;"></div>
+        </div>
+        <div id="pf-tree-display" style="font-family: monospace; font-size: 0.8rem; color: var(--bio-muted);">SELECT 2 TO 4 SPECIES TO GENERATE CLADOGRAM...</div>
+    </div>
+
+    <div id="view-database" class="app-view centered-view">
+        <div id="database-view">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+                <div class="fact-section-title" style="font-size:1rem; margin:0; border:none; padding:0;">LOCAL FIELD LOG // SPECIMEN ARCHIVE</div>
+                <div style="display:flex; gap:5px; flex-wrap:wrap;">
+                    <button class="db-chip-btn" id="db-radar-toggle" type="button" title="Show Clade Coverage Radar">RADAR ◈</button>
+                    <button class="db-chip-btn" id="db-tree-toggle" type="button" title="Build mini-phylogeny of your logged specimens">VIEW MY TREE</button>
+                    <button class="db-chip-btn amber" id="db-compare-sel-btn" type="button" disabled title="Select 2 to 4 logged specimens below to launch Pathfinder">COMPARE (0/4)</button>
+                    <button class="db-chip-btn amber" id="db-export-anki-btn" type="button" title="Export logged specimens as tab-separated Anki flashcard deck (.tsv)">ANKI .TSV ↓</button>
+                    <button class="db-chip-btn amber" id="db-export-btn" type="button">EXPORT JSON ↓</button>
+                    <button class="db-chip-btn amber" id="db-import-btn" type="button">IMPORT JSON ↑</button>
+                    <input type="file" id="db-import-file" accept=".json,application/json" style="display:none;">
+                </div>
+            </div>
+            <div class="db-analytics-row" id="db-analytics-row">
+                <div class="db-radar-wrap"><canvas id="db-radar-canvas"></canvas></div>
+                <div class="db-radar-stats" id="db-radar-stats"></div>
+            </div>
+            <div class="db-tree-box" id="db-tree-box"></div>
+            <div class="db-toolbar">
+                <div class="db-toolbar-row">
+                    <input type="text" id="db-search-input" class="db-search-input" placeholder="Search log by name, OTT ID, or field notes..." autocomplete="off">
+                    <button class="db-chip-btn" id="db-sort-btn" type="button">SORT: NEWEST</button>
+                </div>
+                <div class="db-toolbar-row" id="db-filter-row">
+                    <button class="db-chip-btn active" data-filter="all" type="button">ALL</button>
+                    <button class="db-chip-btn" data-filter="extant" type="button">EXTANT</button>
+                    <button class="db-chip-btn" data-filter="extinct" type="button">† EXTINCT</button>
+                    <button class="db-chip-btn" data-filter="notes" type="button">HAS NOTES</button>
+                    <span id="db-count-lbl" style="margin-left:auto; font-size:0.65rem; color:var(--bio-muted);">0 LOGGED</span>
+                </div>
+                <div id="db-status-msg" class="db-status-msg"></div>
+            </div>
+            <div id="db-list"></div>
+        </div>
+    </div>
+
+    <div id="lineage-breadcrumbs" class="hidden"></div>
+    <div id="scene-hint">DRAG: ORBIT // SCROLL: ZOOM // DBL-CLICK: RESET // CLICK ORB OR LABEL TO NAVIGATE</div>
+
+    <div id="game-hud" class="hidden">
+        <div class="hud-top-row">
+            <div class="hud-stat"><span class="hud-label">TIME ELAPSED</span><span class="hud-val" id="hud-timer">00:00.0</span></div>
+            <div class="hud-stat"><span class="hud-label">STEPS / PAR</span><span class="hud-val" id="hud-steps-par" style="font-size:0.9rem; color:#7dd3fc;">0 / --</span></div>
+            <div class="hud-stat"><span class="hud-label">TARGET SPECIES</span><span class="hud-val hud-val-target" id="hud-target">LOCATING...</span></div>
+            <div class="hud-stat"><span class="hud-label">BEST</span><span class="hud-val" id="hud-best" style="font-size:0.8rem; color:var(--bio-text);">--</span></div>
+            <div style="display:flex; gap:6px;">
+                <button class="pag-btn" id="hud-hint-btn" style="padding: 6px 10px; border-color: var(--bio-green); color: var(--bio-green); flex-grow: 0;">HINT [0/3]</button>
+                <button class="pag-btn" id="hud-giveup-btn" style="padding: 6px 10px; border-color: rgba(255,77,77,0.5); color: var(--bio-red); flex-grow: 0;">ABORT</button>
+            </div>
+        </div>
+        <div class="hud-radar-bar">
+            <div style="display:flex; align-items:center; gap:8px;">
+                <span style="color:var(--bio-muted); font-weight:bold;">RADAR:</span>
+                <span class="radar-temp cool" id="hud-radar-temp">CALIBRATING...</span>
+            </div>
+            <span id="hud-radar-steps" style="color:var(--bio-text);">MRCA DIST: --</span>
+        </div>
+        <div id="hud-hint-box"></div>
+        <div id="hud-mega-tip" class="mega-clade-tip" style="display:none;"></div>
+    </div>
+
+    <div id="game-end-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Tree Sprint Results">
+        <div class="modal-card" id="end-modal-card" style="border-color: var(--bio-green); box-shadow: 0 0 40px var(--bio-green-glow);">
+            <h2 class="modal-title" id="end-title" style="color: var(--bio-green);">TARGET REACHED!</h2>
+            <div class="modal-sub" id="end-time-sub">TIME: 00:00.0</div>
+            <div id="end-target-card" style="background: rgba(4, 28, 18, 0.9); border: 1px solid var(--bio-green); padding: 14px; margin-bottom: 18px; border-radius: 2px;">
+                <h3 id="end-target-name" style="margin: 0 0 4px 0; color: #fff; font-size: 1.1rem; text-transform: uppercase;">...</h3>
+                <p id="end-target-taxonomy">FETCHING TAXONOMY...</p>
+                <p id="end-target-wiki" style="font-size: 0.75rem; line-height: 1.4; color: var(--bio-text); margin: 0; max-height: 120px; overflow-y: auto; word-wrap: break-word;">FETCHING ARCHIVE DATA...</p>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="modal-btn-primary" id="btn-play-again" style="background: var(--bio-green); border-color: var(--bio-green); box-shadow: 0 0 15px var(--bio-green-glow);">PLAY AGAIN</button>
+                <button class="modal-btn-primary" id="btn-exit-game" style="background: transparent; border-color: var(--bio-green); color: var(--bio-green);">EXIT TO BROWSER</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="shortcuts-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Terminal Keyboard Shortcuts">
+        <div class="modal-card" style="border-color: var(--bio-green); box-shadow: 0 0 35px var(--bio-green-glow); width: 410px;">
+            <h2 class="modal-title" style="color: var(--bio-green);">TERMINAL KEYBINDINGS</h2>
+            <div class="modal-sub">KEYBOARD NAVIGATION & DISPLAY CONTROLS</div>
+            <div class="shortcut-grid">
+                <span class="kbd">/</span><span>Focus species search bar</span>
+                <span class="kbd">↑</span><span>Ascend to parent clade</span>
+                <span class="kbd">← / →</span><span>Spin daughter constellation (Shift: fast 3×)</span>
+                <span class="kbd">I</span><span>Toggle Daughter Quick-Index & Filter drawer</span>
+                <span class="kbd">[ / ]</span><span>Cycle previous / next sister node</span>
+                <span class="kbd">D</span><span>Toggle expanded details drawer</span>
+                <span class="kbd">V</span><span>Open Full-Screen 3D Specimen Chamber</span>
+                <span class="kbd">C</span><span>Toggle Common / Latin display mode</span>
+                <span class="kbd">E</span><span>Cycle Extinct filter (All / Extant / Extinct)</span>
+                <span class="kbd">G</span><span>Open 3D Historical Paleo-Globe Viewer</span>
+                <span class="kbd">L</span><span>Open Bio-Labs (ODE Sandbox & Trait Transitions)</span>
+                <span class="kbd">T</span><span>Toggle Bio-Phosphor / Natural History Archive theme</span>
+                <span class="kbd">SPACE</span><span>Play / Pause geological drift (in Paleo-Globe)</span>
+                <span class="kbd">M</span><span>Toggle Web Audio Bio-Sonification (SFX)</span>
+                <span class="kbd">?</span><span>Toggle this shortcut reference</span>
+                <span class="kbd">ESC</span><span>Close modals / dropdowns / blur search</span>
+            </div>
+            <button class="modal-btn-primary" id="btn-close-shortcuts" style="background: var(--bio-green); border-color: var(--bio-green); margin-top: 20px;">CLOSE</button>
+        </div>
+    </div>
+
+    <div id="diag-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="System Diagnostics and Cache Manager">
+        <div class="modal-card" style="border-color: var(--bio-green); box-shadow: 0 0 35px var(--bio-green-glow); width: 470px;">
+            <h2 class="modal-title" style="color: var(--bio-green);">SYSTEM DIAGNOSTICS // CACHE</h2>
+            <div class="modal-sub">STORAGE TELEMETRY &amp; LIVE API HEALTH</div>
+            <div class="diag-grid">
+                <div class="diag-cell"><div class="diag-lbl">INDEXEDDB ENTRIES</div><div class="diag-val" id="diag-idb-count">--</div></div>
+                <div class="diag-cell"><div class="diag-lbl">STORAGE QUOTA USED</div><div class="diag-val" id="diag-storage-est">--</div></div>
+                <div class="diag-cell"><div class="diag-lbl">LOCALSTORAGE SIZE</div><div class="diag-val" id="diag-ls-size">--</div></div>
+                <div class="diag-cell"><div class="diag-lbl">FIELD LOG SPECIMENS</div><div class="diag-val" id="diag-log-count" style="color:var(--bio-green);">--</div></div>
+            </div>
+            <div class="diag-api-list" id="diag-api-list">
+                <div class="diag-api-row"><span>Open Tree of Life (OToL v3)</span><strong id="diag-api-otol" style="color:var(--bio-muted);">IDLE</strong></div>
+                <div class="diag-api-row"><span>GBIF Species &amp; Occurrence API</span><strong id="diag-api-gbif" style="color:var(--bio-muted);">IDLE</strong></div>
+                <div class="diag-api-row"><span>Paleobiology Database (PBDB v1.2)</span><strong id="diag-api-pbdb" style="color:var(--bio-muted);">IDLE</strong></div>
+                <div class="diag-api-row"><span>GPlates Paleogeographic Service</span><strong id="diag-api-gplates" style="color:var(--bio-muted);">IDLE</strong></div>
+            </div>
+            <div id="diag-status" style="font-size:0.65rem; color:var(--bio-amber); min-height:16px; margin-bottom:8px;"></div>
+            <div style="display:flex; gap:8px;">
+                <button type="button" class="action-btn" id="diag-ping-btn">PING APIS</button>
+                <button type="button" class="action-btn" id="diag-flush-btn" style="border-color:rgba(255,77,77,0.55); color:var(--bio-red);">FLUSH API CACHE</button>
+            </div>
+            <button type="button" class="modal-btn-primary" id="btn-close-diag" style="background: var(--bio-green); border-color: var(--bio-green); margin-top: 12px;">CLOSE</button>
+        </div>
+    </div>
+
+    <div id="licences-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Data Provenance, Licences and Privacy">
+        <div class="modal-card" style="border-color: var(--bio-green); box-shadow: 0 0 35px var(--bio-green-glow); width: 540px;">
+            <h2 class="modal-title" style="color: var(--bio-green);">DATA PROVENANCE &amp; LICENCES</h2>
+            <div class="modal-sub">BUILD v1.0.0-rc1 // OPEN SCIENCE ATTRIBUTION &amp; LOCAL PRIVACY</div>
+            <div style="font-size:0.7rem; line-height:1.5; display:flex; flex-direction:column; gap:8px; margin-bottom:14px;">
+                <div><strong style="color:var(--bio-amber);">Upstream Scientific APIs:</strong> Open Tree of Life (OToL v3), GBIF Backbone &amp; Occurrence API v1, Paleobiology Database (PBDB v1.2), GPlates Web Service, Wikidata, Wikipedia, Wikimedia Commons, iNaturalist, Sketchfab, and MorphoSource.</div>
+                <div><strong style="color:var(--bio-amber);">Curated Data Manifest:</strong> Static reference tables (<em>ALLOM_PHYLO_TREE</em>, <em>CONSENSUS_BACKBONE</em>, <em>ICS_SCALE</em>, <em>TRANSITIONS</em>, trait benchmarks) are versioned in <code>src/data/MANIFEST.json</code>. Always cite primary literature alongside exported READMEs and verify specimen-level licences before commercial or institutional reuse.</div>
+                <div><strong style="color:var(--bio-amber);">CC / NC Media Separation:</strong> External audio, photographs, and 3D scans retain their original repository licences (CC0, CC BY, CC BY-SA, or Non-Commercial). Do not redistribute NC-restricted third-party media in commercial packages.</div>
+                <div><strong style="color:var(--bio-amber);">Privacy &amp; Local Storage:</strong> Field Logs, game scores, and API caches are stored exclusively in your browser's local IndexedDB and <code>localStorage</code>. No user data or specimens are uploaded to a backend server.</div>
+            </div>
+            <button type="button" class="action-btn" id="copy-citation-btn" style="width:100%; margin-bottom:6px; border-color:var(--bio-amber); color:var(--bio-amber);">COPY LAB CITATION &amp; MANIFEST SNAPSHOT 📋</button>
+            <button type="button" class="modal-btn-primary" id="btn-close-licences" style="background: var(--bio-green); border-color: var(--bio-green);">CLOSE</button>
+        </div>
+    </div>
+
+    <div id="vs-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Comparative Taxon Dossier">
+        <div class="modal-card vs-modal-card" style="border-color: var(--bio-amber); box-shadow: 0 0 40px var(--bio-amber-glow);">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px;">
+                <h2 class="modal-title" style="margin:0;">COMPARATIVE DOSSIER // VS MODE</h2>
+                <button type="button" class="evo-pill-btn close-btn" id="btn-close-vs">CLOSE [ESC]</button>
+            </div>
+            <div class="modal-sub">PHYLOGENETIC MRCA • STRATIGRAPHIC OVERLAP • ALLOMETRIC RATIOS</div>
+            <div class="vs-grid-2">
+                <div class="vs-box">
+                    <div style="font-size:0.56rem; color:var(--bio-muted); letter-spacing:0.08em;">SPECIMEN A (CURRENT FOCUS)</div>
+                    <div id="vs-a-title" style="font-size:0.95rem; font-weight:bold; color:#fff; margin-top:3px;">--</div>
+                    <div id="vs-a-sub" style="font-size:0.68rem; font-style:italic; color:var(--bio-amber);">--</div>
+                </div>
+                <div class="vs-box">
+                    <div style="font-size:0.56rem; color:var(--bio-muted); letter-spacing:0.08em; margin-bottom:4px;">SPECIMEN B (SEARCH ANY TAXON)</div>
+                    <div class="autosuggest-wrap"><input type="text" id="vs-b-input" class="cd-input" style="padding:7px 10px; font-size:0.78rem;" placeholder="e.g. Tyrannosaurus rex, Orca, Stegosaurus..." autocomplete="off"></div>
+                </div>
+            </div>
+            <div id="vs-results-slot" style="font-size:0.72rem; color:var(--bio-muted); text-align:center; padding:14px 6px;">Select Specimen B above to run phylogenetic &amp; stratigraphic comparison.</div>
+        </div>
+    </div>
+
+    <div id="evolution-suite-overlay" class="hidden">
+        <div class="evo-shell">
+            <div class="evo-topbar">
+                <div class="evo-brand">
+                    <h2>EVOLUTION.LE</h2>
+                    <span id="evo-seed-badge">DAILY SEED // ----</span>
+                </div>
+                <div class="evo-controls-bar">
+                    <button class="evo-pill-btn active" id="evo-seed-daily">DAILY</button>
+                    <button class="evo-pill-btn" id="evo-seed-practice">PRACTICE</button>
+                    <button class="evo-pill-btn" id="evo-extinct-toggle" title="Include extinct fossil taxa in game pool">† EXTINCT: OFF</button>
+                    <button class="evo-pill-btn close-btn" id="evo-close-suite" aria-label="Exit Evolution.le game suite">EXIT [ESC]</button>
+                </div>
+            </div>
+            <div class="evo-passport-bar" id="evo-passport-bar">
+                <div class="evo-pass-stats">
+                    <span class="evo-rank-pill" id="evo-pass-rank">RANK: FIELD APPRENTICE</span>
+                    <span style="color:var(--bio-text);">XP: <strong id="evo-pass-xp" style="color:var(--bio-amber);">0</strong></span>
+                    <span class="evo-streak-pill" id="evo-pass-streak">🔥 STREAK: 0d</span>
+                    <span style="color:var(--bio-muted);" id="evo-pass-daily">TODAY: 0/8 MODES</span>
+                </div>
+                <button type="button" class="evo-pill-btn" id="evo-copy-passport" title="Copy unified spoiler-free Daily Naturalist Passport">COPY DAILY PASSPORT 📋</button>
+            </div>
+            <div class="evo-mode-tabs" id="evo-mode-tabs">
+                <button class="evo-mode-tab active" data-mode="deduction">
+                    <span class="evo-tab-title">1. Clade Deduction</span>
+                    <span class="evo-tab-sub">Metazooa-style live SVG tree</span>
+                </button>
+                <button class="evo-mode-tab" data-mode="ranker">
+                    <span class="evo-tab-title">2. Phylogeny Ranker</span>
+                    <span class="evo-tab-sub">5-round closeness ordering</span>
+                </button>
+                <button class="evo-mode-tab" data-mode="rarity">
+                    <span class="evo-tab-title">3. Deep Dig</span>
+                    <span class="evo-tab-sub">Krillion-style strata excavation</span>
+                </button>
+                <button class="evo-mode-tab" data-mode="sprint">
+                    <span class="evo-tab-title">4. Tree Sprint 2.0</span>
+                    <span class="evo-tab-sub">3D race + hot/cold radar</span>
+                </button>
+                <button class="evo-mode-tab" data-mode="geoguessr">
+                    <span class="evo-tab-title">5. Deep-Time GeoGuessr</span>
+                    <span class="evo-tab-sub">Mystery Paleo-Globe + Period</span>
+                </button>
+                <button class="evo-mode-tab" data-mode="homology">
+                    <span class="evo-tab-title">6. Homology vs. Conv.</span>
+                    <span class="evo-tab-sub">Fitch Parsimony cladogram proof</span>
+                </button>
+                <button class="evo-mode-tab" data-mode="chronoclash">
+                    <span class="evo-tab-title">7. Chrono-Clash</span>
+                    <span class="evo-tab-sub">Could they have met?</span>
+                </button>
+                <button class="evo-mode-tab" data-mode="sonogram">
+                    <span class="evo-tab-title">8. Sonogram Safari</span>
+                    <span class="evo-tab-sub">Name that wildlife call</span>
+                </button>
+            </div>
+            <div class="evo-stage" id="evo-stage"></div>
+        </div>
+    </div>
+
+    <div id="specimen-viewer-overlay" class="hidden">
+        <div class="sv-topbar">
+            <div class="sv-title-group">
+                <h2 class="sv-title" id="sv-taxon-title">3D SPECIMEN CHAMBER</h2>
+                <span class="sv-latin" id="sv-taxon-latin"></span>
+                <span class="sv-source-pill" id="sv-active-source">STANDBY</span>
+            </div>
+            <div class="sv-controls-bar">
+                <button type="button" class="sv-btn" id="sv-compare-btn" title="Side-by-side comparative anatomy split screen">COMPARE 2ND ◫</button>
+                <button type="button" class="sv-btn active" id="sv-sync-btn" style="display:none;" title="Synchronize orbit & zoom between Slot A and Slot B in Native 3D Lab">SYNC ORBIT: ON</button>
+                <button type="button" class="sv-btn amber" id="sv-slot-target-btn" style="display:none;" title="Choose whether strip clicks & file drops load into Slot A or Slot B">TARGET: SLOT A</button>
+                <button type="button" class="sv-btn amber" id="sv-upload-btn" title="Load local .glb, .gltf, .stl, .obj, or .ply mesh">LOAD 3D FILE ↑</button>
+                <input type="file" id="sv-file-input" accept=".glb,.gltf,.stl,.obj,.ply" style="display:none;">
+                <button type="button" class="sv-btn" id="sv-fullscreen-btn" title="Toggle native browser fullscreen">FULLSCREEN ⛶</button>
+                <button type="button" class="sv-btn close" id="sv-close-btn" aria-label="Close 3D Specimen Chamber">EXIT [ESC]</button>
+            </div>
+        </div>
+
+        <div class="sv-body">
+            <div class="sv-viewports-wrap">
+                <div class="sv-viewport" id="sv-viewport">
+                    <span class="sv-slot-banner" id="sv-slot-banner-a" title="Click to target Slot A">SLOT A // PRIMARY</span>
+                    <div id="sv-three-mount"></div>
+                    <iframe id="sv-iframe-mount" title="Interactive 3D Specimen Viewer (Slot A)" allow="autoplay; fullscreen; xr-spatial-tracking"></iframe>
+                    <div id="sv-catalog-mount"></div>
+
+                    <div class="sv-model-credit" id="sv-model-credit"></div>
+                    <div class="sv-viewport-hint" id="sv-viewport-hint">DRAG: ORBIT // RIGHT-DRAG: PAN // SCROLL: ZOOM // DROP .GLB/.STL/.OBJ/.PLY TO INSPECT LOCALLY</div>
+
+                    <div class="sv-status-overlay" id="sv-status-overlay">
+                        <div class="sv-status-title" id="sv-status-title">QUERYING 3D SPECIMEN ARCHIVES…</div>
+                        <div class="sv-status-sub" id="sv-status-sub">Scanning Sketchfab museum photogrammetry, Wikimedia Commons open STL meshes, and MorphoSource micro-CT records.</div>
+                        <div style="display:flex; gap:8px; margin-top:6px; flex-wrap:wrap; justify-content:center;">
+                            <button type="button" class="sv-btn amber" id="sv-status-upload-btn">LOAD LOCAL 3D SCAN (.GLB / .STL / .OBJ / .PLY)</button>
+                            <button type="button" class="sv-btn" id="sv-status-broaden-btn" style="display:none;">SEARCH PARENT CLADE</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sv-viewport" id="sv-viewport-b">
+                    <span class="sv-slot-banner slot-b visible" id="sv-slot-banner-b" title="Click to target Slot B">SLOT B // COMPARE</span>
+                    <div class="sv-compare-b-bar">
+                        <input type="text" id="sv-compare-b-input" placeholder="Search 2nd species/skull (e.g. Thylacinus skull, Homo erectus)..." autocomplete="off">
+                        <button type="button" class="sv-btn active" id="sv-compare-b-search">FIND B</button>
+                        <button type="button" class="sv-btn amber" id="sv-compare-b-upload" title="Load local 3D mesh into Slot B">FILE B ↑</button>
+                    </div>
+                    <div id="sv-three-mount-b"></div>
+                    <iframe id="sv-iframe-mount-b" title="Comparative 3D Specimen Viewer (Slot B)" allow="autoplay; fullscreen; xr-spatial-tracking"></iframe>
+                    <div class="sv-model-credit" id="sv-model-credit-b" style="top:54px;"></div>
+
+                    <div class="sv-status-overlay visible" id="sv-status-overlay-b">
+                        <div class="sv-status-title" id="sv-status-title-b" style="color:#f9a8d4;">COMPARATIVE ANATOMY // SLOT B</div>
+                        <div class="sv-status-sub" id="sv-status-sub-b">Search a 2nd taxon above, pick a scan from the bottom strip while TARGET: SLOT B is active, or load a classic comparative pair:</div>
+                        <div class="sv-presets-b">
+                            <button type="button" class="sv-btn" data-sv-b-q="Thylacinus skull">THYLACINE SKULL</button>
+                            <button type="button" class="sv-btn" data-sv-b-q="Canis lupus skull">WOLF SKULL</button>
+                            <button type="button" class="sv-btn" data-sv-b-q="Pan troglodytes skull">CHIMP SKULL</button>
+                            <button type="button" class="sv-btn" data-sv-b-q="Tyrannosaurus rex skull">T. REX SKULL</button>
+                            <button type="button" class="sv-btn" data-sv-b-q="Orcinus orca skull">ORCA SKULL</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sv-lab-hud">
+                <div class="sv-hud-sec">
+                    <div class="sv-hud-title">SHADER & SURFACE MODE</div>
+                    <div class="sv-hud-grid">
+                        <button type="button" class="sv-btn active" data-sv-mat="natural">NATURAL</button>
+                        <button type="button" class="sv-btn" data-sv-mat="clay">BONE / CLAY</button>
+                        <button type="button" class="sv-btn" data-sv-mat="phosphor">PHOSPHOR</button>
+                        <button type="button" class="sv-btn" data-sv-mat="xray">X-RAY</button>
+                    </div>
+                </div>
+
+                <div class="sv-hud-sec">
+                    <div class="sv-hud-title">VIEWPORT DISPLAY</div>
+                    <div class="sv-hud-grid">
+                        <button type="button" class="sv-btn" id="sv-wire-btn">WIREFRAME: OFF</button>
+                        <button type="button" class="sv-btn active" id="sv-spin-btn">TURNTABLE: ON</button>
+                        <button type="button" class="sv-btn active" id="sv-grid-btn">SCALE GRID: ON</button>
+                        <button type="button" class="sv-btn" id="sv-reset-cam-btn">RESET CAM</button>
+                    </div>
+                </div>
+
+                <div class="sv-hud-sec">
+                    <div class="sv-hud-title">CROSS-SECTION SLICER</div>
+                    <div class="sv-hud-grid-4" id="sv-slice-axes">
+                        <button type="button" class="sv-btn active" data-axis="off">OFF</button>
+                        <button type="button" class="sv-btn" data-axis="x">X</button>
+                        <button type="button" class="sv-btn" data-axis="y">Y</button>
+                        <button type="button" class="sv-btn" data-axis="z">Z</button>
+                    </div>
+                    <div class="sv-slider-row">
+                        <span>CUT:</span>
+                        <input type="range" id="sv-slice-slider" min="-100" max="100" step="1" value="0" disabled>
+                        <span id="sv-slice-val" style="min-width:34px; text-align:right;">0%</span>
+                    </div>
+                </div>
+
+                <div class="sv-hud-sec">
+                    <div class="sv-hud-title">3D CALIPER MEASUREMENT</div>
+                    <div class="sv-hud-grid">
+                        <button type="button" class="sv-btn amber" id="sv-caliper-btn">CALIPER: OFF</button>
+                        <button type="button" class="sv-btn" id="sv-caliper-clear">CLEAR ALL</button>
+                    </div>
+                    <div class="sv-hud-grid">
+                        <button type="button" class="sv-btn" id="sv-caliper-export" title="Export recorded multi-landmark spans & ratios as CSV">EXPORT CSV ↓</button>
+                        <button type="button" class="sv-btn" id="sv-caliper-readme" title="Export Specimen 3D Calibration & Provenance README (.md)">README ↓</button>
+                    </div>
+                    <div class="sv-slider-row" style="margin-top:2px;">
+                        <span style="font-size:0.56rem; color:var(--bio-muted);">MAX DIM (mm):</span>
+                        <input type="number" id="sv-caliper-ref-mm" min="1" max="50000" step="1" placeholder="e.g. 220" style="flex:1; min-width:0; padding:3px 6px; background:#010705; border:1px solid var(--bio-border); color:var(--bio-amber); font-family:inherit; font-size:0.62rem; border-radius:2px;">
+                    </div>
+                    <div class="sv-telemetry-box" id="sv-caliper-readout">
+                        <div style="color:var(--bio-muted);">Enable Caliper, then click 2 points on the specimen surface to measure distance.</div>
+                    </div>
+                </div>
+
+                <div class="sv-hud-sec">
+                    <div class="sv-hud-title">MESH TELEMETRY</div>
+                    <div class="sv-telemetry-box">
+                        <div class="sv-tel-row"><span>VERTICES:</span><strong id="sv-tel-verts">--</strong></div>
+                        <div class="sv-tel-row"><span>TRIANGLES:</span><strong id="sv-tel-tris">--</strong></div>
+                        <div class="sv-tel-row"><span>DIMENSIONS:</span><strong id="sv-tel-dims">--</strong></div>
+                    </div>
+                </div>
+
+                <button type="button" class="sv-btn active" id="sv-snap-btn" style="margin-top:auto;">CAPTURE SNAPSHOT (PNG) ↓</button>
+            </div>
+        </div>
+
+        <div class="sv-dock">
+            <div class="sv-dock-bar">
+                <div class="sv-filter-pills" id="sv-filter-pills">
+                    <button type="button" class="sv-btn active" data-sv-filter="all">ALL SCANS</button>
+                    <button type="button" class="sv-btn" data-sv-filter="anatomy">SKULL / SKELETON / FOSSIL</button>
+                    <button type="button" class="sv-btn" data-sv-filter="native">NATIVE 3D LAB</button>
+                    <button type="button" class="sv-btn" data-sv-filter="morphosource">MORPHOSOURCE CT</button>
+                </div>
+                <form class="sv-refine-form" id="sv-refine-form">
+                    <input type="text" id="sv-refine-input" class="sv-refine-input" placeholder="Refine 3D query (e.g. skull, fossil, skeleton)..." autocomplete="off">
+                    <button type="submit" class="sv-btn active">SEARCH</button>
+                </form>
+            </div>
+            <div class="sv-strip" id="sv-strip"></div>
+        </div>
+    </div>
+
+    <div id="globe-hud-top">
+        <div class="globe-hud-pill">
+            <strong id="globe-hud-ma">66 Ma</strong>
+            <span id="globe-hud-period" style="color:var(--bio-text);">CRETACEOUS • MAASTRICHTIAN</span>
+            <span class="globe-hud-spin" id="globe-hud-status">READY</span>
+        </div>
+    </div>
+
+    <div id="globe-dossier-card">
+        <div class="gd-head">
+            <div>
+                <h3 class="gd-title" id="gd-title">LAGERSTÄTTE</h3>
+                <div class="gd-sub" id="gd-sub">--</div>
+            </div>
+            <button type="button" class="gd-close" id="gd-close-btn">✕</button>
+        </div>
+        <div class="gd-meta">
+            <div class="gd-cell"><div class="gd-lbl">MODERN LOCATION</div><div class="gd-val" id="gd-loc">--</div></div>
+            <div class="gd-cell"><div class="gd-lbl">ENVIRONMENT</div><div class="gd-val" id="gd-env">--</div></div>
+            <div class="gd-cell" style="grid-column: span 2;"><div class="gd-lbl">PRESERVATION MODE</div><div class="gd-val" id="gd-pres">--</div></div>
+        </div>
+        <p class="gd-summary" id="gd-summary"></p>
+        <div style="font-size:0.58rem; font-weight:bold; color:var(--bio-green); letter-spacing:0.1em; text-transform:uppercase;">KEY CO-OCCURRING TAXA (CLICK TO INSPECT IN 3D)</div>
+        <div class="gd-taxa-list" id="gd-taxa-list"></div>
+    </div>
+
+    <div id="globe-timeline-dock">
+        <div class="globe-climate-row">
+            <div class="globe-clim-pills">
+                <span class="globe-clim-pill temp" id="globe-clim-temp">GMST: --°C</span>
+                <span class="globe-clim-pill o2" id="globe-clim-o2">O₂: --%</span>
+                <span class="globe-clim-pill co2" id="globe-clim-co2">CO₂: -- ppm</span>
+            </div>
+            <button type="button" class="globe-step-btn" id="globe-clim-mode-btn" style="padding:2px 7px; font-size:0.56rem;" title="Cycle atmosphere/climate curves">CURVES: ALL</button>
+        </div>
+        <div class="globe-clim-wrap" id="globe-clim-wrap" title="Click or drag along the paleoclimate strip to jump to that age">
+            <canvas id="globe-climate-canvas"></canvas>
+        </div>
+        <div class="globe-period-bar" id="globe-period-bar">
+            <div class="globe-period-cursor" id="globe-period-cursor"></div>
+        </div>
+        <div class="globe-scrub-row">
+            <button type="button" class="globe-play-btn" id="globe-play-btn" aria-label="Play or pause geological drift animation" title="Animate continental drift (Shortcut: Space)">▶ PLAY</button>
+            <button type="button" class="globe-step-btn" id="globe-speed-btn" title="Animation step size">STEP: 10 Ma</button>
+            <button type="button" class="globe-step-btn" data-step="50" title="50 Ma older">«50</button>
+            <button type="button" class="globe-step-btn" data-step="10" title="10 Ma older">◀10</button>
+            <input type="range" id="globe-ma-slider" min="0" max="1000" step="1" value="934" title="Drag to scrub geological time (1000 Ma → 0 Ma)">
+            <button type="button" class="globe-step-btn" data-step="-10" title="10 Ma younger">10▶</button>
+            <button type="button" class="globe-step-btn" data-step="-50" title="50 Ma younger">50»</button>
+            <button type="button" class="globe-step-btn" id="globe-reset-cam-btn" title="Reset 3D globe camera">RESET CAM</button>
+        </div>
+    </div>
+
+    <div id="globe-pin-tooltip"></div>
+    <div id="globe-canvas"></div>
+    <div id="tree-canvas"></div>
+
+    <script src="src/config.js" defer></script>
+    <script src="src/app.js" defer></script>
+</body>
+</html>

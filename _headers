@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' blob: https:; frame-src https://sketchfab.com; connect-src 'self' https://api.opentreeoflife.org https://api.gbif.org https://tile.gbif.org https://paleobiodb.org https://gws.gplates.org https://en.wikipedia.org https://www.wikidata.org https://commons.wikimedia.org https://api.inaturalist.org https://api.sketchfab.com https://www.morphosource.org;
+
+/src/*
+  Cache-Control: public, max-age=86400

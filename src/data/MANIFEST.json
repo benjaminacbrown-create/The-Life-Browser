@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0.0",
+  "appVersion": "1.0.0-rc1",
+  "generatedUtc": "2026-12-22T18:07:00Z",
+  "datasets": {
+    "consensus_backbone.json": {
+      "sha256": "27f6f831a9a10353be5ebe00338602a6a1d8b17366b9611cecadc8bc7db4cd28",
+      "bytes": 19631,
+      "topLevelCount": 69,
+      "type": "dict",
+      "purpose": "Curated monophyletic deep-tree phylogenetic backbone for browser navigation",
+      "sources": [
+        "Hinchliff et al. (2015) PNAS 112(41):12764-12769 (Open Tree of Life)",
+        "Eme et al. (2023) Nature 618:992-999 (Asgardarchaeota–Eukaryota)",
+        "Burki et al. (2020) Trends Ecol. Evol. 35(1):43-55 (Eukaryote supergroups)",
+        "Schultz et al. (2023) Nature 618:110-117 (Ctenophora-sister macrosynteny)"
+      ],
+      "caveats": "Deep eukaryotic, animal, and placental roots remain active phylogenomic debates; flagged inline via node debate fields."
+    },
+    "ics_scale.json": {
+      "sha256": "6f15b2d36286ba07fc5901eba1b4a205b941c5af093c24945c9934b0aea244d9",
+      "bytes": 13311,
+      "topLevelCount": 6,
+      "type": "dict",
+      "purpose": "International Commission on Stratigraphy (ICS) chronostratigraphic boundaries & Big Five mass extinctions",
+      "sources": [
+        "Cohen et al. (2013, updated 2023/2024) ICS International Chronostratigraphic Chart"
+      ],
+      "caveats": "Numerical Ma boundaries represent ICS consensus point estimates without analytical error bars."
+    },
+    "allom_phylo_tree.json": {
+      "sha256": "4d50155f761fee0174d1152aa40b84f3db519e0e530fdf38e1516ae63dd153c7",
+      "bytes": 46711,
+      "topLevelCount": 3,
+      "type": "dict",
+      "purpose": "Dated curated vertebrate & land-plant topology (92 tips) for Felsenstein (1985) PIC",
+      "sources": [
+        "TimeTree 5 (Kumar et al. 2022) & paleontological literature divergence approximations",
+        "Felsenstein (1985) Am. Nat. 125:1-15; Pagel (1992) J. Theor. Biol. 156:431-442"
+      ],
+      "caveats": "Approximate consensus node ages (Ma); soft polytomies use conservative Pagel (1992) df reduction; unmapped live/CSV taxa are excluded from PIC."
+    },
+    "clade_trait_library.json": {
+      "sha256": "ec5277534304fcfca0a0995148b5460ac332f92c49d3e54d22680b7f3edb7668",
+      "bytes": 15784,
+      "topLevelCount": 8,
+      "type": "dict",
+      "purpose": "Curated clade-level body mass, length, lifespan, and genome size trait benchmarks",
+      "sources": [
+        "PanTHERIA (Jones et al. 2009)",
+        "AnAge (Tacutu et al. 2018)",
+        "Animal Genome Size Database",
+        "Published vertebrate paleobiology reconstructions"
+      ],
+      "caveats": "Species means/representative adult values; fossil masses carry reconstruction uncertainty; genome sizes may mix 1C/2C records."
+    },
+    "benchmark_taxa.json": {
+      "sha256": "692c470ae51da82b3b68d6e2ffe92b902b5dc565fbcbe011a5f9e64d63a42dbb",
+      "bytes": 8598,
+      "topLevelCount": 36,
+      "type": "list",
+      "purpose": "36-taxon cross-clade allometric reference benchmark (extant + extinct + land plants)",
+      "sources": [
+        "PanTHERIA",
+        "AnAge",
+        "Published paleobiology mass estimates",
+        "Wikidata verified claims"
+      ],
+      "caveats": "Includes explicit taxon-level notes for polyploidy (Sequoia sempervirens) and reconstruction spread (Otodus megalodon)."
+    },
+    "evolution_pool.json": {
+      "sha256": "982ce36560b6ed4edce7a6ff0d5bd94fbc649007b30068a8b572ecf09bb54fc7",
+      "bytes": 63455,
+      "topLevelCount": 55,
+      "type": "list",
+      "purpose": "Curated multi-kingdom organism pool for Evolution.le educational games",
+      "sources": [
+        "Open Tree of Life taxonomy",
+        "TimeTree approximate clade ages",
+        "PBDB stratigraphic ages"
+      ],
+      "caveats": "Pedagogical lineage summaries with rounded divergence ages; not a formal Bayesian timetree."
+    },
+    "hc_bank.json": {
+      "sha256": "c7ecd17d9ba4c2a99ad1d3ff4bb391206841378cc19f50b0a72cd701c2342f7a",
+      "bytes": 14318,
+      "topLevelCount": 19,
+      "type": "list",
+      "purpose": "Homology vs. Convergence comparative morphology quiz bank",
+      "sources": [
+        "Standard comparative anatomy & evolutionary developmental biology literature"
+      ],
+      "caveats": "Simplified binary classification (homology vs. convergence); deep-homology caveats noted in explanations."
+    },
+    "lagerstatten.json": {
+      "sha256": "d96bac90b42a7d53707f439cd432634498427885b30f16dcd5abece46ca685a4",
+      "bytes": 10059,
+      "topLevelCount": 12,
+      "type": "list",
+      "purpose": "12 benchmark Konservat-Lagerstätten fossil sites with modern and paleo coordinates",
+      "sources": [
+        "PBDB v1.2 collections",
+        "Published Lagerstätten syntheses"
+      ],
+      "caveats": "Paleocoordinates are approximate reference positions dynamically re-rotated via GPlates when online."
+    },
+    "transitions.json": {
+      "sha256": "bcbfdaf87a6d1d23aee3e1b3bb9f99f90eb915e243569b32ee5741597632e4bc",
+      "bytes": 18075,
+      "topLevelCount": 7,
+      "type": "list",
+      "purpose": "7 curated macroevolutionary transition sequences with explicit stemProxy annotations",
+      "sources": [
+        "Published vertebrate & plant paleobiology literature (e.g., Thewissen et al., Shubin et al., Brusatte et al.)"
+      ],
+      "caveats": "Includes non-ancestral morphological proxies (stemProxy: true) whose stratigraphic ages may post-date older stem relatives; adaptPct is an illustrative ordinal teaching index, not an empirical morphospace coordinate."
+    }
+  }
+}
