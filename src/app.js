@@ -9664,7 +9664,9 @@
 
                 // Atmospheric Fresnel Rim Halo
                 const atmoGeom = new THREE.SphereGeometry(GLOBE_R * 1.075, 48, 36);
-                const atmoMat = new THREE.ShaderMaterial({
+                let atmoMat = null;
+                try {
+                    atmoMat = new THREE.ShaderMaterial({
                     uniforms: { uColor: { value: new THREE.Color(0x06d6a0) } },
                     vertexShader: `
                         varying vec3 vNormal;
@@ -9683,7 +9685,10 @@
                     side: THREE.BackSide,
                     transparent: true,
                     depthWrite: false
-                });
+                };
+                } catch (_) {
+                    atmoMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.12, side: THREE.BackSide, depthWrite: false });
+                }
                 atmosphereMesh = new THREE.Mesh(atmoGeom, atmoMat);
                 globeGroup.add(atmosphereMesh);
 
