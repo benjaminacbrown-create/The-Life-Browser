@@ -10015,13 +10015,7 @@ globalThis.__bioWireShaderFailed = globalThis.__bioWireShaderFailed ?? false;
                 geom.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
                                                 function makeSafeLineMaterial(hexColor, opacity = 1, transparent = false) {
                     if (globalThis.__bioWireShaderFailed || globalThis.__bioLineOverlayLost) return null;
-                    const isTrans = transparent || opacity < 1;
-                    return new THREE.LineBasicMaterial({
-                        color: hexColor,
-                        transparent: isTrans,
-                        opacity: opacity,
-                        depthWrite: !isTrans
-                    });
+                    return null;
                 }
                 const mat = makeSafeLineMaterial(
                     styleMode === "atlas" ? 0xfef9c3 : 0x06d6a0,
