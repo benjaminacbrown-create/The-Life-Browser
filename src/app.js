@@ -1700,7 +1700,17 @@
                 scene = new THREE.Scene();
                 camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 10000);
                 updateCam();
-                renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+                try {
+                    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "default" });
+                } catch (_) {
+                    try {
+                        renderer = new THREE.WebGLRenderer({ antialias: false, alpha: true, powerPreference: "low-power" });
+                    } catch (err) {
+                        console.warn("[BioTerminal] WebGL unavailable for TreeScene3D — falling back to 2D telemetry mode.", err);
+                        renderer = null;
+                        return;
+                    }
+                }
                 renderer.setSize(window.innerWidth, window.innerHeight);
                 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
                 containerEl.appendChild(renderer.domElement);
@@ -1708,7 +1718,13 @@
                 browserGroup = new THREE.Group(); scene.add(browserGroup);
                 raycaster = new THREE.Raycaster(); pointerNdc = new THREE.Vector2(-99, -99);
                 bindEvents();
-                window.addEventListener("resize", () => { camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight); wakeRender(2); });
+                window.addEventListener("resize", () => {
+                    if (!camera || !renderer) return;
+                    camera.aspect = window.innerWidth / window.innerHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(window.innerWidth, window.innerHeight);
+                    wakeRender(2);
+                });
                 requestAnimationFrame(animate);
             }
 
@@ -1722,6 +1738,7 @@
 
             function pickHovered(cx, cy) {
                 if (AppState.currentView !== "view-browser" || transitionState !== "IDLE") return null;
+                if (!renderer?.domElement) return null;
                 const r = renderer.domElement.getBoundingClientRect();
                 pointerNdc.x = ((cx - r.left) / r.width) * 2 - 1;
                 pointerNdc.y = -((cy - r.top) / r.height) * 2 + 1;
