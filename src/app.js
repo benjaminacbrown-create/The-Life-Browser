@@ -9988,11 +9988,42 @@
                 if (!positions.length) return;
                 const geom = new THREE.BufferGeometry();
                 geom.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
-                const mat = new THREE.LineBasicMaterial({
-                    color: styleMode === "atlas" ? 0xfef9c3 : 0x06d6a0,
-                    transparent: true,
-                    opacity: styleMode === "atlas" ? 0.55 : 0.85
-                });
+                function makeSafeLineMaterial(hexColor, opacity = 1, transparent = false) {
+    try {
+        return new THREE.ShaderMaterial({
+            uniforms: {
+                uColor: { value: new THREE.Color(hexColor) },
+                uOpacity: { value: opacity }
+            },
+            vertexShader: `
+                void main() {
+                    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+                }
+            `,
+            fragmentShader: `
+                uniform vec3 uColor;
+                uniform float uOpacity;
+                void main() {
+                    gl_FragColor = vec4(uColor, uOpacity);
+                }
+            `,
+            transparent: transparent || opacity < 1,
+            depthWrite: !(transparent || opacity < 1)
+        });
+    } catch (_) {
+        return new THREE.LineBasicMaterial({
+            color: hexColor,
+            transparent: transparent || opacity < 1,
+            opacity
+        });
+    }
+}
+
+                const mat = makeSafeLineMaterial(
+                    styleMode === "atlas" ? 0xfef9c3 : 0x06d6a0,
+                    styleMode === "atlas" ? 0.55 : 0.85,
+                    true
+                );
                 wireLines = new THREE.LineSegments(geom, mat);
                 globeGroup.add(wireLines);
             }
@@ -11355,7 +11386,7 @@
                 } else if (caliperPoints.length === 2) {
                     const [a, b] = caliperPoints;
                     const lineGeom = new THREE.BufferGeometry().setFromPoints([a, b]);
-                    caliperGroup.add(new THREE.Line(lineGeom, new THREE.LineBasicMaterial({ color: col })));
+                    caliperGroup.add(new THREE.Line(lineGeom, makeSafeLineMaterial(col, 1, false)));
                     const distRaw = a.distanceTo(b) / modelScaleInfo.scaleFactor;
                     const pctMax = (distRaw / modelScaleInfo.maxDim) * 100;
                     const idx = caliperSpans.length;
