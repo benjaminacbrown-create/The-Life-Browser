@@ -1,3 +1,5 @@
+globalThis.__bioLineOverlayLost = globalThis.__bioLineOverlayLost ?? false;
+globalThis.__bioWireShaderFailed = globalThis.__bioWireShaderFailed ?? false;
 (() => {
         "use strict";
 
@@ -9616,7 +9618,7 @@
                 renderer.setSize(window.innerWidth, window.innerHeight);
                 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
                 containerEl.appendChild(renderer.domElement);
-                renderer.domElement?.addEventListener('webglcontextlost', () => { lineOverlayContextLost = true; wireLinesShaderFailed = true; }, { once: false });
+                renderer.domElement?.addEventListener('webglcontextlost', () => { globalThis.__bioLineOverlayLost = true; globalThis.__bioWireShaderFailed = true; }, { once: false });
                 attachWebGLContextGuards(renderer, "PaleoGlobe3D", () => { if (globeTexture) globeTexture.needsUpdate = true; });
 
                 // Subtle deep-space starfield backdrop
@@ -10011,29 +10013,13 @@
                 if (!positions.length) return;
                 const geom = new THREE.BufferGeometry();
                 geom.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
-                let wireLinesShaderFailed = false;
-                let lineOverlayContextLost = false;
-                function makeSafeLineMaterial(hexColor, opacity = 1, transparent = false) {
-                    if (wireLinesShaderFailed || lineOverlayContextLost) return null;
+                                                function makeSafeLineMaterial(hexColor, opacity = 1, transparent = false) {
+                    if (globalThis.__bioWireShaderFailed || globalThis.__bioLineOverlayLost) return null;
                     const isTrans = transparent || opacity < 1;
-                    return new THREE.ShaderMaterial({
-                        uniforms: {
-                            uColor: { value: new THREE.Color(hexColor) },
-                            uOpacity: { value: opacity }
-                        },
-                        vertexShader: [
-                            "void main() {",
-                            "    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);",
-                            "}"
-                        ].join("\n"),
-                        fragmentShader: [
-                            "uniform vec3 uColor;",
-                            "uniform float uOpacity;",
-                            "void main() {",
-                            "    gl_FragColor = vec4(uColor, uOpacity);",
-                            "}"
-                        ].join("\n"),
+                    return new THREE.LineBasicMaterial({
+                        color: hexColor,
                         transparent: isTrans,
+                        opacity: opacity,
                         depthWrite: !isTrans
                     });
                 }
@@ -10042,7 +10028,7 @@
                     styleMode === "atlas" ? 0.55 : 0.85,
                     true
                 );
-                if (wireLinesShaderFailed || renderer?.getContext?.()?.isContextLost?.()) {
+                if (globalThis.__bioWireShaderFailed || renderer?.getContext?.()?.isContextLost?.()) {
                     geom.dispose();
                     mat.dispose();
                     return;
@@ -10055,14 +10041,14 @@
                         const gl = renderer.getContext();
                         const prog = mat.program?.program;
                         if (gl && prog && !gl.getProgramParameter(prog, gl.LINK_STATUS)) {
-                            wireLinesShaderFailed = true;
+                            globalThis.__bioWireShaderFailed = true;
                             globeGroup.remove(wireLines);
                             geom.dispose();
                             mat.dispose();
                             wireLines = null;
                         }
                     } catch (_) {
-                        wireLinesShaderFailed = true;
+                        globalThis.__bioWireShaderFailed = true;
                         globeGroup.remove(wireLines);
                         geom.dispose();
                         mat.dispose();
