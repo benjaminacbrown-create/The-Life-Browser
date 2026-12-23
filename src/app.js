@@ -9616,6 +9616,7 @@
                 renderer.setSize(window.innerWidth, window.innerHeight);
                 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
                 containerEl.appendChild(renderer.domElement);
+                renderer.domElement?.addEventListener('webglcontextlost', () => { lineOverlayContextLost = true; wireLinesShaderFailed = true; }, { once: false });
                 attachWebGLContextGuards(renderer, "PaleoGlobe3D", () => { if (globeTexture) globeTexture.needsUpdate = true; });
 
                 // Subtle deep-space starfield backdrop
@@ -10011,7 +10012,9 @@
                 const geom = new THREE.BufferGeometry();
                 geom.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
                 let wireLinesShaderFailed = false;
+                let lineOverlayContextLost = false;
                 function makeSafeLineMaterial(hexColor, opacity = 1, transparent = false) {
+                    if (wireLinesShaderFailed || lineOverlayContextLost) return null;
                     const isTrans = transparent || opacity < 1;
                     return new THREE.ShaderMaterial({
                         uniforms: {
@@ -11426,7 +11429,9 @@
                 } else if (caliperPoints.length === 2) {
                     const [a, b] = caliperPoints;
                     const lineGeom = new THREE.BufferGeometry().setFromPoints([a, b]);
-                    caliperGroup.add(new THREE.Line(lineGeom, makeSafeLineMaterial(col, 1, false)));
+                    const __calMat = makeSafeLineMaterial(col, 1, false);
+                    if (__calMat) caliperGroup.add(new THREE.Line(lineGeom, __calMat));
+                    else lineGeom.dispose();
                     const distRaw = a.distanceTo(b) / modelScaleInfo.scaleFactor;
                     const pctMax = (distRaw / modelScaleInfo.maxDim) * 100;
                     const idx = caliperSpans.length;
