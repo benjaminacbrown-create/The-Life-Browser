@@ -9685,7 +9685,7 @@
                     side: THREE.BackSide,
                     transparent: true,
                     depthWrite: false
-                };
+                });
                 } catch (_) {
                     atmoMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.12, side: THREE.BackSide, depthWrite: false });
                 }
