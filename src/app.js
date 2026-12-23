@@ -10005,44 +10005,62 @@
                 if (!positions.length) return;
                 const geom = new THREE.BufferGeometry();
                 geom.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
+                let wireLinesShaderFailed = false;
                 function makeSafeLineMaterial(hexColor, opacity = 1, transparent = false) {
-    try {
-        return new THREE.ShaderMaterial({
-            uniforms: {
-                uColor: { value: new THREE.Color(hexColor) },
-                uOpacity: { value: opacity }
-            },
-            vertexShader: `
-                void main() {
-                    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+                    const isTrans = transparent || opacity < 1;
+                    return new THREE.ShaderMaterial({
+                        uniforms: {
+                            uColor: { value: new THREE.Color(hexColor) },
+                            uOpacity: { value: opacity }
+                        },
+                        vertexShader: [
+                            "void main() {",
+                            "    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);",
+                            "}"
+                        ].join("\n"),
+                        fragmentShader: [
+                            "uniform vec3 uColor;",
+                            "uniform float uOpacity;",
+                            "void main() {",
+                            "    gl_FragColor = vec4(uColor, uOpacity);",
+                            "}"
+                        ].join("\n"),
+                        transparent: isTrans,
+                        depthWrite: !isTrans
+                    });
                 }
-            `,
-            fragmentShader: `
-                uniform vec3 uColor;
-                uniform float uOpacity;
-                void main() {
-                    gl_FragColor = vec4(uColor, uOpacity);
-                }
-            `,
-            transparent: transparent || opacity < 1,
-            depthWrite: !(transparent || opacity < 1)
-        });
-    } catch (_) {
-        return new THREE.LineBasicMaterial({
-            color: hexColor,
-            transparent: transparent || opacity < 1,
-            opacity
-        });
-    }
-}
-
                 const mat = makeSafeLineMaterial(
                     styleMode === "atlas" ? 0xfef9c3 : 0x06d6a0,
                     styleMode === "atlas" ? 0.55 : 0.85,
                     true
                 );
+                if (wireLinesShaderFailed || renderer?.getContext?.()?.isContextLost?.()) {
+                    geom.dispose();
+                    mat.dispose();
+                    return;
+                }
                 wireLines = new THREE.LineSegments(geom, mat);
                 globeGroup.add(wireLines);
+                if (renderer && typeof renderer.compile === "function" && camera) {
+                    try {
+                        renderer.compile(globeGroup, camera);
+                        const gl = renderer.getContext();
+                        const prog = mat.program?.program;
+                        if (gl && prog && !gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+                            wireLinesShaderFailed = true;
+                            globeGroup.remove(wireLines);
+                            geom.dispose();
+                            mat.dispose();
+                            wireLines = null;
+                        }
+                    } catch (_) {
+                        wireLinesShaderFailed = true;
+                        globeGroup.remove(wireLines);
+                        geom.dispose();
+                        mat.dispose();
+                        wireLines = null;
+                    }
+                }
             }
 
             /* --- 3D PBDB FOSSIL PINS ON THE GLOBE --- */
